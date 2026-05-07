@@ -1,0 +1,1110 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1900" height="6604" viewBox="0 0 1900 6604">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<style>text{font-family:Inter,Arial,sans-serif;font-size:10px;fill:#334155}.branch{stroke:#6b7280;stroke-width:1;fill:none}.tick{stroke:#e5e7eb;stroke-width:1}.leaf{font-size:10px}</style>
+<line class="tick" x1="1280.00" y1="12" x2="1280.00" y2="6586"/>
+<text x="1280.00" y="14" text-anchor="middle">0.00</text>
+<line class="tick" x1="1028.80" y1="12" x2="1028.80" y2="6586"/>
+<text x="1028.80" y="14" text-anchor="middle">0.21</text>
+<line class="tick" x1="777.60" y1="12" x2="777.60" y2="6586"/>
+<text x="777.60" y="14" text-anchor="middle">0.41</text>
+<line class="tick" x1="526.40" y1="12" x2="526.40" y2="6586"/>
+<text x="526.40" y="14" text-anchor="middle">0.62</text>
+<line class="tick" x1="275.20" y1="12" x2="275.20" y2="6586"/>
+<text x="275.20" y="14" text-anchor="middle">0.83</text>
+<line class="tick" x1="24.00" y1="12" x2="24.00" y2="6586"/>
+<text x="24.00" y="14" text-anchor="middle">1.04</text>
+<path class="branch" d="M 1280.00 3302.00 H 1262.38 V 3320.00 H 1280.00"/>
+<path class="branch" d="M 1280.00 4454.00 H 1229.48 V 4472.00 H 1280.00"/>
+<path class="branch" d="M 1280.00 2114.00 H 1217.20 V 2132.00 H 1280.00"/>
+<path class="branch" d="M 1280.00 6308.00 H 1214.56 V 6326.00 H 1280.00"/>
+<path class="branch" d="M 1280.00 3266.00 H 1200.52 V 3284.00 H 1280.00"/>
+<path class="branch" d="M 1280.00 4202.00 H 1198.15 V 4220.00 H 1280.00"/>
+<path class="branch" d="M 1280.00 3806.00 H 1195.72 V 3824.00 H 1280.00"/>
+<path class="branch" d="M 1280.00 4256.00 H 1191.96 V 4274.00 H 1280.00"/>
+<path class="branch" d="M 1280.00 4688.00 H 1184.12 V 4706.00 H 1280.00"/>
+<path class="branch" d="M 1280.00 4022.00 H 1181.76 V 4040.00 H 1280.00"/>
+<path class="branch" d="M 1280.00 1988.00 H 1181.57 V 2006.00 H 1280.00"/>
+<path class="branch" d="M 1280.00 4148.00 H 1177.30 V 4166.00 H 1280.00"/>
+<path class="branch" d="M 1280.00 3698.00 H 1166.25 V 3716.00 H 1280.00"/>
+<path class="branch" d="M 1280.00 4958.00 H 1162.39 V 4976.00 H 1280.00"/>
+<path class="branch" d="M 1280.00 3914.00 H 1155.93 V 3932.00 H 1280.00"/>
+<path class="branch" d="M 1280.00 4544.00 H 1148.85 V 4562.00 H 1280.00"/>
+<path class="branch" d="M 1280.00 4724.00 H 1147.50 V 4742.00 H 1280.00"/>
+<path class="branch" d="M 1280.00 5858.00 H 1145.45 V 5876.00 H 1280.00"/>
+<path class="branch" d="M 1280.00 1214.00 H 1144.11 V 1232.00 H 1280.00"/>
+<path class="branch" d="M 1280.00 3734.00 H 1143.14 V 3752.00 H 1280.00"/>
+<path class="branch" d="M 1262.38 3311.00 H 1142.11 V 3338.00 H 1280.00"/>
+<path class="branch" d="M 1280.00 6362.00 H 1141.66 V 6380.00 H 1280.00"/>
+<path class="branch" d="M 1184.12 4697.00 H 1135.37 V 4733.00 H 1147.50"/>
+<path class="branch" d="M 1280.00 3896.00 H 1133.85 V 3923.00 H 1155.93"/>
+<path class="branch" d="M 1280.00 3590.00 H 1133.23 V 3608.00 H 1280.00"/>
+<path class="branch" d="M 1280.00 3662.00 H 1124.32 V 3680.00 H 1280.00"/>
+<path class="branch" d="M 1280.00 1610.00 H 1120.18 V 1628.00 H 1280.00"/>
+<path class="branch" d="M 1198.15 4211.00 H 1119.18 V 4238.00 H 1280.00"/>
+<path class="branch" d="M 1280.00 3572.00 H 1112.66 V 3599.00 H 1133.23"/>
+<path class="branch" d="M 1280.00 3788.00 H 1111.42 V 3815.00 H 1195.72"/>
+<path class="branch" d="M 1280.00 3230.00 H 1109.88 V 3248.00 H 1280.00"/>
+<path class="branch" d="M 1143.14 3743.00 H 1109.16 V 3770.00 H 1280.00"/>
+<path class="branch" d="M 1142.11 3324.50 H 1102.72 V 3356.00 H 1280.00"/>
+<path class="branch" d="M 1280.00 3878.00 H 1101.12 V 3909.50 H 1133.85"/>
+<path class="branch" d="M 1280.00 3428.00 H 1100.73 V 3446.00 H 1280.00"/>
+<path class="branch" d="M 1280.00 4850.00 H 1099.24 V 4868.00 H 1280.00"/>
+<path class="branch" d="M 1280.00 4184.00 H 1098.13 V 4224.50 H 1119.18"/>
+<path class="branch" d="M 1111.42 3801.50 H 1089.20 V 3842.00 H 1280.00"/>
+<path class="branch" d="M 1280.00 4670.00 H 1087.68 V 4715.00 H 1135.37"/>
+<path class="branch" d="M 1166.25 3707.00 H 1086.59 V 3756.50 H 1109.16"/>
+<path class="branch" d="M 1089.20 3821.75 H 1086.26 V 3860.00 H 1280.00"/>
+<path class="branch" d="M 1280.00 1952.00 H 1084.31 V 1970.00 H 1280.00"/>
+<path class="branch" d="M 1280.00 350.00 H 1082.49 V 368.00 H 1280.00"/>
+<path class="branch" d="M 1280.00 3536.00 H 1079.12 V 3554.00 H 1280.00"/>
+<path class="branch" d="M 1101.12 3893.75 H 1079.03 V 3950.00 H 1280.00"/>
+<path class="branch" d="M 1124.32 3671.00 H 1076.41 V 3731.75 H 1086.59"/>
+<path class="branch" d="M 1280.00 4436.00 H 1072.94 V 4463.00 H 1229.48"/>
+<path class="branch" d="M 1086.26 3840.88 H 1072.00 V 3921.88 H 1079.03"/>
+<path class="branch" d="M 1280.00 3482.00 H 1070.30 V 3500.00 H 1280.00"/>
+<path class="branch" d="M 1280.00 4940.00 H 1066.21 V 4967.00 H 1162.39"/>
+<path class="branch" d="M 1079.12 3545.00 H 1062.40 V 3585.50 H 1112.66"/>
+<path class="branch" d="M 1280.00 4526.00 H 1061.98 V 4553.00 H 1148.85"/>
+<path class="branch" d="M 1280.00 530.00 H 1061.63 V 548.00 H 1280.00"/>
+<path class="branch" d="M 1280.00 4364.00 H 1059.71 V 4382.00 H 1280.00"/>
+<path class="branch" d="M 1076.41 3701.38 H 1059.12 V 3881.38 H 1072.00"/>
+<path class="branch" d="M 1200.52 3275.00 H 1055.72 V 3340.25 H 1102.72"/>
+<path class="branch" d="M 1280.00 3644.00 H 1055.16 V 3791.38 H 1059.12"/>
+<path class="branch" d="M 1280.00 422.00 H 1049.17 V 440.00 H 1280.00"/>
+<path class="branch" d="M 1100.73 3437.00 H 1045.67 V 3464.00 H 1280.00"/>
+<path class="branch" d="M 1055.16 3717.69 H 1044.28 V 3968.00 H 1280.00"/>
+<path class="branch" d="M 1062.40 3565.25 H 1043.15 V 3626.00 H 1280.00"/>
+<path class="branch" d="M 1280.00 4346.00 H 1042.62 V 4373.00 H 1059.71"/>
+<path class="branch" d="M 1099.24 4859.00 H 1040.11 V 4886.00 H 1280.00"/>
+<path class="branch" d="M 1280.00 224.00 H 1035.86 V 242.00 H 1280.00"/>
+<path class="branch" d="M 1061.98 4539.50 H 1034.84 V 4580.00 H 1280.00"/>
+<path class="branch" d="M 1044.28 3842.84 H 1033.94 V 3986.00 H 1280.00"/>
+<path class="branch" d="M 1033.94 3914.42 H 1030.84 V 4004.00 H 1280.00"/>
+<path class="branch" d="M 1280.00 1304.00 H 1027.18 V 1322.00 H 1280.00"/>
+<path class="branch" d="M 1280.00 4508.00 H 1027.15 V 4559.75 H 1034.84"/>
+<path class="branch" d="M 1280.00 3518.00 H 1026.49 V 3595.62 H 1043.15"/>
+<path class="branch" d="M 1045.67 3450.50 H 1026.31 V 3491.00 H 1070.30"/>
+<path class="branch" d="M 1280.00 2960.00 H 1023.90 V 2978.00 H 1280.00"/>
+<path class="branch" d="M 1026.49 3556.81 H 1021.48 V 3959.21 H 1030.84"/>
+<path class="branch" d="M 1042.62 4359.50 H 1021.08 V 4400.00 H 1280.00"/>
+<path class="branch" d="M 1280.00 5282.00 H 1019.24 V 5300.00 H 1280.00"/>
+<path class="branch" d="M 1027.15 4533.88 H 1015.39 V 4598.00 H 1280.00"/>
+<path class="branch" d="M 1280.00 1034.00 H 1014.03 V 1052.00 H 1280.00"/>
+<path class="branch" d="M 1280.00 4814.00 H 1007.18 V 4832.00 H 1280.00"/>
+<path class="branch" d="M 1026.31 3470.75 H 1002.19 V 3758.01 H 1021.48"/>
+<path class="branch" d="M 1002.19 3614.38 H 996.87 V 4031.00 H 1181.76"/>
+<path class="branch" d="M 1007.18 4823.00 H 996.58 V 4872.50 H 1040.11"/>
+<path class="branch" d="M 1280.00 3410.00 H 991.98 V 3822.69 H 996.87"/>
+<path class="branch" d="M 1098.13 4204.25 H 989.12 V 4265.00 H 1191.96"/>
+<path class="branch" d="M 1280.00 4634.00 H 984.79 V 4652.00 H 1280.00"/>
+<path class="branch" d="M 1087.68 4692.50 H 984.54 V 4760.00 H 1280.00"/>
+<path class="branch" d="M 1280.00 6092.00 H 980.46 V 6110.00 H 1280.00"/>
+<path class="branch" d="M 1015.39 4565.94 H 979.77 V 4616.00 H 1280.00"/>
+<path class="branch" d="M 1280.00 4094.00 H 976.71 V 4112.00 H 1280.00"/>
+<path class="branch" d="M 991.98 3616.35 H 976.06 V 4058.00 H 1280.00"/>
+<path class="branch" d="M 1280.00 3392.00 H 970.30 V 3837.17 H 976.06"/>
+<path class="branch" d="M 989.12 4234.62 H 963.26 V 4292.00 H 1280.00"/>
+<path class="branch" d="M 1280.00 4490.00 H 956.71 V 4590.97 H 979.77"/>
+<path class="branch" d="M 1072.94 4449.50 H 952.59 V 4540.48 H 956.71"/>
+<path class="branch" d="M 1280.00 6290.00 H 950.87 V 6317.00 H 1214.56"/>
+<path class="branch" d="M 1021.08 4379.75 H 942.19 V 4418.00 H 1280.00"/>
+<path class="branch" d="M 970.30 3614.59 H 941.20 V 4076.00 H 1280.00"/>
+<path class="branch" d="M 1280.00 4796.00 H 940.44 V 4847.75 H 996.58"/>
+<path class="branch" d="M 1280.00 6002.00 H 938.18 V 6020.00 H 1280.00"/>
+<path class="branch" d="M 1109.88 3239.00 H 935.85 V 3307.62 H 1055.72"/>
+<path class="branch" d="M 1280.00 4310.00 H 935.03 V 4328.00 H 1280.00"/>
+<path class="branch" d="M 952.59 4494.99 H 932.55 V 4643.00 H 984.79"/>
+<path class="branch" d="M 1280.00 458.00 H 927.91 V 476.00 H 1280.00"/>
+<path class="branch" d="M 1280.00 1196.00 H 927.06 V 1223.00 H 1144.11"/>
+<path class="branch" d="M 1280.00 728.00 H 923.79 V 746.00 H 1280.00"/>
+<path class="branch" d="M 940.44 4821.88 H 922.43 V 4904.00 H 1280.00"/>
+<path class="branch" d="M 1280.00 3374.00 H 921.85 V 3845.29 H 941.20"/>
+<path class="branch" d="M 1177.30 4157.00 H 920.97 V 4263.31 H 963.26"/>
+<path class="branch" d="M 1280.00 3140.00 H 918.59 V 3158.00 H 1280.00"/>
+<path class="branch" d="M 1280.00 5426.00 H 916.76 V 5444.00 H 1280.00"/>
+<path class="branch" d="M 1280.00 980.00 H 906.40 V 998.00 H 1280.00"/>
+<path class="branch" d="M 942.19 4398.88 H 906.34 V 4569.00 H 932.55"/>
+<path class="branch" d="M 920.97 4210.16 H 904.92 V 4319.00 H 935.03"/>
+<path class="branch" d="M 921.85 3609.65 H 904.89 V 4103.00 H 976.71"/>
+<path class="branch" d="M 1280.00 6164.00 H 900.70 V 6182.00 H 1280.00"/>
+<path class="branch" d="M 904.92 4264.58 H 897.58 V 4483.94 H 906.34"/>
+<path class="branch" d="M 1280.00 4994.00 H 893.21 V 5012.00 H 1280.00"/>
+<path class="branch" d="M 1280.00 1268.00 H 890.50 V 1286.00 H 1280.00"/>
+<path class="branch" d="M 1280.00 278.00 H 888.41 V 296.00 H 1280.00"/>
+<path class="branch" d="M 935.85 3273.31 H 886.61 V 3856.32 H 904.89"/>
+<path class="branch" d="M 897.58 4374.26 H 883.76 V 4726.25 H 984.54"/>
+<path class="branch" d="M 1280.00 1124.00 H 874.88 V 1142.00 H 1280.00"/>
+<path class="branch" d="M 922.43 4862.94 H 874.30 V 4922.00 H 1280.00"/>
+<path class="branch" d="M 1280.00 4130.00 H 861.90 V 4550.25 H 883.76"/>
+<path class="branch" d="M 1280.00 4778.00 H 854.39 V 4892.47 H 874.30"/>
+<path class="branch" d="M 1280.00 2312.00 H 853.88 V 2330.00 H 1280.00"/>
+<path class="branch" d="M 1280.00 2924.00 H 850.29 V 2942.00 H 1280.00"/>
+<path class="branch" d="M 861.90 4340.13 H 840.52 V 4835.23 H 854.39"/>
+<path class="branch" d="M 1280.00 2078.00 H 833.65 V 2096.00 H 1280.00"/>
+<path class="branch" d="M 886.61 3564.82 H 832.93 V 4587.68 H 840.52"/>
+<path class="branch" d="M 1280.00 5120.00 H 828.96 V 5138.00 H 1280.00"/>
+<path class="branch" d="M 1280.00 1484.00 H 826.70 V 1502.00 H 1280.00"/>
+<path class="branch" d="M 923.79 737.00 H 823.95 V 764.00 H 1280.00"/>
+<path class="branch" d="M 1280.00 5822.00 H 818.09 V 5840.00 H 1280.00"/>
+<path class="branch" d="M 1280.00 2204.00 H 813.66 V 2222.00 H 1280.00"/>
+<path class="branch" d="M 1280.00 2420.00 H 810.21 V 2438.00 H 1280.00"/>
+<path class="branch" d="M 1280.00 332.00 H 808.10 V 359.00 H 1082.49"/>
+<path class="branch" d="M 832.93 4076.25 H 807.62 V 4953.50 H 1066.21"/>
+<path class="branch" d="M 888.41 287.00 H 803.50 V 314.00 H 1280.00"/>
+<path class="branch" d="M 950.87 6303.50 H 800.59 V 6344.00 H 1280.00"/>
+<path class="branch" d="M 807.62 4514.87 H 781.02 V 5003.00 H 893.21"/>
+<path class="branch" d="M 1280.00 566.00 H 780.56 V 584.00 H 1280.00"/>
+<path class="branch" d="M 1280.00 5984.00 H 777.25 V 6011.00 H 938.18"/>
+<path class="branch" d="M 918.59 3149.00 H 775.15 V 3176.00 H 1280.00"/>
+<path class="branch" d="M 1280.00 890.00 H 773.70 V 908.00 H 1280.00"/>
+<path class="branch" d="M 1280.00 3212.00 H 763.50 V 4758.94 H 781.02"/>
+<path class="branch" d="M 1280.00 1394.00 H 763.14 V 1412.00 H 1280.00"/>
+<path class="branch" d="M 763.50 3985.47 H 762.62 V 5030.00 H 1280.00"/>
+<path class="branch" d="M 1035.86 233.00 H 762.11 V 260.00 H 1280.00"/>
+<path class="branch" d="M 1280.00 620.00 H 761.61 V 638.00 H 1280.00"/>
+<path class="branch" d="M 1280.00 5228.00 H 758.87 V 5246.00 H 1280.00"/>
+<path class="branch" d="M 777.25 5997.50 H 754.78 V 6038.00 H 1280.00"/>
+<path class="branch" d="M 1280.00 2816.00 H 741.17 V 2834.00 H 1280.00"/>
+<path class="branch" d="M 1280.00 5660.00 H 728.01 V 5678.00 H 1280.00"/>
+<path class="branch" d="M 1280.00 2366.00 H 721.72 V 2384.00 H 1280.00"/>
+<path class="branch" d="M 1280.00 6398.00 H 720.19 V 6416.00 H 1280.00"/>
+<path class="branch" d="M 1280.00 692.00 H 719.32 V 710.00 H 1280.00"/>
+<path class="branch" d="M 1280.00 1916.00 H 707.33 V 1934.00 H 1280.00"/>
+<path class="branch" d="M 874.88 1133.00 H 705.85 V 1160.00 H 1280.00"/>
+<path class="branch" d="M 1280.00 2150.00 H 704.42 V 2168.00 H 1280.00"/>
+<path class="branch" d="M 1280.00 1520.00 H 701.36 V 1538.00 H 1280.00"/>
+<path class="branch" d="M 1280.00 3122.00 H 700.59 V 3162.50 H 775.15"/>
+<path class="branch" d="M 758.87 5237.00 H 697.62 V 5264.00 H 1280.00"/>
+<path class="branch" d="M 1049.17 431.00 H 692.61 V 467.00 H 927.91"/>
+<path class="branch" d="M 1280.00 44.00 H 690.01 V 62.00 H 1280.00"/>
+<path class="branch" d="M 1280.00 2294.00 H 684.33 V 2321.00 H 853.88"/>
+<path class="branch" d="M 719.32 701.00 H 682.66 V 750.50 H 823.95"/>
+<path class="branch" d="M 1280.00 2456.00 H 679.14 V 2474.00 H 1280.00"/>
+<path class="branch" d="M 813.66 2213.00 H 678.53 V 2240.00 H 1280.00"/>
+<path class="branch" d="M 1181.57 1997.00 H 671.71 V 2024.00 H 1280.00"/>
+<path class="branch" d="M 780.56 575.00 H 670.00 V 602.00 H 1280.00"/>
+<path class="branch" d="M 803.50 300.50 H 664.81 V 345.50 H 808.10"/>
+<path class="branch" d="M 1280.00 116.00 H 661.57 V 134.00 H 1280.00"/>
+<path class="branch" d="M 1280.00 2600.00 H 650.24 V 2618.00 H 1280.00"/>
+<path class="branch" d="M 833.65 2087.00 H 644.98 V 2123.00 H 1217.20"/>
+<path class="branch" d="M 664.81 323.00 H 640.36 V 386.00 H 1280.00"/>
+<path class="branch" d="M 1280.00 2546.00 H 638.35 V 2564.00 H 1280.00"/>
+<path class="branch" d="M 1280.00 6452.00 H 634.55 V 6470.00 H 1280.00"/>
+<path class="branch" d="M 1280.00 782.00 H 628.54 V 800.00 H 1280.00"/>
+<path class="branch" d="M 763.14 1403.00 H 624.82 V 1430.00 H 1280.00"/>
+<path class="branch" d="M 707.33 1925.00 H 623.94 V 1961.00 H 1084.31"/>
+<path class="branch" d="M 1280.00 2186.00 H 621.08 V 2226.50 H 678.53"/>
+<path class="branch" d="M 661.57 125.00 H 618.61 V 152.00 H 1280.00"/>
+<path class="branch" d="M 1280.00 1106.00 H 617.39 V 1146.50 H 705.85"/>
+<path class="branch" d="M 1280.00 2852.00 H 614.41 V 2870.00 H 1280.00"/>
+<path class="branch" d="M 1280.00 1790.00 H 614.19 V 1808.00 H 1280.00"/>
+<path class="branch" d="M 1280.00 6542.00 H 608.00 V 6560.00 H 1280.00"/>
+<path class="branch" d="M 1280.00 2258.00 H 606.42 V 2276.00 H 1280.00"/>
+<path class="branch" d="M 1280.00 6272.00 H 605.70 V 6323.75 H 800.59"/>
+<path class="branch" d="M 721.72 2375.00 H 604.11 V 2402.00 H 1280.00"/>
+<path class="branch" d="M 1280.00 5480.00 H 603.22 V 5498.00 H 1280.00"/>
+<path class="branch" d="M 1280.00 674.00 H 599.40 V 725.75 H 682.66"/>
+<path class="branch" d="M 1280.00 404.00 H 598.12 V 449.00 H 692.61"/>
+<path class="branch" d="M 1280.00 5552.00 H 591.22 V 5570.00 H 1280.00"/>
+<path class="branch" d="M 826.70 1493.00 H 583.86 V 1529.00 H 701.36"/>
+<path class="branch" d="M 1280.00 170.00 H 579.30 V 188.00 H 1280.00"/>
+<path class="branch" d="M 754.78 6017.75 H 576.00 V 6056.00 H 1280.00"/>
+<path class="branch" d="M 1280.00 1754.00 H 573.54 V 1772.00 H 1280.00"/>
+<path class="branch" d="M 927.06 1209.50 H 572.50 V 1250.00 H 1280.00"/>
+<path class="branch" d="M 1280.00 6236.00 H 565.76 V 6254.00 H 1280.00"/>
+<path class="branch" d="M 762.11 246.50 H 565.23 V 354.50 H 640.36"/>
+<path class="branch" d="M 679.14 2465.00 H 560.67 V 2492.00 H 1280.00"/>
+<path class="branch" d="M 1280.00 2060.00 H 556.39 V 2105.00 H 644.98"/>
+<path class="branch" d="M 684.33 2307.50 H 549.53 V 2348.00 H 1280.00"/>
+<path class="branch" d="M 741.17 2825.00 H 548.92 V 2861.00 H 614.41"/>
+<path class="branch" d="M 1280.00 5966.00 H 547.44 V 6036.88 H 576.00"/>
+<path class="branch" d="M 1280.00 2996.00 H 545.94 V 3014.00 H 1280.00"/>
+<path class="branch" d="M 1280.00 5714.00 H 545.22 V 5732.00 H 1280.00"/>
+<path class="branch" d="M 1280.00 5642.00 H 544.83 V 5669.00 H 728.01"/>
+<path class="branch" d="M 1280.00 1826.00 H 543.80 V 1844.00 H 1280.00"/>
+<path class="branch" d="M 650.24 2609.00 H 539.94 V 2636.00 H 1280.00"/>
+<path class="branch" d="M 1280.00 5408.00 H 539.77 V 5435.00 H 916.76"/>
+<path class="branch" d="M 704.42 2159.00 H 538.91 V 2206.25 H 621.08"/>
+<path class="branch" d="M 614.19 1799.00 H 524.67 V 1835.00 H 543.80"/>
+<path class="branch" d="M 1280.00 2528.00 H 522.65 V 2555.00 H 638.35"/>
+<path class="branch" d="M 544.83 5655.50 H 522.49 V 5696.00 H 1280.00"/>
+<path class="branch" d="M 1280.00 5588.00 H 517.96 V 5606.00 H 1280.00"/>
+<path class="branch" d="M 1280.00 6218.00 H 510.49 V 6245.00 H 565.76"/>
+<path class="branch" d="M 1061.63 539.00 H 509.87 V 588.50 H 670.00"/>
+<path class="branch" d="M 890.50 1277.00 H 509.77 V 1313.00 H 1027.18"/>
+<path class="branch" d="M 599.40 699.88 H 509.52 V 791.00 H 628.54"/>
+<path class="branch" d="M 690.01 53.00 H 508.10 V 80.00 H 1280.00"/>
+<path class="branch" d="M 1280.00 1178.00 H 507.63 V 1229.75 H 572.50"/>
+<path class="branch" d="M 618.61 138.50 H 507.58 V 179.00 H 579.30"/>
+<path class="branch" d="M 1280.00 2708.00 H 507.44 V 2726.00 H 1280.00"/>
+<path class="branch" d="M 1280.00 5354.00 H 506.36 V 5372.00 H 1280.00"/>
+<path class="branch" d="M 509.87 563.75 H 504.87 V 629.00 H 761.61"/>
+<path class="branch" d="M 1280.00 5768.00 H 496.07 V 5786.00 H 1280.00"/>
+<path class="branch" d="M 1280.00 2780.00 H 488.82 V 2798.00 H 1280.00"/>
+<path class="branch" d="M 1280.00 5210.00 H 487.62 V 5250.50 H 697.62"/>
+<path class="branch" d="M 1280.00 836.00 H 487.60 V 854.00 H 1280.00"/>
+<path class="branch" d="M 1280.00 1646.00 H 486.86 V 1664.00 H 1280.00"/>
+<path class="branch" d="M 1280.00 5516.00 H 483.72 V 5534.00 H 1280.00"/>
+<path class="branch" d="M 700.59 3142.25 H 479.97 V 3194.00 H 1280.00"/>
+<path class="branch" d="M 1280.00 3032.00 H 477.99 V 3050.00 H 1280.00"/>
+<path class="branch" d="M 1280.00 2744.00 H 475.88 V 2762.00 H 1280.00"/>
+<path class="branch" d="M 1280.00 5948.00 H 468.45 V 6001.44 H 547.44"/>
+<path class="branch" d="M 1280.00 656.00 H 467.38 V 745.44 H 509.52"/>
+<path class="branch" d="M 617.39 1126.25 H 463.28 V 1203.88 H 507.63"/>
+<path class="branch" d="M 1280.00 5084.00 H 460.65 V 5102.00 H 1280.00"/>
+<path class="branch" d="M 1280.00 2672.00 H 458.12 V 2690.00 H 1280.00"/>
+<path class="branch" d="M 1280.00 1880.00 H 454.21 V 1898.00 H 1280.00"/>
+<path class="branch" d="M 671.71 2010.50 H 448.81 V 2042.00 H 1280.00"/>
+<path class="branch" d="M 565.23 300.50 H 446.22 V 426.50 H 598.12"/>
+<path class="branch" d="M 1023.90 2969.00 H 444.98 V 3005.00 H 545.94"/>
+<path class="branch" d="M 539.94 2622.50 H 441.38 V 2654.00 H 1280.00"/>
+<path class="branch" d="M 1280.00 5156.00 H 438.07 V 5174.00 H 1280.00"/>
+<path class="branch" d="M 1280.00 1070.00 H 432.41 V 1088.00 H 1280.00"/>
+<path class="branch" d="M 1280.00 5912.00 H 428.85 V 5930.00 H 1280.00"/>
+<path class="branch" d="M 539.77 5421.50 H 426.36 V 5462.00 H 1280.00"/>
+<path class="branch" d="M 605.70 6297.88 H 422.74 V 6371.00 H 1141.66"/>
+<path class="branch" d="M 556.39 2082.50 H 422.38 V 2182.62 H 538.91"/>
+<path class="branch" d="M 488.82 2789.00 H 420.99 V 2843.00 H 548.92"/>
+<path class="branch" d="M 624.82 1416.50 H 420.71 V 1448.00 H 1280.00"/>
+<path class="branch" d="M 573.54 1763.00 H 419.85 V 1817.00 H 524.67"/>
+<path class="branch" d="M 468.45 5974.72 H 417.60 V 6074.00 H 1280.00"/>
+<path class="branch" d="M 1280.00 2582.00 H 416.24 V 2638.25 H 441.38"/>
+<path class="branch" d="M 509.77 1295.00 H 410.65 V 1340.00 H 1280.00"/>
+<path class="branch" d="M 1280.00 1592.00 H 409.51 V 1619.00 H 1120.18"/>
+<path class="branch" d="M 1280.00 2888.00 H 407.96 V 2906.00 H 1280.00"/>
+<path class="branch" d="M 634.55 6461.00 H 405.68 V 6488.00 H 1280.00"/>
+<path class="branch" d="M 506.36 5363.00 H 404.19 V 5390.00 H 1280.00"/>
+<path class="branch" d="M 483.72 5525.00 H 403.50 V 5561.00 H 591.22"/>
+<path class="branch" d="M 1280.00 944.00 H 403.02 V 962.00 H 1280.00"/>
+<path class="branch" d="M 422.38 2132.56 H 400.48 V 2267.00 H 606.42"/>
+<path class="branch" d="M 458.12 2681.00 H 396.06 V 2717.00 H 507.44"/>
+<path class="branch" d="M 720.19 6407.00 H 392.87 V 6434.00 H 1280.00"/>
+<path class="branch" d="M 1280.00 512.00 H 391.59 V 596.38 H 504.87"/>
+<path class="branch" d="M 1280.00 5750.00 H 390.78 V 5777.00 H 496.07"/>
+<path class="branch" d="M 454.21 1889.00 H 389.47 V 1943.00 H 623.94"/>
+<path class="branch" d="M 1280.00 6146.00 H 389.24 V 6173.00 H 900.70"/>
+<path class="branch" d="M 818.09 5831.00 H 386.84 V 5867.00 H 1145.45"/>
+<path class="branch" d="M 1280.00 206.00 H 386.36 V 363.50 H 446.22"/>
+<path class="branch" d="M 487.60 845.00 H 385.85 V 872.00 H 1280.00"/>
+<path class="branch" d="M 1280.00 3068.00 H 378.62 V 3086.00 H 1280.00"/>
+<path class="branch" d="M 522.65 2541.50 H 375.96 V 2610.12 H 416.24"/>
+<path class="branch" d="M 1280.00 6506.00 H 366.03 V 6524.00 H 1280.00"/>
+<path class="branch" d="M 1280.00 1556.00 H 364.53 V 1574.00 H 1280.00"/>
+<path class="branch" d="M 980.46 6101.00 H 363.17 V 6128.00 H 1280.00"/>
+<path class="branch" d="M 386.36 284.75 H 363.14 V 494.00 H 1280.00"/>
+<path class="branch" d="M 409.51 1605.50 H 358.10 V 1655.00 H 486.86"/>
+<path class="branch" d="M 1280.00 1700.00 H 357.06 V 1718.00 H 1280.00"/>
+<path class="branch" d="M 810.21 2429.00 H 356.27 V 2478.50 H 560.67"/>
+<path class="branch" d="M 1280.00 26.00 H 355.89 V 66.50 H 508.10"/>
+<path class="branch" d="M 432.41 1079.00 H 355.66 V 1165.06 H 463.28"/>
+<path class="branch" d="M 1280.00 5066.00 H 353.64 V 5093.00 H 460.65"/>
+<path class="branch" d="M 363.14 389.38 H 347.65 V 554.19 H 391.59"/>
+<path class="branch" d="M 1014.03 1043.00 H 343.92 V 1122.03 H 355.66"/>
+<path class="branch" d="M 428.85 5921.00 H 343.66 V 6024.36 H 417.60"/>
+<path class="branch" d="M 364.53 1565.00 H 338.64 V 1630.25 H 358.10"/>
+<path class="branch" d="M 1280.00 5624.00 H 338.23 V 5675.75 H 522.49"/>
+<path class="branch" d="M 389.47 1916.00 H 337.29 V 2026.25 H 448.81"/>
+<path class="branch" d="M 420.99 2816.00 H 335.41 V 2897.00 H 407.96"/>
+<path class="branch" d="M 828.96 5129.00 H 333.88 V 5165.00 H 438.07"/>
+<path class="branch" d="M 422.74 6334.44 H 330.96 V 6420.50 H 392.87"/>
+<path class="branch" d="M 1280.00 1376.00 H 326.18 V 1432.25 H 420.71"/>
+<path class="branch" d="M 1280.00 98.00 H 321.75 V 158.75 H 507.58"/>
+<path class="branch" d="M 510.49 6231.50 H 317.35 V 6377.47 H 330.96"/>
+<path class="branch" d="M 426.36 5441.75 H 308.93 V 5489.00 H 603.22"/>
+<path class="branch" d="M 1280.00 3104.00 H 308.81 V 3168.12 H 479.97"/>
+<path class="branch" d="M 545.22 5723.00 H 306.17 V 5763.50 H 390.78"/>
+<path class="branch" d="M 1280.00 1466.00 H 303.13 V 1511.00 H 583.86"/>
+<path class="branch" d="M 389.24 6159.50 H 298.97 V 6200.00 H 1280.00"/>
+<path class="branch" d="M 375.96 2575.81 H 297.13 V 2699.00 H 396.06"/>
+<path class="branch" d="M 317.35 6304.48 H 295.22 V 6474.50 H 405.68"/>
+<path class="branch" d="M 386.84 5849.00 H 291.67 V 5894.00 H 1280.00"/>
+<path class="branch" d="M 1019.24 5291.00 H 287.63 V 5318.00 H 1280.00"/>
+<path class="branch" d="M 475.88 2753.00 H 285.19 V 2856.50 H 335.41"/>
+<path class="branch" d="M 355.89 46.25 H 278.69 V 128.38 H 321.75"/>
+<path class="branch" d="M 403.50 5543.00 H 274.06 V 5597.00 H 517.96"/>
+<path class="branch" d="M 608.00 6551.00 H 270.80 V 6578.00 H 1280.00"/>
+<path class="branch" d="M 338.64 1597.62 H 270.48 V 1682.00 H 1280.00"/>
+<path class="branch" d="M 357.06 1709.00 H 268.17 V 1736.00 H 1280.00"/>
+<path class="branch" d="M 356.27 2453.75 H 267.02 V 2510.00 H 1280.00"/>
+<path class="branch" d="M 467.38 700.72 H 260.87 V 818.00 H 1280.00"/>
+<path class="branch" d="M 343.92 1082.52 H 260.33 V 1317.50 H 410.65"/>
+<path class="branch" d="M 1280.00 926.00 H 259.08 V 953.00 H 403.02"/>
+<path class="branch" d="M 306.17 5743.25 H 258.32 V 5804.00 H 1280.00"/>
+<path class="branch" d="M 444.98 2987.00 H 254.54 V 3041.00 H 477.99"/>
+<path class="branch" d="M 549.53 2327.75 H 252.91 V 2388.50 H 604.11"/>
+<path class="branch" d="M 270.48 1639.81 H 247.96 V 1722.50 H 268.17"/>
+<path class="branch" d="M 343.66 5972.68 H 246.59 V 6114.50 H 363.17"/>
+<path class="branch" d="M 487.62 5230.25 H 245.98 V 5304.50 H 287.63"/>
+<path class="branch" d="M 297.13 2637.41 H 243.15 V 2804.75 H 285.19"/>
+<path class="branch" d="M 1280.00 5336.00 H 241.86 V 5376.50 H 404.19"/>
+<path class="branch" d="M 1280.00 1358.00 H 241.45 V 1404.12 H 326.18"/>
+<path class="branch" d="M 303.13 1488.50 H 241.34 V 1681.16 H 247.96"/>
+<path class="branch" d="M 308.93 5465.38 H 240.00 V 5570.00 H 274.06"/>
+<path class="branch" d="M 353.64 5079.50 H 233.84 V 5147.00 H 333.88"/>
+<path class="branch" d="M 337.29 1971.12 H 226.90 V 2199.78 H 400.48"/>
+<path class="branch" d="M 295.22 6389.49 H 226.26 V 6515.00 H 366.03"/>
+<path class="branch" d="M 347.65 471.78 H 226.04 V 759.36 H 260.87"/>
+<path class="branch" d="M 246.59 6043.59 H 223.57 V 6179.75 H 298.97"/>
+<path class="branch" d="M 419.85 1790.00 H 221.76 V 1862.00 H 1280.00"/>
+<path class="branch" d="M 338.23 5649.88 H 220.75 V 5773.62 H 258.32"/>
+<path class="branch" d="M 223.57 6111.67 H 217.84 V 6452.25 H 226.26"/>
+<path class="branch" d="M 252.91 2358.12 H 215.64 V 2481.88 H 267.02"/>
+<path class="branch" d="M 850.29 2933.00 H 214.13 V 3014.00 H 254.54"/>
+<path class="branch" d="M 378.62 3077.00 H 209.30 V 3136.06 H 308.81"/>
+<path class="branch" d="M 1280.00 1016.00 H 203.93 V 1200.01 H 260.33"/>
+<path class="branch" d="M 233.84 5113.25 H 200.88 V 5192.00 H 1280.00"/>
+<path class="branch" d="M 241.86 5356.25 H 198.29 V 5517.69 H 240.00"/>
+<path class="branch" d="M 243.15 2721.08 H 196.37 V 2973.50 H 214.13"/>
+<path class="branch" d="M 259.08 939.50 H 195.62 V 989.00 H 906.40"/>
+<path class="branch" d="M 241.45 1381.06 H 183.26 V 1584.83 H 241.34"/>
+<path class="branch" d="M 1280.00 5048.00 H 181.42 V 5152.62 H 200.88"/>
+<path class="branch" d="M 215.64 2420.00 H 181.23 V 2847.29 H 196.37"/>
+<path class="branch" d="M 221.76 1826.00 H 175.04 V 2085.45 H 226.90"/>
+<path class="branch" d="M 220.75 5711.75 H 173.99 V 5871.50 H 291.67"/>
+<path class="branch" d="M 173.99 5791.62 H 162.73 V 6281.96 H 217.84"/>
+<path class="branch" d="M 181.42 5100.31 H 156.26 V 5267.38 H 245.98"/>
+<path class="branch" d="M 773.70 899.00 H 139.86 V 964.25 H 195.62"/>
+<path class="branch" d="M 226.04 615.57 H 138.09 V 858.50 H 385.85"/>
+<path class="branch" d="M 209.30 3106.53 H 129.87 V 4507.73 H 762.62"/>
+<path class="branch" d="M 198.29 5436.97 H 122.85 V 6036.79 H 162.73"/>
+<path class="branch" d="M 129.87 3807.13 H 112.36 V 5183.84 H 156.26"/>
+<path class="branch" d="M 139.86 931.62 H 110.40 V 1108.00 H 203.93"/>
+<path class="branch" d="M 181.23 2633.64 H 101.04 V 4495.49 H 112.36"/>
+<path class="branch" d="M 278.69 87.31 H 95.13 V 737.04 H 138.09"/>
+<path class="branch" d="M 122.85 5736.88 H 90.97 V 6564.50 H 270.80"/>
+<path class="branch" d="M 183.26 1482.95 H 81.10 V 1955.73 H 175.04"/>
+<path class="branch" d="M 81.10 1719.34 H 64.38 V 3564.57 H 101.04"/>
+<path class="branch" d="M 110.40 1019.81 H 59.48 V 2641.95 H 64.38"/>
+<path class="branch" d="M 59.48 1830.88 H 31.37 V 6150.69 H 90.97"/>
+<path class="branch" d="M 95.13 412.17 H 24.00 V 3990.79 H 31.37"/>
+<circle cx="1287" cy="26.00" r="3.2" fill="#647A2E"/>
+<text class="leaf" x="1296" y="29.50">2010 Evaluating and improving variable length history branch predictors <tspan fill="#64748b">[Long Global-History / GEHL-TAGE Evolution]</tspan></text>
+<circle cx="1287" cy="44.00" r="3.2" fill="#647A2E"/>
+<text class="leaf" x="1296" y="47.50">2007 Computational and storage power optimizations for the o gehl branch predictor <tspan fill="#64748b">[Long Global-History / GEHL-TAGE Evolution]</tspan></text>
+<circle cx="1287" cy="62.00" r="3.2" fill="#647A2E"/>
+<text class="leaf" x="1296" y="65.50">2005 Analysis of the o geometric history length branch predictor <tspan fill="#64748b">[Long Global-History / GEHL-TAGE Evolution]</tspan></text>
+<circle cx="1287" cy="80.00" r="3.2" fill="#647A2E"/>
+<text class="leaf" x="1296" y="83.50">2012 Novel o gehl based hyperblock predictor for edge architectures <tspan fill="#64748b">[Long Global-History / GEHL-TAGE Evolution]</tspan></text>
+<circle cx="1287" cy="98.00" r="3.2" fill="#647A2E"/>
+<text class="leaf" x="1296" y="101.50">2012 Record branch prediction an optimized scheme for two level branch predictors <tspan fill="#64748b">[Long Global-History / GEHL-TAGE Evolution]</tspan></text>
+<circle cx="1287" cy="116.00" r="3.2" fill="#647A2E"/>
+<text class="leaf" x="1296" y="119.50">2012 Energy efficient branch prediction with compiler guided history stack <tspan fill="#64748b">[Long Global-History / GEHL-TAGE Evolution]</tspan></text>
+<circle cx="1287" cy="134.00" r="3.2" fill="#647A2E"/>
+<text class="leaf" x="1296" y="137.50">2013 An energy efficient branch prediction technique via global history noise reduction <tspan fill="#64748b">[Long Global-History / GEHL-TAGE Evolution]</tspan></text>
+<circle cx="1287" cy="152.00" r="3.2" fill="#647A2E"/>
+<text class="leaf" x="1296" y="155.50">2015 An energy efficient branch prediction with grouped global history <tspan fill="#64748b">[Long Global-History / GEHL-TAGE Evolution]</tspan></text>
+<circle cx="1287" cy="170.00" r="3.2" fill="#647A2E"/>
+<text class="leaf" x="1296" y="173.50">2009 Filtering global history power and performance efficient branch predictor <tspan fill="#64748b">[Long Global-History / GEHL-TAGE Evolution]</tspan></text>
+<circle cx="1287" cy="188.00" r="3.2" fill="#647A2E"/>
+<text class="leaf" x="1296" y="191.50">2009 Creating artificial global history to improve branch prediction accuracy <tspan fill="#64748b">[Long Global-History / GEHL-TAGE Evolution]</tspan></text>
+<circle cx="1287" cy="206.00" r="3.2" fill="#647A2E"/>
+<text class="leaf" x="1296" y="209.50">2009 A computation saving partial sum global update scheme for perceptron branch predictor <tspan fill="#64748b">[Long Global-History / GEHL-TAGE Evolution]</tspan></text>
+<circle cx="1287" cy="224.00" r="3.2" fill="#2D8B8B"/>
+<text class="leaf" x="1296" y="227.50">2008 Global local hashed perceptron branch prediction <tspan fill="#64748b">[Perceptron / Neural]</tspan></text>
+<circle cx="1287" cy="242.00" r="3.2" fill="#2D8B8B"/>
+<text class="leaf" x="1296" y="245.50">2007 Combining local and global history hashing in perceptron branch prediction <tspan fill="#64748b">[Perceptron / Neural]</tspan></text>
+<circle cx="1287" cy="260.00" r="3.2" fill="#2D8B8B"/>
+<text class="leaf" x="1296" y="263.50">2005 Merging path and gshare indexing in perceptron branch prediction <tspan fill="#64748b">[Perceptron / Neural]</tspan></text>
+<circle cx="1287" cy="278.00" r="3.2" fill="#2D8B8B"/>
+<text class="leaf" x="1296" y="281.50">2023 Design and implementation of perceptron based branch predictor <tspan fill="#64748b">[Perceptron / Neural]</tspan></text>
+<circle cx="1287" cy="296.00" r="3.2" fill="#2D8B8B"/>
+<text class="leaf" x="1296" y="299.50">2021 Cpu branch prediction using perceptron <tspan fill="#64748b">[Perceptron / Neural]</tspan></text>
+<circle cx="1287" cy="314.00" r="3.2" fill="#2D8B8B"/>
+<text class="leaf" x="1296" y="317.50">2011 A study of perceptron based branch prediction on simplescalar platform <tspan fill="#64748b">[Perceptron / Neural]</tspan></text>
+<circle cx="1287" cy="332.00" r="3.2" fill="#2D8B8B"/>
+<text class="leaf" x="1296" y="335.50">2007 A study of dynamic branch predictors counter versus perceptron <tspan fill="#64748b">[Perceptron / Neural]</tspan></text>
+<circle cx="1287" cy="350.00" r="3.2" fill="#2D8B8B"/>
+<text class="leaf" x="1296" y="353.50">2002 Dynamic branch prediction with perceptrons <tspan fill="#64748b">[Perceptron / Neural]</tspan></text>
+<circle cx="1287" cy="368.00" r="3.2" fill="#2D8B8B"/>
+<text class="leaf" x="1296" y="371.50">2002 Neural methods for dynamic branch prediction <tspan fill="#64748b">[Perceptron / Neural]</tspan></text>
+<circle cx="1287" cy="386.00" r="3.2" fill="#2D8B8B"/>
+<text class="leaf" x="1296" y="389.50">2006 Evaluating branch prediction using two level perceptron table <tspan fill="#64748b">[Perceptron / Neural]</tspan></text>
+<circle cx="1287" cy="404.00" r="3.2" fill="#2D8B8B"/>
+<text class="leaf" x="1296" y="407.50">2005 A simple divide and conquer approach for neural class branch prediction <tspan fill="#64748b">[Perceptron / Neural]</tspan></text>
+<circle cx="1287" cy="422.00" r="3.2" fill="#2D8B8B"/>
+<text class="leaf" x="1296" y="425.50">2004 Fast path based neural branch prediction <tspan fill="#64748b">[Perceptron / Neural]</tspan></text>
+<circle cx="1287" cy="440.00" r="3.2" fill="#2D8B8B"/>
+<text class="leaf" x="1296" y="443.50">2005 Improved latency and accuracy for neural branch prediction <tspan fill="#64748b">[Perceptron / Neural]</tspan></text>
+<circle cx="1287" cy="458.00" r="3.2" fill="#2D8B8B"/>
+<text class="leaf" x="1296" y="461.50">2009 Generalizing neural branch prediction <tspan fill="#64748b">[Perceptron / Neural]</tspan></text>
+<circle cx="1287" cy="476.00" r="3.2" fill="#2D8B8B"/>
+<text class="leaf" x="1296" y="479.50">2005 Piecewise linear branch prediction <tspan fill="#64748b">[Perceptron / Neural]</tspan></text>
+<circle cx="1287" cy="494.00" r="3.2" fill="#2D8B8B"/>
+<text class="leaf" x="1296" y="497.50">2019 Bit level perceptron prediction for indirect branches <tspan fill="#64748b">[Perceptron / Neural]</tspan></text>
+<circle cx="1287" cy="512.00" r="3.2" fill="#2D8B8B"/>
+<text class="leaf" x="1296" y="515.50">2023 Superbp design space exploration of perceptron based branch predictors for superconductin... <tspan fill="#64748b">[Perceptron / Neural]</tspan></text>
+<circle cx="1287" cy="530.00" r="3.2" fill="#2D8B8B"/>
+<text class="leaf" x="1296" y="533.50">2013 Memristors for neural branch prediction <tspan fill="#64748b">[Perceptron / Neural]</tspan></text>
+<circle cx="1287" cy="548.00" r="3.2" fill="#2D8B8B"/>
+<text class="leaf" x="1296" y="551.50">2013 A practical low power memristor based analog neural branch predictor <tspan fill="#64748b">[Perceptron / Neural]</tspan></text>
+<circle cx="1287" cy="566.00" r="3.2" fill="#2D8B8B"/>
+<text class="leaf" x="1296" y="569.50">2008 Low power high performance analog neural branch prediction <tspan fill="#64748b">[Perceptron / Neural]</tspan></text>
+<circle cx="1287" cy="584.00" r="3.2" fill="#2D8B8B"/>
+<text class="leaf" x="1296" y="587.50">2011 An optimized scaled neural branch predictor <tspan fill="#64748b">[Perceptron / Neural]</tspan></text>
+<circle cx="1287" cy="602.00" r="3.2" fill="#2D8B8B"/>
+<text class="leaf" x="1296" y="605.50">2013 Extended scaled neural predictor for improved branch prediction <tspan fill="#64748b">[Perceptron / Neural]</tspan></text>
+<circle cx="1287" cy="620.00" r="3.2" fill="#2D8B8B"/>
+<text class="leaf" x="1296" y="623.50">2006 Controlling the power and area of neural branch predictors for practical implementation i... <tspan fill="#64748b">[Perceptron / Neural]</tspan></text>
+<circle cx="1287" cy="638.00" r="3.2" fill="#2D8B8B"/>
+<text class="leaf" x="1296" y="641.50">2007 A neural net branch predictor to reduce power <tspan fill="#64748b">[Perceptron / Neural]</tspan></text>
+<circle cx="1287" cy="656.00" r="3.2" fill="#536B82"/>
+<text class="leaf" x="1296" y="659.50">2020 A dynamic branch predictor based on parallel structure of srnn <tspan fill="#64748b">[TAGE and Soft-Processor Implementations]</tspan></text>
+<circle cx="1287" cy="674.00" r="3.2" fill="#6E56A5"/>
+<text class="leaf" x="1296" y="677.50">2024 Cma bp a clustered multi task learning and branch attention based branch predictor <tspan fill="#64748b">[Dynamic / Static Predictor Characterization]</tspan></text>
+<circle cx="1287" cy="692.00" r="3.2" fill="#6E56A5"/>
+<text class="leaf" x="1296" y="695.50">2023 An attention based cnn algorithm to predict hard to predict branches <tspan fill="#64748b">[Dynamic / Static Predictor Characterization]</tspan></text>
+<circle cx="1287" cy="710.00" r="3.2" fill="#2D8B8B"/>
+<text class="leaf" x="1296" y="713.50">2020 Branchnet a convolutional neural network to predict hard to predict branches <tspan fill="#64748b">[Perceptron / Neural]</tspan></text>
+<circle cx="1287" cy="728.00" r="3.2" fill="#2D8B8B"/>
+<text class="leaf" x="1296" y="731.50">2018 A study on deep belief net for branch prediction <tspan fill="#64748b">[Perceptron / Neural]</tspan></text>
+<circle cx="1287" cy="746.00" r="3.2" fill="#2D8B8B"/>
+<text class="leaf" x="1296" y="749.50">2020 Exploring convolution neural network for branch prediction <tspan fill="#64748b">[Perceptron / Neural]</tspan></text>
+<circle cx="1287" cy="764.00" r="3.2" fill="#6E56A5"/>
+<text class="leaf" x="1296" y="767.50">2019 Exploring deep learning based branch prediction for computer devices <tspan fill="#64748b">[Dynamic / Static Predictor Characterization]</tspan></text>
+<circle cx="1287" cy="782.00" r="3.2" fill="#6E56A5"/>
+<text class="leaf" x="1296" y="785.50">2025 Branch prediction using reinforcement learning <tspan fill="#64748b">[Dynamic / Static Predictor Characterization]</tspan></text>
+<circle cx="1287" cy="800.00" r="3.2" fill="#6E56A5"/>
+<text class="leaf" x="1296" y="803.50">2025 Distant history branch prediction using advanced machine learning techniques <tspan fill="#64748b">[Dynamic / Static Predictor Characterization]</tspan></text>
+<circle cx="1287" cy="818.00" r="3.2" fill="#4F8A5B"/>
+<text class="leaf" x="1296" y="821.50">2021 A low power branch prediction for deep leaning on risc v processor <tspan fill="#64748b">[Modern Industrial / Security-Aware Predic...]</tspan></text>
+<circle cx="1287" cy="836.00" r="3.2" fill="#2D8B8B"/>
+<text class="leaf" x="1296" y="839.50">2019 Enhancing branch predictors using genetic algorithm <tspan fill="#64748b">[Perceptron / Neural]</tspan></text>
+<circle cx="1287" cy="854.00" r="3.2" fill="#2D8B8B"/>
+<text class="leaf" x="1296" y="857.50">2008 Branch predictor on line evolutionary system <tspan fill="#64748b">[Perceptron / Neural]</tspan></text>
+<circle cx="1287" cy="872.00" r="3.2" fill="#8E5B3A"/>
+<text class="leaf" x="1296" y="875.50">2015 Enhancing branch prediction using software evolution <tspan fill="#64748b">[Energy-Aware Predictor and Fetch Design]</tspan></text>
+<circle cx="1287" cy="890.00" r="3.2" fill="#536B82"/>
+<text class="leaf" x="1296" y="893.50">2009 Field based branch prediction for packet processing engines <tspan fill="#64748b">[TAGE and Soft-Processor Implementations]</tspan></text>
+<circle cx="1287" cy="908.00" r="3.2" fill="#536B82"/>
+<text class="leaf" x="1296" y="911.50">2008 Branch prediction for network processors <tspan fill="#64748b">[TAGE and Soft-Processor Implementations]</tspan></text>
+<circle cx="1287" cy="926.00" r="3.2" fill="#647A2E"/>
+<text class="leaf" x="1296" y="929.50">2007 Hardware efficient piecewise linear branch predictor <tspan fill="#64748b">[Long Global-History / GEHL-TAGE Evolution]</tspan></text>
+<circle cx="1287" cy="944.00" r="3.2" fill="#647A2E"/>
+<text class="leaf" x="1296" y="947.50">2006 Area aware optimizations for resource constrained branch predictors exploited in embedded... <tspan fill="#64748b">[Long Global-History / GEHL-TAGE Evolution]</tspan></text>
+<circle cx="1287" cy="962.00" r="3.2" fill="#536B82"/>
+<text class="leaf" x="1296" y="965.50">2003 Branch predictor design and performance estimation for a high performance embedded microp... <tspan fill="#64748b">[TAGE and Soft-Processor Implementations]</tspan></text>
+<circle cx="1287" cy="980.00" r="3.2" fill="#8E5B3A"/>
+<text class="leaf" x="1296" y="983.50">2008 Low power area branch prediction using complementary branch predictors <tspan fill="#64748b">[Energy-Aware Predictor and Fetch Design]</tspan></text>
+<circle cx="1287" cy="998.00" r="3.2" fill="#647A2E"/>
+<text class="leaf" x="1296" y="1001.50">2007 Branch misprediction prediction complementary branch predictors <tspan fill="#64748b">[Long Global-History / GEHL-TAGE Evolution]</tspan></text>
+<circle cx="1287" cy="1016.00" r="3.2" fill="#8E5B3A"/>
+<text class="leaf" x="1296" y="1019.50">2010 Cost effective branch prediction by combining hedging and filtering <tspan fill="#64748b">[Energy-Aware Predictor and Fetch Design]</tspan></text>
+<circle cx="1287" cy="1034.00" r="3.2" fill="#8E5B3A"/>
+<text class="leaf" x="1296" y="1037.50">2015 On demand dynamic branch prediction <tspan fill="#64748b">[Energy-Aware Predictor and Fetch Design]</tspan></text>
+<circle cx="1287" cy="1052.00" r="3.2" fill="#8E5B3A"/>
+<text class="leaf" x="1296" y="1055.50">2020 Energy efficient on demand dynamic branch prediction models <tspan fill="#64748b">[Energy-Aware Predictor and Fetch Design]</tspan></text>
+<circle cx="1287" cy="1070.00" r="3.2" fill="#8E5B3A"/>
+<text class="leaf" x="1296" y="1073.50">2024 Branch predictor design for energy harvesting powered nonvolatile processors <tspan fill="#64748b">[Energy-Aware Predictor and Fetch Design]</tspan></text>
+<circle cx="1287" cy="1088.00" r="3.2" fill="#8E5B3A"/>
+<text class="leaf" x="1296" y="1091.50">2024 Energy efficiency analysis of branch prediction for a processor tightly coupled with powe... <tspan fill="#64748b">[Energy-Aware Predictor and Fetch Design]</tspan></text>
+<circle cx="1287" cy="1106.00" r="3.2" fill="#8E5B3A"/>
+<text class="leaf" x="1296" y="1109.50">2007 Branch prediction and power reduction techniques in the clustered loop buffer vliw archit... <tspan fill="#64748b">[Energy-Aware Predictor and Fetch Design]</tspan></text>
+<circle cx="1287" cy="1124.00" r="3.2" fill="#8E5B3A"/>
+<text class="leaf" x="1296" y="1127.50">2003 Branch prediction techniques for low power vliw processors <tspan fill="#64748b">[Energy-Aware Predictor and Fetch Design]</tspan></text>
+<circle cx="1287" cy="1142.00" r="3.2" fill="#8E5B3A"/>
+<text class="leaf" x="1296" y="1145.50">2004 Power aware branch prediction techniques <tspan fill="#64748b">[Energy-Aware Predictor and Fetch Design]</tspan></text>
+<circle cx="1287" cy="1160.00" r="3.2" fill="#8E5B3A"/>
+<text class="leaf" x="1296" y="1163.50">2004 Power aware branch prediction characterization and design <tspan fill="#64748b">[Energy-Aware Predictor and Fetch Design]</tspan></text>
+<circle cx="1287" cy="1178.00" r="3.2" fill="#8E5B3A"/>
+<text class="leaf" x="1296" y="1181.50">2007 Towards an energy efficient branch prediction scheme using profiling adaptive bias measur... <tspan fill="#64748b">[Energy-Aware Predictor and Fetch Design]</tspan></text>
+<circle cx="1287" cy="1196.00" r="3.2" fill="#8E5B3A"/>
+<text class="leaf" x="1296" y="1199.50">2003 Customizing the branch predictor to reduce complexity and energy consumption <tspan fill="#64748b">[Energy-Aware Predictor and Fetch Design]</tspan></text>
+<circle cx="1287" cy="1214.00" r="3.2" fill="#8E5B3A"/>
+<text class="leaf" x="1296" y="1217.50">2003 Branch prediction on demand an energy efficient solution microprocessor architecture <tspan fill="#64748b">[Energy-Aware Predictor and Fetch Design]</tspan></text>
+<circle cx="1287" cy="1232.00" r="3.2" fill="#8E5B3A"/>
+<text class="leaf" x="1296" y="1235.50">2003 Branch prediction on demand <tspan fill="#64748b">[Energy-Aware Predictor and Fetch Design]</tspan></text>
+<circle cx="1287" cy="1250.00" r="3.2" fill="#8E5B3A"/>
+<text class="leaf" x="1296" y="1253.50">2005 Energy aware fetch mechanism trace cache and btb customization <tspan fill="#64748b">[Energy-Aware Predictor and Fetch Design]</tspan></text>
+<circle cx="1287" cy="1268.00" r="3.2" fill="#8E5B3A"/>
+<text class="leaf" x="1296" y="1271.50">2018 Analysis and characterization of ultra low power branch predictors <tspan fill="#64748b">[Energy-Aware Predictor and Fetch Design]</tspan></text>
+<circle cx="1287" cy="1286.00" r="3.2" fill="#8E5B3A"/>
+<text class="leaf" x="1296" y="1289.50">2019 Assessing the effects of low voltage in branch prediction units <tspan fill="#64748b">[Energy-Aware Predictor and Fetch Design]</tspan></text>
+<circle cx="1287" cy="1304.00" r="3.2" fill="#8E5B3A"/>
+<text class="leaf" x="1296" y="1307.50">2011 Exploring impact of faults on branch predictors power for diagnosis of faulty module <tspan fill="#64748b">[Energy-Aware Predictor and Fetch Design]</tspan></text>
+<circle cx="1287" cy="1322.00" r="3.2" fill="#8E5B3A"/>
+<text class="leaf" x="1296" y="1325.50">2012 Evaluation of branch predictors targeting easeful diagnosis of design inaccuracies <tspan fill="#64748b">[Energy-Aware Predictor and Fetch Design]</tspan></text>
+<circle cx="1287" cy="1340.00" r="3.2" fill="#8E5B3A"/>
+<text class="leaf" x="1296" y="1343.50">2011 Error resilient design of branch predictors for effective yield improvement <tspan fill="#64748b">[Energy-Aware Predictor and Fetch Design]</tspan></text>
+<circle cx="1287" cy="1358.00" r="3.2" fill="#647A2E"/>
+<text class="leaf" x="1296" y="1361.50">2013 Store load branch slb predictor a compiler assisted branch prediction for data dependent... <tspan fill="#64748b">[Long Global-History / GEHL-TAGE Evolution]</tspan></text>
+<circle cx="1287" cy="1376.00" r="3.2" fill="#647A2E"/>
+<text class="leaf" x="1296" y="1379.50">2017 An empirical study on performance of branch predictors with varying storage budgets <tspan fill="#64748b">[Long Global-History / GEHL-TAGE Evolution]</tspan></text>
+<circle cx="1287" cy="1394.00" r="3.2" fill="#647A2E"/>
+<text class="leaf" x="1296" y="1397.50">2011 A new case for the tage branch predictor <tspan fill="#64748b">[Long Global-History / GEHL-TAGE Evolution]</tspan></text>
+<circle cx="1287" cy="1412.00" r="3.2" fill="#4F8A5B"/>
+<text class="leaf" x="1296" y="1415.50">2018 An alternative tage like conditional branch predictor <tspan fill="#64748b">[Modern Industrial / Security-Aware Predic...]</tspan></text>
+<circle cx="1287" cy="1430.00" r="3.2" fill="#647A2E"/>
+<text class="leaf" x="1296" y="1433.50">2011 Storage free confidence estimation for the tage branch predictor <tspan fill="#64748b">[Long Global-History / GEHL-TAGE Evolution]</tspan></text>
+<circle cx="1287" cy="1448.00" r="3.2" fill="#2D8B8B"/>
+<text class="leaf" x="1296" y="1451.50">2014 Bias free branch predictor <tspan fill="#64748b">[Perceptron / Neural]</tspan></text>
+<circle cx="1287" cy="1466.00" r="3.2" fill="#4F8A5B"/>
+<text class="leaf" x="1296" y="1469.50">2009 Experiment flows and microbenchmarks for reverse engineering of branch predictor structures <tspan fill="#64748b">[Modern Industrial / Security-Aware Predic...]</tspan></text>
+<circle cx="1287" cy="1484.00" r="3.2" fill="#4F8A5B"/>
+<text class="leaf" x="1296" y="1487.50">2023 Bunnyhop exploiting the instruction prefetcher <tspan fill="#64748b">[Modern Industrial / Security-Aware Predic...]</tspan></text>
+<circle cx="1287" cy="1502.00" r="3.2" fill="#4F8A5B"/>
+<text class="leaf" x="1296" y="1505.50">2025 Branch privilege injection compromising spectre v2 hardware mitigations by exploiting bra... <tspan fill="#64748b">[Modern Industrial / Security-Aware Predic...]</tspan></text>
+<circle cx="1287" cy="1520.00" r="3.2" fill="#4F8A5B"/>
+<text class="leaf" x="1296" y="1523.50">2019 Brb mitigating branch predictor side channels <tspan fill="#64748b">[Modern Industrial / Security-Aware Predic...]</tspan></text>
+<circle cx="1287" cy="1538.00" r="3.2" fill="#4F8A5B"/>
+<text class="leaf" x="1296" y="1541.50">2020 Securing branch predictors with two level encryption <tspan fill="#64748b">[Modern Industrial / Security-Aware Predic...]</tspan></text>
+<circle cx="1287" cy="1556.00" r="3.2" fill="#4F8A5B"/>
+<text class="leaf" x="1296" y="1559.50">2022 Whisper profile guided branch misprediction elimination for data center applications <tspan fill="#64748b">[Modern Industrial / Security-Aware Predic...]</tspan></text>
+<circle cx="1287" cy="1574.00" r="3.2" fill="#4F8A5B"/>
+<text class="leaf" x="1296" y="1577.50">2021 Branch runahead an alternative to branch prediction for impossible to predict branches <tspan fill="#64748b">[Modern Industrial / Security-Aware Predic...]</tspan></text>
+<circle cx="1287" cy="1592.00" r="3.2" fill="#4F8A5B"/>
+<text class="leaf" x="1296" y="1595.50">2019 Towards the adoption of local branch predictors in modern out of order superscalar proces... <tspan fill="#64748b">[Modern Industrial / Security-Aware Predic...]</tspan></text>
+<circle cx="1287" cy="1610.00" r="3.2" fill="#4F8A5B"/>
+<text class="leaf" x="1296" y="1613.50">2024 The last level branch predictor <tspan fill="#64748b">[Modern Industrial / Security-Aware Predic...]</tspan></text>
+<circle cx="1287" cy="1628.00" r="3.2" fill="#4F8A5B"/>
+<text class="leaf" x="1296" y="1631.50">2026 The last level branch predictor revisited <tspan fill="#64748b">[Modern Industrial / Security-Aware Predic...]</tspan></text>
+<circle cx="1287" cy="1646.00" r="3.2" fill="#4F8A5B"/>
+<text class="leaf" x="1296" y="1649.50">2019 Branch prediction is not a solved problem measurements opportunities and future directions <tspan fill="#64748b">[Modern Industrial / Security-Aware Predic...]</tspan></text>
+<circle cx="1287" cy="1664.00" r="3.2" fill="#4F8A5B"/>
+<text class="leaf" x="1296" y="1667.50">2020 The case for domain specialized branch predictors for graph processing <tspan fill="#64748b">[Modern Industrial / Security-Aware Predic...]</tspan></text>
+<circle cx="1287" cy="1682.00" r="3.2" fill="#4F8A5B"/>
+<text class="leaf" x="1296" y="1685.50">2016 Practical multidimensional branch prediction <tspan fill="#64748b">[Modern Industrial / Security-Aware Predic...]</tspan></text>
+<circle cx="1287" cy="1700.00" r="3.2" fill="#4F8A5B"/>
+<text class="leaf" x="1296" y="1703.50">2023 Mbplib modular branch prediction library <tspan fill="#64748b">[Modern Industrial / Security-Aware Predic...]</tspan></text>
+<circle cx="1287" cy="1718.00" r="3.2" fill="#4F8A5B"/>
+<text class="leaf" x="1296" y="1721.50">2021 Cobra a framework for evaluating compositions of hardware branch predictors <tspan fill="#64748b">[Modern Industrial / Security-Aware Predic...]</tspan></text>
+<circle cx="1287" cy="1736.00" r="3.2" fill="#4F8A5B"/>
+<text class="leaf" x="1296" y="1739.50">2020 The ibm z15 high frequency mainframe branch predictor industrial product <tspan fill="#64748b">[Modern Industrial / Security-Aware Predic...]</tspan></text>
+<circle cx="1287" cy="1754.00" r="3.2" fill="#B5537A"/>
+<text class="leaf" x="1296" y="1757.50">2011 Tap prediction reusing conditional branch predictor for indirect branches with target add... <tspan fill="#64748b">[BTB / Fetch / Target]</tspan></text>
+<circle cx="1287" cy="1772.00" r="3.2" fill="#B5537A"/>
+<text class="leaf" x="1296" y="1775.50">2009 Virtual program counter vpc prediction very low cost indirect branch prediction using con... <tspan fill="#64748b">[BTB / Fetch / Target]</tspan></text>
+<circle cx="1287" cy="1790.00" r="3.2" fill="#B5537A"/>
+<text class="leaf" x="1296" y="1793.50">2014 Leveraging dynamic slicing to enhance indirect branch prediction <tspan fill="#64748b">[BTB / Fetch / Target]</tspan></text>
+<circle cx="1287" cy="1808.00" r="3.2" fill="#B5537A"/>
+<text class="leaf" x="1296" y="1811.50">2010 Value based btb indexing for indirect jump prediction <tspan fill="#64748b">[BTB / Fetch / Target]</tspan></text>
+<circle cx="1287" cy="1826.00" r="3.2" fill="#B5537A"/>
+<text class="leaf" x="1296" y="1829.50">2012 Compiler techniques to improve dynamic branch prediction for indirect jump and call instr... <tspan fill="#64748b">[BTB / Fetch / Target]</tspan></text>
+<circle cx="1287" cy="1844.00" r="3.2" fill="#B5537A"/>
+<text class="leaf" x="1296" y="1847.50">2012 Improve indirect branch prediction with private cache in dynamic binary translation <tspan fill="#64748b">[BTB / Fetch / Target]</tspan></text>
+<circle cx="1287" cy="1862.00" r="3.2" fill="#B5537A"/>
+<text class="leaf" x="1296" y="1865.50">2013 Branch prediction directed dynamic instruction cache locking for embedded systems <tspan fill="#64748b">[BTB / Fetch / Target]</tspan></text>
+<circle cx="1287" cy="1880.00" r="3.2" fill="#B5537A"/>
+<text class="leaf" x="1296" y="1883.50">2006 Branch predictor guided instruction decoding <tspan fill="#64748b">[BTB / Fetch / Target]</tspan></text>
+<circle cx="1287" cy="1898.00" r="3.2" fill="#B5537A"/>
+<text class="leaf" x="1296" y="1901.50">1994 Fast and accurate instruction fetch and branch prediction <tspan fill="#64748b">[BTB / Fetch / Target]</tspan></text>
+<circle cx="1287" cy="1916.00" r="3.2" fill="#B5537A"/>
+<text class="leaf" x="1296" y="1919.50">1997 Instruction prefetching using branch prediction information <tspan fill="#64748b">[BTB / Fetch / Target]</tspan></text>
+<circle cx="1287" cy="1934.00" r="3.2" fill="#B5537A"/>
+<text class="leaf" x="1296" y="1937.50">2007 A branch target instruction prefetching technique for improved performance <tspan fill="#64748b">[BTB / Fetch / Target]</tspan></text>
+<circle cx="1287" cy="1952.00" r="3.2" fill="#B5537A"/>
+<text class="leaf" x="1296" y="1955.50">2012 B fetch branch prediction directed prefetching for in order processors <tspan fill="#64748b">[BTB / Fetch / Target]</tspan></text>
+<circle cx="1287" cy="1970.00" r="3.2" fill="#B5537A"/>
+<text class="leaf" x="1296" y="1973.50">2014 B fetch branch prediction directed prefetching for chip multiprocessors <tspan fill="#64748b">[BTB / Fetch / Target]</tspan></text>
+<circle cx="1287" cy="1988.00" r="3.2" fill="#B5537A"/>
+<text class="leaf" x="1296" y="1991.50">2014 Increasing the instruction fetch rate via multiple branch prediction and a branch address... <tspan fill="#64748b">[BTB / Fetch / Target]</tspan></text>
+<circle cx="1287" cy="2006.00" r="3.2" fill="#B5537A"/>
+<text class="leaf" x="1296" y="2009.50">1993 Increasing the instruction fetch rate via multiple branch prediction and a branch address... <tspan fill="#64748b">[BTB / Fetch / Target]</tspan></text>
+<circle cx="1287" cy="2024.00" r="3.2" fill="#B5537A"/>
+<text class="leaf" x="1296" y="2027.50">1996 Multiple block ahead branch predictors <tspan fill="#64748b">[BTB / Fetch / Target]</tspan></text>
+<circle cx="1287" cy="2042.00" r="3.2" fill="#B5537A"/>
+<text class="leaf" x="1296" y="2045.50">2000 Completion time multiple branch prediction for enhancing trace cache performance <tspan fill="#64748b">[BTB / Fetch / Target]</tspan></text>
+<circle cx="1287" cy="2060.00" r="3.2" fill="#D18B25"/>
+<text class="leaf" x="1296" y="2063.50">1995 The performance of counter and correlation based schemes for branch target buffers <tspan fill="#64748b">[Early Correlation / Two-Level Foundations]</tspan></text>
+<circle cx="1287" cy="2078.00" r="3.2" fill="#B5537A"/>
+<text class="leaf" x="1296" y="2081.50">1991 Strategies for branch target buffers <tspan fill="#64748b">[BTB / Fetch / Target]</tspan></text>
+<circle cx="1287" cy="2096.00" r="3.2" fill="#B5537A"/>
+<text class="leaf" x="1296" y="2099.50">1993 Branch target buffer design and optimization <tspan fill="#64748b">[BTB / Fetch / Target]</tspan></text>
+<circle cx="1287" cy="2114.00" r="3.2" fill="#B5537A"/>
+<text class="leaf" x="1296" y="2117.50">1997 Partial resolution in branch target buffers <tspan fill="#64748b">[BTB / Fetch / Target]</tspan></text>
+<circle cx="1287" cy="2132.00" r="3.2" fill="#B5537A"/>
+<text class="leaf" x="1296" y="2135.50">1995 Partial resolution in branch target buffers <tspan fill="#64748b">[BTB / Fetch / Target]</tspan></text>
+<circle cx="1287" cy="2150.00" r="3.2" fill="#B5537A"/>
+<text class="leaf" x="1296" y="2153.50">2013 A cam based separated btb for a superscalar processor <tspan fill="#64748b">[BTB / Fetch / Target]</tspan></text>
+<circle cx="1287" cy="2168.00" r="3.2" fill="#8E5B3A"/>
+<text class="leaf" x="1296" y="2171.50">2013 Dynamic btb resizing for variable stages superscalar architecture <tspan fill="#64748b">[Energy-Aware Predictor and Fetch Design]</tspan></text>
+<circle cx="1287" cy="2186.00" r="3.2" fill="#B5537A"/>
+<text class="leaf" x="1296" y="2189.50">2016 Recovery of performance degradation in defective branch target buffers <tspan fill="#64748b">[BTB / Fetch / Target]</tspan></text>
+<circle cx="1287" cy="2204.00" r="3.2" fill="#B5537A"/>
+<text class="leaf" x="1296" y="2207.50">2024 Avm btb adaptive and virtualized multi level branch target buffer <tspan fill="#64748b">[BTB / Fetch / Target]</tspan></text>
+<circle cx="1287" cy="2222.00" r="3.2" fill="#B5537A"/>
+<text class="leaf" x="1296" y="2225.50">2023 Branch target buffer organizations <tspan fill="#64748b">[BTB / Fetch / Target]</tspan></text>
+<circle cx="1287" cy="2240.00" r="3.2" fill="#4F8A5B"/>
+<text class="leaf" x="1296" y="2243.50">2021 Pdede partitioned deduplicated delta branch target buffer <tspan fill="#64748b">[Modern Industrial / Security-Aware Predic...]</tspan></text>
+<circle cx="1287" cy="2258.00" r="3.2" fill="#8E5B3A"/>
+<text class="leaf" x="1296" y="2261.50">2009 Power aware branch target prediction using a new btb architecture <tspan fill="#64748b">[Energy-Aware Predictor and Fetch Design]</tspan></text>
+<circle cx="1287" cy="2276.00" r="3.2" fill="#B5537A"/>
+<text class="leaf" x="1296" y="2279.50">2007 Reducing misprediction penalty in the branch target buffer <tspan fill="#64748b">[BTB / Fetch / Target]</tspan></text>
+<circle cx="1287" cy="2294.00" r="3.2" fill="#536B82"/>
+<text class="leaf" x="1296" y="2297.50">2017 Bpsim an integrated missrate area and power simulator for branch predictor <tspan fill="#64748b">[TAGE and Soft-Processor Implementations]</tspan></text>
+<circle cx="1287" cy="2312.00" r="3.2" fill="#536B82"/>
+<text class="leaf" x="1296" y="2315.50">2017 Simplebp a lightweight branch prediction simulator for effective design exploration <tspan fill="#64748b">[TAGE and Soft-Processor Implementations]</tspan></text>
+<circle cx="1287" cy="2330.00" r="3.2" fill="#536B82"/>
+<text class="leaf" x="1296" y="2333.50">2017 Effective optimization of branch predictors through lightweight simulation <tspan fill="#64748b">[TAGE and Soft-Processor Implementations]</tspan></text>
+<circle cx="1287" cy="2348.00" r="3.2" fill="#536B82"/>
+<text class="leaf" x="1296" y="2351.50">2017 Design space exploration of tage branch predictor with ultra small ram <tspan fill="#64748b">[TAGE and Soft-Processor Implementations]</tspan></text>
+<circle cx="1287" cy="2366.00" r="3.2" fill="#536B82"/>
+<text class="leaf" x="1296" y="2369.50">2019 An efficient implementation of a tage branch predictor for soft processors on fpga <tspan fill="#64748b">[TAGE and Soft-Processor Implementations]</tspan></text>
+<circle cx="1287" cy="2384.00" r="3.2" fill="#536B82"/>
+<text class="leaf" x="1296" y="2387.50">2014 Advanced branch predictors for soft processors <tspan fill="#64748b">[TAGE and Soft-Processor Implementations]</tspan></text>
+<circle cx="1287" cy="2402.00" r="3.2" fill="#536B82"/>
+<text class="leaf" x="1296" y="2405.50">2013 Low cost high performance branch predictors for soft processors <tspan fill="#64748b">[TAGE and Soft-Processor Implementations]</tspan></text>
+<circle cx="1287" cy="2420.00" r="3.2" fill="#536B82"/>
+<text class="leaf" x="1296" y="2423.50">2020 A reconfigurable branch predictor for spatial computing architectures <tspan fill="#64748b">[TAGE and Soft-Processor Implementations]</tspan></text>
+<circle cx="1287" cy="2438.00" r="3.2" fill="#536B82"/>
+<text class="leaf" x="1296" y="2441.50">2019 Comparing branch predictors for distributed controlled coarse grained reconfigurable arrays <tspan fill="#64748b">[TAGE and Soft-Processor Implementations]</tspan></text>
+<circle cx="1287" cy="2456.00" r="3.2" fill="#536B82"/>
+<text class="leaf" x="1296" y="2459.50">2021 Design of a high performance branch predictor based on global history considering hardwar... <tspan fill="#64748b">[TAGE and Soft-Processor Implementations]</tspan></text>
+<circle cx="1287" cy="2474.00" r="3.2" fill="#536B82"/>
+<text class="leaf" x="1296" y="2477.50">2019 A branch predictor design to improve prediction rate by reducing index aliasing in applic... <tspan fill="#64748b">[TAGE and Soft-Processor Implementations]</tspan></text>
+<circle cx="1287" cy="2492.00" r="3.2" fill="#536B82"/>
+<text class="leaf" x="1296" y="2495.50">2017 A high performance branch predictor design considering memory capacity limitations <tspan fill="#64748b">[TAGE and Soft-Processor Implementations]</tspan></text>
+<circle cx="1287" cy="2510.00" r="3.2" fill="#536B82"/>
+<text class="leaf" x="1296" y="2513.50">2015 Performance improvement using two level branch predictor on the mobile processor <tspan fill="#64748b">[TAGE and Soft-Processor Implementations]</tspan></text>
+<circle cx="1287" cy="2528.00" r="3.2" fill="#536B82"/>
+<text class="leaf" x="1296" y="2531.50">2019 Reduced hardware hybrid branch predictor design simulation analysis <tspan fill="#64748b">[TAGE and Soft-Processor Implementations]</tspan></text>
+<circle cx="1287" cy="2546.00" r="3.2" fill="#536B82"/>
+<text class="leaf" x="1296" y="2549.50">2017 Performance of branch predictors of a cpu <tspan fill="#64748b">[TAGE and Soft-Processor Implementations]</tspan></text>
+<circle cx="1287" cy="2564.00" r="3.2" fill="#536B82"/>
+<text class="leaf" x="1296" y="2567.50">2017 Design implementation and performance comparison of different branch predictors on pipeli... <tspan fill="#64748b">[TAGE and Soft-Processor Implementations]</tspan></text>
+<circle cx="1287" cy="2582.00" r="3.2" fill="#6E56A5"/>
+<text class="leaf" x="1296" y="2585.50">2022 Exploration of performance of dynamic branch predictors used in mitigating cost of branching <tspan fill="#64748b">[Dynamic / Static Predictor Characterization]</tspan></text>
+<circle cx="1287" cy="2600.00" r="3.2" fill="#6E56A5"/>
+<text class="leaf" x="1296" y="2603.50">2019 Implemented static branch prediction schemes for the parallelism processors <tspan fill="#64748b">[Dynamic / Static Predictor Characterization]</tspan></text>
+<circle cx="1287" cy="2618.00" r="3.2" fill="#6E56A5"/>
+<text class="leaf" x="1296" y="2621.50">2019 Dynamic branch prediction for embedded system applications <tspan fill="#64748b">[Dynamic / Static Predictor Characterization]</tspan></text>
+<circle cx="1287" cy="2636.00" r="3.2" fill="#6E56A5"/>
+<text class="leaf" x="1296" y="2639.50">2023 Branch prediction in cpu pipelining <tspan fill="#64748b">[Dynamic / Static Predictor Characterization]</tspan></text>
+<circle cx="1287" cy="2654.00" r="3.2" fill="#6E56A5"/>
+<text class="leaf" x="1296" y="2657.50">2013 Dynamic branch prediction modeller for risc architecture <tspan fill="#64748b">[Dynamic / Static Predictor Characterization]</tspan></text>
+<circle cx="1287" cy="2672.00" r="3.2" fill="#6E56A5"/>
+<text class="leaf" x="1296" y="2675.50">2014 Jts based static branch prediction <tspan fill="#64748b">[Dynamic / Static Predictor Characterization]</tspan></text>
+<circle cx="1287" cy="2690.00" r="3.2" fill="#6E56A5"/>
+<text class="leaf" x="1296" y="2693.50">2013 Dynamic branch prediction for high level synthesis <tspan fill="#64748b">[Dynamic / Static Predictor Characterization]</tspan></text>
+<circle cx="1287" cy="2708.00" r="3.2" fill="#6E56A5"/>
+<text class="leaf" x="1296" y="2711.50">2017 Dual decode architecture for dynamic branch prediction <tspan fill="#64748b">[Dynamic / Static Predictor Characterization]</tspan></text>
+<circle cx="1287" cy="2726.00" r="3.2" fill="#6E56A5"/>
+<text class="leaf" x="1296" y="2729.50">2018 Decoupled branch predictor for embedded dsp <tspan fill="#64748b">[Dynamic / Static Predictor Characterization]</tspan></text>
+<circle cx="1287" cy="2744.00" r="3.2" fill="#6E56A5"/>
+<text class="leaf" x="1296" y="2747.50">2023 Enhancing microarchitecture performance through synergistic dynamic branch prediction and... <tspan fill="#64748b">[Dynamic / Static Predictor Characterization]</tspan></text>
+<circle cx="1287" cy="2762.00" r="3.2" fill="#6E56A5"/>
+<text class="leaf" x="1296" y="2765.50">2025 Combining static and simple dynamic branch prediction techniques for improved efficiency... <tspan fill="#64748b">[Dynamic / Static Predictor Characterization]</tspan></text>
+<circle cx="1287" cy="2780.00" r="3.2" fill="#536B82"/>
+<text class="leaf" x="1296" y="2783.50">2024 Llm based end to end branch predictor optimization generator <tspan fill="#64748b">[TAGE and Soft-Processor Implementations]</tspan></text>
+<circle cx="1287" cy="2798.00" r="3.2" fill="#536B82"/>
+<text class="leaf" x="1296" y="2801.50">2022 Analysis and optimization of the branch prediction unit of swerv eh1 <tspan fill="#64748b">[TAGE and Soft-Processor Implementations]</tspan></text>
+<circle cx="1287" cy="2816.00" r="3.2" fill="#536B82"/>
+<text class="leaf" x="1296" y="2819.50">2025 Research and design of a dynamic branch predictor based on the risc v instruction set <tspan fill="#64748b">[TAGE and Soft-Processor Implementations]</tspan></text>
+<circle cx="1287" cy="2834.00" r="3.2" fill="#536B82"/>
+<text class="leaf" x="1296" y="2837.50">2025 Design of a hybrid branch prediction architecture for risc v processors <tspan fill="#64748b">[TAGE and Soft-Processor Implementations]</tspan></text>
+<circle cx="1287" cy="2852.00" r="3.2" fill="#536B82"/>
+<text class="leaf" x="1296" y="2855.50">2022 An optimized risc v processor with five stage pipelining using tournament branch predicto... <tspan fill="#64748b">[TAGE and Soft-Processor Implementations]</tspan></text>
+<circle cx="1287" cy="2870.00" r="3.2" fill="#536B82"/>
+<text class="leaf" x="1296" y="2873.50">2026 Enhancing branch prediction accuracy and efficiency in risc v processors using novelbp <tspan fill="#64748b">[TAGE and Soft-Processor Implementations]</tspan></text>
+<circle cx="1287" cy="2888.00" r="3.2" fill="#536B82"/>
+<text class="leaf" x="1296" y="2891.50">2023 Mispredtable a side branch predictor to tage in multithreading processors <tspan fill="#64748b">[TAGE and Soft-Processor Implementations]</tspan></text>
+<circle cx="1287" cy="2906.00" r="3.2" fill="#536B82"/>
+<text class="leaf" x="1296" y="2909.50">2026 Vla tage a power efficient branch predictor with vector loop awareness <tspan fill="#64748b">[TAGE and Soft-Processor Implementations]</tspan></text>
+<circle cx="1287" cy="2924.00" r="3.2" fill="#6E56A5"/>
+<text class="leaf" x="1296" y="2927.50">2017 Branch prediction migration for multi core architectures <tspan fill="#64748b">[Dynamic / Static Predictor Characterization]</tspan></text>
+<circle cx="1287" cy="2942.00" r="3.2" fill="#6E56A5"/>
+<text class="leaf" x="1296" y="2945.50">2018 Improving branch prediction accuracy on multi core architectures for big data <tspan fill="#64748b">[Dynamic / Static Predictor Characterization]</tspan></text>
+<circle cx="1287" cy="2960.00" r="3.2" fill="#536B82"/>
+<text class="leaf" x="1296" y="2963.50">2010 Design of a register update unit and a branch prediction unit of a microprocessor based o... <tspan fill="#64748b">[TAGE and Soft-Processor Implementations]</tspan></text>
+<circle cx="1287" cy="2978.00" r="3.2" fill="#536B82"/>
+<text class="leaf" x="1296" y="2981.50">2010 Design of a branch prediction unit of a microprocessor based on superscalar architecture... <tspan fill="#64748b">[TAGE and Soft-Processor Implementations]</tspan></text>
+<circle cx="1287" cy="2996.00" r="3.2" fill="#536B82"/>
+<text class="leaf" x="1296" y="2999.50">2010 The research and design of branch prediction based on multicore heterogeneous <tspan fill="#64748b">[TAGE and Soft-Processor Implementations]</tspan></text>
+<circle cx="1287" cy="3014.00" r="3.2" fill="#536B82"/>
+<text class="leaf" x="1296" y="3017.50">2009 The new kind structure design and research of loop and b cache based on gas branch predic... <tspan fill="#64748b">[TAGE and Soft-Processor Implementations]</tspan></text>
+<circle cx="1287" cy="3032.00" r="3.2" fill="#536B82"/>
+<text class="leaf" x="1296" y="3035.50">2011 The study of hierarchical branch prediction architecture <tspan fill="#64748b">[TAGE and Soft-Processor Implementations]</tspan></text>
+<circle cx="1287" cy="3050.00" r="3.2" fill="#B5537A"/>
+<text class="leaf" x="1296" y="3053.50">2013 Two level bulk preload branch prediction <tspan fill="#64748b">[BTB / Fetch / Target]</tspan></text>
+<circle cx="1287" cy="3068.00" r="3.2" fill="#B5537A"/>
+<text class="leaf" x="1296" y="3071.50">2018 Exploring predictive replacement policies for instruction cache and branch target buffer <tspan fill="#64748b">[BTB / Fetch / Target]</tspan></text>
+<circle cx="1287" cy="3086.00" r="3.2" fill="#647A2E"/>
+<text class="leaf" x="1296" y="3089.50">2016 Badgr a practical ghr implementation for tage branch predictors <tspan fill="#64748b">[Long Global-History / GEHL-TAGE Evolution]</tspan></text>
+<circle cx="1287" cy="3104.00" r="3.2" fill="#4F8A5B"/>
+<text class="leaf" x="1296" y="3107.50">2024 Against the current introducing reversibility to superscalar processors via reversible br... <tspan fill="#64748b">[Modern Industrial / Security-Aware Predic...]</tspan></text>
+<circle cx="1287" cy="3122.00" r="3.2" fill="#536B82"/>
+<text class="leaf" x="1296" y="3125.50">2024 Out of order and recursive ras a return address stack design on high performance processor <tspan fill="#64748b">[TAGE and Soft-Processor Implementations]</tspan></text>
+<circle cx="1287" cy="3140.00" r="3.2" fill="#B5537A"/>
+<text class="leaf" x="1296" y="3143.50">2012 Self aligning return address stack <tspan fill="#64748b">[BTB / Fetch / Target]</tspan></text>
+<circle cx="1287" cy="3158.00" r="3.2" fill="#B5537A"/>
+<text class="leaf" x="1296" y="3161.50">2008 Speculative return address stack management revisited <tspan fill="#64748b">[BTB / Fetch / Target]</tspan></text>
+<circle cx="1287" cy="3176.00" r="3.2" fill="#B5537A"/>
+<text class="leaf" x="1296" y="3179.50">2008 Mechanism for return stack and branch history corrections under misprediction in deep pip... <tspan fill="#64748b">[BTB / Fetch / Target]</tspan></text>
+<circle cx="1287" cy="3194.00" r="3.2" fill="#B5537A"/>
+<text class="leaf" x="1296" y="3197.50">2005 Fast branch misprediction recovery in out of order superscalar processors <tspan fill="#64748b">[BTB / Fetch / Target]</tspan></text>
+<circle cx="1287" cy="3212.00" r="3.2" fill="#A4452F"/>
+<text class="leaf" x="1296" y="3215.50">2018 Stuck at 0 1 trojans on return address stack <tspan fill="#64748b">[Return-Stack Hardware Trojan Outlier]</tspan></text>
+<circle cx="1287" cy="3230.00" r="3.2" fill="#2F6F9F"/>
+<text class="leaf" x="1296" y="3233.50">2005 A reliable return address stack <tspan fill="#64748b">[Return Stack Buffer Attacks and Defenses]</tspan></text>
+<circle cx="1287" cy="3248.00" r="3.2" fill="#2F6F9F"/>
+<text class="leaf" x="1296" y="3251.50">2004 Repairing return address stack for buffer overflow protection <tspan fill="#64748b">[Return Stack Buffer Attacks and Defenses]</tspan></text>
+<circle cx="1287" cy="3266.00" r="3.2" fill="#2F6F9F"/>
+<text class="leaf" x="1296" y="3269.50">2019 High efficiency low noise meltdown attack by using a return stack buffer <tspan fill="#64748b">[Return Stack Buffer Attacks and Defenses]</tspan></text>
+<circle cx="1287" cy="3284.00" r="3.2" fill="#2F6F9F"/>
+<text class="leaf" x="1296" y="3287.50">2019 Reinforcing meltdown attack by using a return stack buffer <tspan fill="#64748b">[Return Stack Buffer Attacks and Defenses]</tspan></text>
+<circle cx="1287" cy="3302.00" r="3.2" fill="#2F6F9F"/>
+<text class="leaf" x="1296" y="3305.50">2024 Spectre returns speculation attacks using the return stack buffer <tspan fill="#64748b">[Return Stack Buffer Attacks and Defenses]</tspan></text>
+<circle cx="1287" cy="3320.00" r="3.2" fill="#2F6F9F"/>
+<text class="leaf" x="1296" y="3323.50">2018 Spectre returns speculation attacks using the return stack buffer <tspan fill="#64748b">[Return Stack Buffer Attacks and Defenses]</tspan></text>
+<circle cx="1287" cy="3338.00" r="3.2" fill="#2F6F9F"/>
+<text class="leaf" x="1296" y="3341.50">2018 Ret2spec <tspan fill="#64748b">[Return Stack Buffer Attacks and Defenses]</tspan></text>
+<circle cx="1287" cy="3356.00" r="3.2" fill="#2F6F9F"/>
+<text class="leaf" x="1296" y="3359.50">2022 Retbleed arbitrary speculative code execution with return instructions <tspan fill="#64748b">[Return Stack Buffer Attacks and Defenses]</tspan></text>
+<circle cx="1287" cy="3374.00" r="3.2" fill="#7B6D30"/>
+<text class="leaf" x="1296" y="3377.50">2019 Jumpswitches restoring the performance of indirect branches in the era of spectre <tspan fill="#64748b">[Branch Predictor Side Channels and Mitiga...]</tspan></text>
+<circle cx="1287" cy="3392.00" r="3.2" fill="#7B6D30"/>
+<text class="leaf" x="1296" y="3395.50">2025 Index randomization with dual sram puf for spectre mitigation in risc v branch predictors <tspan fill="#64748b">[Branch Predictor Side Channels and Mitiga...]</tspan></text>
+<circle cx="1287" cy="3410.00" r="3.2" fill="#7B6D30"/>
+<text class="leaf" x="1296" y="3413.50">2017 Inferring fine grained control flow inside sgx enclaves with branch shadowing <tspan fill="#64748b">[Branch Predictor Side Channels and Mitiga...]</tspan></text>
+<circle cx="1287" cy="3428.00" r="3.2" fill="#7B6D30"/>
+<text class="leaf" x="1296" y="3431.50">2007 Countermeasures against branch target buffer attacks <tspan fill="#64748b">[Branch Predictor Side Channels and Mitiga...]</tspan></text>
+<circle cx="1287" cy="3446.00" r="3.2" fill="#7B6D30"/>
+<text class="leaf" x="1296" y="3449.50">2014 The micro architectural support countermeasures against the branch prediction analysis at... <tspan fill="#64748b">[Branch Predictor Side Channels and Mitiga...]</tspan></text>
+<circle cx="1287" cy="3464.00" r="3.2" fill="#7B6D30"/>
+<text class="leaf" x="1296" y="3467.50">2007 On the power of simple branch prediction analysis <tspan fill="#64748b">[Branch Predictor Side Channels and Mitiga...]</tspan></text>
+<circle cx="1287" cy="3482.00" r="3.2" fill="#7B6D30"/>
+<text class="leaf" x="1296" y="3485.50">2007 Augmenting branch predictor to secure program execution <tspan fill="#64748b">[Branch Predictor Side Channels and Mitiga...]</tspan></text>
+<circle cx="1287" cy="3500.00" r="3.2" fill="#7B6D30"/>
+<text class="leaf" x="1296" y="3503.50">2018 Detecting code reuse attacks with branch prediction <tspan fill="#64748b">[Branch Predictor Side Channels and Mitiga...]</tspan></text>
+<circle cx="1287" cy="3518.00" r="3.2" fill="#7B6D30"/>
+<text class="leaf" x="1296" y="3521.50">2016 Jump over aslr attacking branch predictors to bypass aslr <tspan fill="#64748b">[Branch Predictor Side Channels and Mitiga...]</tspan></text>
+<circle cx="1287" cy="3536.00" r="3.2" fill="#7B6D30"/>
+<text class="leaf" x="1296" y="3539.50">2023 Inception exposing new attack surfaces with training in transient execution <tspan fill="#64748b">[Branch Predictor Side Channels and Mitiga...]</tspan></text>
+<circle cx="1287" cy="3554.00" r="3.2" fill="#7B6D30"/>
+<text class="leaf" x="1296" y="3557.50">2020 Exploring branch predictors for constructing transient execution trojans <tspan fill="#64748b">[Branch Predictor Side Channels and Mitiga...]</tspan></text>
+<circle cx="1287" cy="3572.00" r="3.2" fill="#7B6D30"/>
+<text class="leaf" x="1296" y="3575.50">2023 You cannot always win the race analyzing mitigations for branch target prediction attacks <tspan fill="#64748b">[Branch Predictor Side Channels and Mitiga...]</tspan></text>
+<circle cx="1287" cy="3590.00" r="3.2" fill="#7B6D30"/>
+<text class="leaf" x="1296" y="3593.50">2022 Branch history injection on the effectiveness of hardware mitigations against cross privi... <tspan fill="#64748b">[Branch Predictor Side Channels and Mitiga...]</tspan></text>
+<circle cx="1287" cy="3608.00" r="3.2" fill="#7B6D30"/>
+<text class="leaf" x="1296" y="3611.50">2024 Indirector high precision branch target injection attacks exploiting the indirect branch... <tspan fill="#64748b">[Branch Predictor Side Channels and Mitiga...]</tspan></text>
+<circle cx="1287" cy="3626.00" r="3.2" fill="#7B6D30"/>
+<text class="leaf" x="1296" y="3629.50">2023 All your pc are belong to us exploiting non control transfer instruction btb updates for... <tspan fill="#64748b">[Branch Predictor Side Channels and Mitiga...]</tspan></text>
+<circle cx="1287" cy="3644.00" r="3.2" fill="#7B6D30"/>
+<text class="leaf" x="1296" y="3647.50">2023 Beknight guarding against information leakage in speculatively updated branch predictors <tspan fill="#64748b">[Branch Predictor Side Channels and Mitiga...]</tspan></text>
+<circle cx="1287" cy="3662.00" r="3.2" fill="#7B6D30"/>
+<text class="leaf" x="1296" y="3665.50">2022 Stbpu a reasonably secure branch prediction unit <tspan fill="#64748b">[Branch Predictor Side Channels and Mitiga...]</tspan></text>
+<circle cx="1287" cy="3680.00" r="3.2" fill="#7B6D30"/>
+<text class="leaf" x="1296" y="3683.50">2026 Cibpu a conflict invisible secure branch prediction unit <tspan fill="#64748b">[Branch Predictor Side Channels and Mitiga...]</tspan></text>
+<circle cx="1287" cy="3698.00" r="3.2" fill="#7B6D30"/>
+<text class="leaf" x="1296" y="3701.50">2022 Hybp hybrid isolation randomization secure branch predictor <tspan fill="#64748b">[Branch Predictor Side Channels and Mitiga...]</tspan></text>
+<circle cx="1287" cy="3716.00" r="3.2" fill="#7B6D30"/>
+<text class="leaf" x="1296" y="3719.50">2021 A lightweight isolation mechanism for secure branch predictors <tspan fill="#64748b">[Branch Predictor Side Channels and Mitiga...]</tspan></text>
+<circle cx="1287" cy="3734.00" r="3.2" fill="#7B6D30"/>
+<text class="leaf" x="1296" y="3737.50">2022 Lightweight and secure branch predictors against spectre attacks <tspan fill="#64748b">[Branch Predictor Side Channels and Mitiga...]</tspan></text>
+<circle cx="1287" cy="3752.00" r="3.2" fill="#7B6D30"/>
+<text class="leaf" x="1296" y="3755.50">2025 A low cost secure branch predictor to mitigate the speculative attacks by disrupting setu... <tspan fill="#64748b">[Branch Predictor Side Channels and Mitiga...]</tspan></text>
+<circle cx="1287" cy="3770.00" r="3.2" fill="#7B6D30"/>
+<text class="leaf" x="1296" y="3773.50">2025 Hsbp a hybrid secure branch predictor design against transient execution attacks <tspan fill="#64748b">[Branch Predictor Side Channels and Mitiga...]</tspan></text>
+<circle cx="1287" cy="3788.00" r="3.2" fill="#7B6D30"/>
+<text class="leaf" x="1296" y="3791.50">2025 Systematic analysis of moving target defenses for branch prediction attacks <tspan fill="#64748b">[Branch Predictor Side Channels and Mitiga...]</tspan></text>
+<circle cx="1287" cy="3806.00" r="3.2" fill="#7B6D30"/>
+<text class="leaf" x="1296" y="3809.50">2025 Unveiling and evaluating vulnerabilities in branch predictors via a three step modeling m... <tspan fill="#64748b">[Branch Predictor Side Channels and Mitiga...]</tspan></text>
+<circle cx="1287" cy="3824.00" r="3.2" fill="#7B6D30"/>
+<text class="leaf" x="1296" y="3827.50">2024 Modeling derivation and automated analysis of branch predictor security vulnerabilities <tspan fill="#64748b">[Branch Predictor Side Channels and Mitiga...]</tspan></text>
+<circle cx="1287" cy="3842.00" r="3.2" fill="#7B6D30"/>
+<text class="leaf" x="1296" y="3845.50">2024 Reverse engineering branch prediction capabilities in modern micro architectures <tspan fill="#64748b">[Branch Predictor Side Channels and Mitiga...]</tspan></text>
+<circle cx="1287" cy="3860.00" r="3.2" fill="#7B6D30"/>
+<text class="leaf" x="1296" y="3863.50">2022 Research on security technology of processor branch prediction <tspan fill="#64748b">[Branch Predictor Side Channels and Mitiga...]</tspan></text>
+<circle cx="1287" cy="3878.00" r="3.2" fill="#7B6D30"/>
+<text class="leaf" x="1296" y="3881.50">2018 Branchscope <tspan fill="#64748b">[Branch Predictor Side Channels and Mitiga...]</tspan></text>
+<circle cx="1287" cy="3896.00" r="3.2" fill="#7B6D30"/>
+<text class="leaf" x="1296" y="3899.50">2021 Leaking secrets through modern branch predictor in the speculative world <tspan fill="#64748b">[Branch Predictor Side Channels and Mitiga...]</tspan></text>
+<circle cx="1287" cy="3914.00" r="3.2" fill="#7B6D30"/>
+<text class="leaf" x="1296" y="3917.50">2025 Exploiting inaccurate branch history in side channel attacks <tspan fill="#64748b">[Branch Predictor Side Channels and Mitiga...]</tspan></text>
+<circle cx="1287" cy="3932.00" r="3.2" fill="#7B6D30"/>
+<text class="leaf" x="1296" y="3935.50">2025 A survey of side channel attacks on branch prediction units <tspan fill="#64748b">[Branch Predictor Side Channels and Mitiga...]</tspan></text>
+<circle cx="1287" cy="3950.00" r="3.2" fill="#7B6D30"/>
+<text class="leaf" x="1296" y="3953.50">2025 Branchgauge modeling and quantifying side channel leakage in randomization based secure b... <tspan fill="#64748b">[Branch Predictor Side Channels and Mitiga...]</tspan></text>
+<circle cx="1287" cy="3968.00" r="3.2" fill="#7B6D30"/>
+<text class="leaf" x="1296" y="3971.50">2026 Microarchitectural espionage fpga based security analysis of branch prediction in risc v... <tspan fill="#64748b">[Branch Predictor Side Channels and Mitiga...]</tspan></text>
+<circle cx="1287" cy="3986.00" r="3.2" fill="#7B6D30"/>
+<text class="leaf" x="1296" y="3989.50">2024 Pathfinder high resolution control flow attacks exploiting the conditional branch predictor <tspan fill="#64748b">[Branch Predictor Side Channels and Mitiga...]</tspan></text>
+<circle cx="1287" cy="4004.00" r="3.2" fill="#7B6D30"/>
+<text class="leaf" x="1296" y="4007.50">2023 Half half demystifying intels directional branch predictors for fast secure partitioned e... <tspan fill="#64748b">[Branch Predictor Side Channels and Mitiga...]</tspan></text>
+<circle cx="1287" cy="4022.00" r="3.2" fill="#7B6D30"/>
+<text class="leaf" x="1296" y="4025.50">2015 Covert channels through branch predictors <tspan fill="#64748b">[Branch Predictor Side Channels and Mitiga...]</tspan></text>
+<circle cx="1287" cy="4040.00" r="3.2" fill="#7B6D30"/>
+<text class="leaf" x="1296" y="4043.50">2016 Understanding and mitigating covert channels through branch predictors <tspan fill="#64748b">[Branch Predictor Side Channels and Mitiga...]</tspan></text>
+<circle cx="1287" cy="4058.00" r="3.2" fill="#7B6D30"/>
+<text class="leaf" x="1296" y="4061.50">2020 Branch prediction attack on blinded scalar multiplication <tspan fill="#64748b">[Branch Predictor Side Channels and Mitiga...]</tspan></text>
+<circle cx="1287" cy="4076.00" r="3.2" fill="#7B6D30"/>
+<text class="leaf" x="1296" y="4079.50">2021 Sempe secure multi path execution architecture for removing conditional branch side channels <tspan fill="#64748b">[Branch Predictor Side Channels and Mitiga...]</tspan></text>
+<circle cx="1287" cy="4094.00" r="3.2" fill="#7B6D30"/>
+<text class="leaf" x="1296" y="4097.50">2024 Autoguard a secure implementation of the conditional branch instruction <tspan fill="#64748b">[Branch Predictor Side Channels and Mitiga...]</tspan></text>
+<circle cx="1287" cy="4112.00" r="3.2" fill="#B5537A"/>
+<text class="leaf" x="1296" y="4115.50">1994 Guarded execution and branch prediction in dynamic ilp processors <tspan fill="#64748b">[Static Prediction and Compiler Control-Fl...]</tspan></text>
+<circle cx="1287" cy="4130.00" r="3.2" fill="#C94C4C"/>
+<text class="leaf" x="1296" y="4133.50">2002 Predicting conditional branch outcomes on a sobel edge detecting filter <tspan fill="#64748b">[Sobel Edge-Detection Branch Behavior]</tspan></text>
+<circle cx="1287" cy="4148.00" r="3.2" fill="#D18B25"/>
+<text class="leaf" x="1296" y="4151.50">2010 Real time unobtrusive program execution trace compression using branch predictor events <tspan fill="#64748b">[Program Trace Compression and Debugging]</tspan></text>
+<circle cx="1287" cy="4166.00" r="3.2" fill="#D18B25"/>
+<text class="leaf" x="1296" y="4169.50">2014 Using branch predictors and variable encoding for on the fly program tracing <tspan fill="#64748b">[Program Trace Compression and Debugging]</tspan></text>
+<circle cx="1287" cy="4184.00" r="3.2" fill="#A4452F"/>
+<text class="leaf" x="1296" y="4187.50">2003 Low power branch target buffer for application specific embedded processors <tspan fill="#64748b">[Embedded BTB / Branch-Address Power Reduc...]</tspan></text>
+<circle cx="1287" cy="4202.00" r="3.2" fill="#A4452F"/>
+<text class="leaf" x="1296" y="4205.50">2010 Low power branch predictor for embedded processors <tspan fill="#64748b">[Embedded BTB / Branch-Address Power Reduc...]</tspan></text>
+<circle cx="1287" cy="4220.00" r="3.2" fill="#A4452F"/>
+<text class="leaf" x="1296" y="4223.50">2010 Low power branch prediction for embedded application processors <tspan fill="#64748b">[Embedded BTB / Branch-Address Power Reduc...]</tspan></text>
+<circle cx="1287" cy="4238.00" r="3.2" fill="#A4452F"/>
+<text class="leaf" x="1296" y="4241.50">2006 Power efficient branch prediction through early identification of branch addresses <tspan fill="#64748b">[Embedded BTB / Branch-Address Power Reduc...]</tspan></text>
+<circle cx="1287" cy="4256.00" r="3.2" fill="#377A68"/>
+<text class="leaf" x="1296" y="4259.50">2004 Loop based leakage control for branch predictors <tspan fill="#64748b">[Loop-Based Leakage Energy Control]</tspan></text>
+<circle cx="1287" cy="4274.00" r="3.2" fill="#377A68"/>
+<text class="leaf" x="1296" y="4277.50">2007 Reducing branch predictor leakage energy by exploiting loops <tspan fill="#64748b">[Loop-Based Leakage Energy Control]</tspan></text>
+<circle cx="1287" cy="4292.00" r="3.2" fill="#A4452F"/>
+<text class="leaf" x="1296" y="4295.50">2011 Impact of inaccurate design of branch predictors on processors power consumption <tspan fill="#64748b">[Embedded BTB / Branch-Address Power Reduc...]</tspan></text>
+<circle cx="1287" cy="4310.00" r="3.2" fill="#A06195"/>
+<text class="leaf" x="1296" y="4313.50">2013 Pseudo dual path processing to reduce the branch misprediction penalty in embedded proces... <tspan fill="#64748b">[Embedded Forth Core Outlier]</tspan></text>
+<circle cx="1287" cy="4328.00" r="3.2" fill="#A06195"/>
+<text class="leaf" x="1296" y="4331.50">2014 Branch prediction directed dynamic instruction cache locking for embedded systems <tspan fill="#64748b">[Embedded Forth Core Outlier]</tspan></text>
+<circle cx="1287" cy="4346.00" r="3.2" fill="#2D8B8B"/>
+<text class="leaf" x="1296" y="4349.50">2011 Wcet driven branch prediction aware code positioning <tspan fill="#64748b">[WCET and Timing Predictability]</tspan></text>
+<circle cx="1287" cy="4364.00" r="3.2" fill="#2D8B8B"/>
+<text class="leaf" x="1296" y="4367.50">2015 Persistence based branch misprediction bounds for wcet analysis <tspan fill="#64748b">[WCET and Timing Predictability]</tspan></text>
+<circle cx="1287" cy="4382.00" r="3.2" fill="#2D8B8B"/>
+<text class="leaf" x="1296" y="4385.50">2009 Branch target buffers wcet analysis framework and timing predictability <tspan fill="#64748b">[WCET and Timing Predictability]</tspan></text>
+<circle cx="1287" cy="4400.00" r="3.2" fill="#2D8B8B"/>
+<text class="leaf" x="1296" y="4403.50">2019 Evaluating software diversity in branch prediction analyses for static wcet estimation <tspan fill="#64748b">[WCET and Timing Predictability]</tspan></text>
+<circle cx="1287" cy="4418.00" r="3.2" fill="#B5537A"/>
+<text class="leaf" x="1296" y="4421.50">2009 Dynamic analysis of branch mispredictions in ada <tspan fill="#64748b">[Static Prediction and Compiler Control-Fl...]</tspan></text>
+<circle cx="1287" cy="4436.00" r="3.2" fill="#647A2E"/>
+<text class="leaf" x="1296" y="4439.50">2015 Branch prediction and the performance of interpreters x2014 don t trust folklore <tspan fill="#64748b">[Interpreter Indirect-Branch Prediction]</tspan></text>
+<circle cx="1287" cy="4454.00" r="3.2" fill="#647A2E"/>
+<text class="leaf" x="1296" y="4457.50">2007 Optimizing indirect branch prediction accuracy in virtual machine interpreters <tspan fill="#64748b">[Interpreter Indirect-Branch Prediction]</tspan></text>
+<circle cx="1287" cy="4472.00" r="3.2" fill="#647A2E"/>
+<text class="leaf" x="1296" y="4475.50">2003 Optimizing indirect branch prediction accuracy in virtual machine interpreters <tspan fill="#64748b">[Interpreter Indirect-Branch Prediction]</tspan></text>
+<circle cx="1287" cy="4490.00" r="3.2" fill="#A4452F"/>
+<text class="leaf" x="1296" y="4493.50">2000 Offline program re mapping to improve branch prediction efficiency in embedded systems <tspan fill="#64748b">[Embedded BTB / Branch-Address Power Reduc...]</tspan></text>
+<circle cx="1287" cy="4508.00" r="3.2" fill="#B5537A"/>
+<text class="leaf" x="1296" y="4511.50">1994 Minimizing branch misprediction penalties for superpipelined processors <tspan fill="#64748b">[Static Prediction and Compiler Control-Fl...]</tspan></text>
+<circle cx="1287" cy="4526.00" r="3.2" fill="#B5537A"/>
+<text class="leaf" x="1296" y="4529.50">1993 Experiments with low level speculative computation based on multiple branch prediction <tspan fill="#64748b">[Static Prediction and Compiler Control-Fl...]</tspan></text>
+<circle cx="1287" cy="4544.00" r="3.2" fill="#B5537A"/>
+<text class="leaf" x="1296" y="4547.50">1993 Branch prediction for free <tspan fill="#64748b">[Static Prediction and Compiler Control-Fl...]</tspan></text>
+<circle cx="1287" cy="4562.00" r="3.2" fill="#B5537A"/>
+<text class="leaf" x="1296" y="4565.50">1992 Predicting conditional branch directions from previous runs of a program <tspan fill="#64748b">[Static Prediction and Compiler Control-Fl...]</tspan></text>
+<circle cx="1287" cy="4580.00" r="3.2" fill="#4F8A5B"/>
+<text class="leaf" x="1296" y="4583.50">1998 Retrospective a study of branch prediction strategies <tspan fill="#64748b">[RISC-V / FPGA Predictor Validation]</tspan></text>
+<circle cx="1287" cy="4598.00" r="3.2" fill="#B5537A"/>
+<text class="leaf" x="1296" y="4601.50">2000 Compiler controlled value prediction using branch predictor based confidence <tspan fill="#64748b">[Static Prediction and Compiler Control-Fl...]</tspan></text>
+<circle cx="1287" cy="4616.00" r="3.2" fill="#B5537A"/>
+<text class="leaf" x="1296" y="4619.50">1995 Accurate static branch prediction by value range propagation <tspan fill="#64748b">[Static Prediction and Compiler Control-Fl...]</tspan></text>
+<circle cx="1287" cy="4634.00" r="3.2" fill="#6E56A5"/>
+<text class="leaf" x="1296" y="4637.50">2023 By software branch prediction in loops <tspan fill="#64748b">[Historical MIPS / Branch Prediction Retro...]</tspan></text>
+<circle cx="1287" cy="4652.00" r="3.2" fill="#2F6F9F"/>
+<text class="leaf" x="1296" y="4655.50">2025 Leveraging control flow similarity to reduce branch predictor cold effects in microservices <tspan fill="#64748b">[Sorting and Microservice Control-Flow Beh...]</tspan></text>
+<circle cx="1287" cy="4670.00" r="3.2" fill="#536B82"/>
+<text class="leaf" x="1296" y="4673.50">2014 On the in field test of branch prediction units using the correlated predictor mechanism <tspan fill="#64748b">[Functional BPU / BTB Fault Testing]</tspan></text>
+<circle cx="1287" cy="4688.00" r="3.2" fill="#536B82"/>
+<text class="leaf" x="1296" y="4691.50">2011 On the functional test of branch prediction units based on branch history table <tspan fill="#64748b">[Functional BPU / BTB Fault Testing]</tspan></text>
+<circle cx="1287" cy="4706.00" r="3.2" fill="#536B82"/>
+<text class="leaf" x="1296" y="4709.50">2015 On the functional test of branch prediction units <tspan fill="#64748b">[Functional BPU / BTB Fault Testing]</tspan></text>
+<circle cx="1287" cy="4724.00" r="3.2" fill="#536B82"/>
+<text class="leaf" x="1296" y="4727.50">2013 On the functional test of the btb logic in pipelined and superscalar processors <tspan fill="#64748b">[Functional BPU / BTB Fault Testing]</tspan></text>
+<circle cx="1287" cy="4742.00" r="3.2" fill="#536B82"/>
+<text class="leaf" x="1296" y="4745.50">2012 A sbst strategy to test microprocessors branch target buffer <tspan fill="#64748b">[Functional BPU / BTB Fault Testing]</tspan></text>
+<circle cx="1287" cy="4760.00" r="3.2" fill="#536B82"/>
+<text class="leaf" x="1296" y="4763.50">2015 Bpgen functional verification of branch misprediction recovery logic via adl <tspan fill="#64748b">[Functional BPU / BTB Fault Testing]</tspan></text>
+<circle cx="1287" cy="4778.00" r="3.2" fill="#C94C4C"/>
+<text class="leaf" x="1296" y="4781.50">2019 Pipelined mips simulation a plug in to mars simulator for supporting pipeline simulation... <tspan fill="#64748b">[Pipeline Simulator and FPGA Implementation]</tspan></text>
+<circle cx="1287" cy="4796.00" r="3.2" fill="#4F8A5B"/>
+<text class="leaf" x="1296" y="4799.50">2025 Lunaiss a risc v simulator for branch predictor validation and interval based profiling <tspan fill="#64748b">[RISC-V / FPGA Predictor Validation]</tspan></text>
+<circle cx="1287" cy="4814.00" r="3.2" fill="#4F8A5B"/>
+<text class="leaf" x="1296" y="4817.50">2026 Ml guided branch predictor optimization for embedded risc v socs <tspan fill="#64748b">[RISC-V / FPGA Predictor Validation]</tspan></text>
+<circle cx="1287" cy="4832.00" r="3.2" fill="#4F8A5B"/>
+<text class="leaf" x="1296" y="4835.50">2024 Optimizing convolutional image processing on risc v using branch prediction on fpga <tspan fill="#64748b">[RISC-V / FPGA Predictor Validation]</tspan></text>
+<circle cx="1287" cy="4850.00" r="3.2" fill="#4F8A5B"/>
+<text class="leaf" x="1296" y="4853.50">2025 Design of a dual issue superscalar risc v core with dynamic branch prediction <tspan fill="#64748b">[RISC-V / FPGA Predictor Validation]</tspan></text>
+<circle cx="1287" cy="4868.00" r="3.2" fill="#4F8A5B"/>
+<text class="leaf" x="1296" y="4871.50">2025 Fpga implementation of a pipelined rv32im processor with dynamic branch prediction <tspan fill="#64748b">[RISC-V / FPGA Predictor Validation]</tspan></text>
+<circle cx="1287" cy="4886.00" r="3.2" fill="#C94C4C"/>
+<text class="leaf" x="1296" y="4889.50">2026 Five stage pipeline simulator in c forwarding and branch prediction <tspan fill="#64748b">[Pipeline Simulator and FPGA Implementation]</tspan></text>
+<circle cx="1287" cy="4904.00" r="3.2" fill="#6E56A5"/>
+<text class="leaf" x="1296" y="4907.50">2016 Common bonds mips hps two level branch prediction and compressed code risc processor <tspan fill="#64748b">[Historical MIPS / Branch Prediction Retro...]</tspan></text>
+<circle cx="1287" cy="4922.00" r="3.2" fill="#A06195"/>
+<text class="leaf" x="1296" y="4925.50">2013 An embedded forth core with floating point and branch prediction <tspan fill="#64748b">[Embedded Forth Core Outlier]</tspan></text>
+<circle cx="1287" cy="4940.00" r="3.2" fill="#2F6F9F"/>
+<text class="leaf" x="1296" y="4943.50">2008 An experimental study of sorting and branch prediction <tspan fill="#64748b">[Sorting and Microservice Control-Flow Beh...]</tspan></text>
+<circle cx="1287" cy="4958.00" r="3.2" fill="#2F6F9F"/>
+<text class="leaf" x="1296" y="4961.50">2022 Improving mergesort performance by optimizing branch prediction <tspan fill="#64748b">[Sorting and Microservice Control-Flow Beh...]</tspan></text>
+<circle cx="1287" cy="4976.00" r="3.2" fill="#2F6F9F"/>
+<text class="leaf" x="1296" y="4979.50">2022 Improving quicksort performance by optimizing branch prediction <tspan fill="#64748b">[Sorting and Microservice Control-Flow Beh...]</tspan></text>
+<circle cx="1287" cy="4994.00" r="3.2" fill="#8E5B3A"/>
+<text class="leaf" x="1296" y="4997.50">2018 Perdice towards discovering software inefficiencies leading to cache misses and branch mi... <tspan fill="#64748b">[Branch-History-Guided Symbolic Execution]</tspan></text>
+<circle cx="1287" cy="5012.00" r="3.2" fill="#8E5B3A"/>
+<text class="leaf" x="1296" y="5015.50">2017 A branch history directed heuristic search for effective binary level dynamic symbolic ex... <tspan fill="#64748b">[Branch-History-Guided Symbolic Execution]</tspan></text>
+<circle cx="1287" cy="5030.00" r="3.2" fill="#536B82"/>
+<text class="leaf" x="1296" y="5033.50">2000 Formal verification of superscale microprocessors with multicycle functional units except... <tspan fill="#64748b">[Functional BPU / BTB Fault Testing]</tspan></text>
+<circle cx="1287" cy="5048.00" r="3.2" fill="#647A2E"/>
+<text class="leaf" x="1296" y="5051.50">2007 Os aware branch prediction improving microprocessor control flow prediction for operating... <tspan fill="#64748b">[Long Global-History / GEHL-TAGE Evolution]</tspan></text>
+<circle cx="1287" cy="5066.00" r="3.2" fill="#D18B25"/>
+<text class="leaf" x="1296" y="5069.50">1995 Evaluating the performance of dynamic branch prediction schemes with bpsim <tspan fill="#64748b">[Early Correlation / Two-Level Foundations]</tspan></text>
+<circle cx="1287" cy="5084.00" r="3.2" fill="#6E56A5"/>
+<text class="leaf" x="1296" y="5087.50">1996 An analysis of dynamic branch prediction schemes on system workloads <tspan fill="#64748b">[Dynamic / Static Predictor Characterization]</tspan></text>
+<circle cx="1287" cy="5102.00" r="3.2" fill="#D18B25"/>
+<text class="leaf" x="1296" y="5105.50">1997 Pa 8000 a case study of static and dynamic branch prediction <tspan fill="#64748b">[Early Correlation / Two-Level Foundations]</tspan></text>
+<circle cx="1287" cy="5120.00" r="3.2" fill="#6E56A5"/>
+<text class="leaf" x="1296" y="5123.50">2014 Automatic source code analysis of branch mispredictions <tspan fill="#64748b">[Dynamic / Static Predictor Characterization]</tspan></text>
+<circle cx="1287" cy="5138.00" r="3.2" fill="#6E56A5"/>
+<text class="leaf" x="1296" y="5141.50">2010 An analysis of hard to predict branches <tspan fill="#64748b">[Dynamic / Static Predictor Characterization]</tspan></text>
+<circle cx="1287" cy="5156.00" r="3.2" fill="#6E56A5"/>
+<text class="leaf" x="1296" y="5159.50">2005 Unveiling the intel branch predictors <tspan fill="#64748b">[Dynamic / Static Predictor Characterization]</tspan></text>
+<circle cx="1287" cy="5174.00" r="3.2" fill="#6E56A5"/>
+<text class="leaf" x="1296" y="5177.50">2006 Extending the ppm branch predictor <tspan fill="#64748b">[Dynamic / Static Predictor Characterization]</tspan></text>
+<circle cx="1287" cy="5192.00" r="3.2" fill="#B5537A"/>
+<text class="leaf" x="1296" y="5195.50">2003 An alternative to branch prediction <tspan fill="#64748b">[BTB / Fetch / Target]</tspan></text>
+<circle cx="1287" cy="5210.00" r="3.2" fill="#6E56A5"/>
+<text class="leaf" x="1296" y="5213.50">2019 A time predictable branch predictor <tspan fill="#64748b">[Dynamic / Static Predictor Characterization]</tspan></text>
+<circle cx="1287" cy="5228.00" r="3.2" fill="#6E56A5"/>
+<text class="leaf" x="1296" y="5231.50">2016 Efficient worst case execution time analysis of dynamic branch prediction <tspan fill="#64748b">[Dynamic / Static Predictor Characterization]</tspan></text>
+<circle cx="1287" cy="5246.00" r="3.2" fill="#6E56A5"/>
+<text class="leaf" x="1296" y="5249.50">2011 Improving branch prediction related wcet abstract interpretation <tspan fill="#64748b">[Dynamic / Static Predictor Characterization]</tspan></text>
+<circle cx="1287" cy="5264.00" r="3.2" fill="#6E56A5"/>
+<text class="leaf" x="1296" y="5267.50">2016 An efficient wcet aware hybrid global branch prediction approach <tspan fill="#64748b">[Dynamic / Static Predictor Characterization]</tspan></text>
+<circle cx="1287" cy="5282.00" r="3.2" fill="#6E56A5"/>
+<text class="leaf" x="1296" y="5285.50">2017 A probabilistic monte carlo framework for branch prediction <tspan fill="#64748b">[Dynamic / Static Predictor Characterization]</tspan></text>
+<circle cx="1287" cy="5300.00" r="3.2" fill="#6E56A5"/>
+<text class="leaf" x="1296" y="5303.50">2017 Probabilistic monte carlo simulations for static branch prediction <tspan fill="#64748b">[Dynamic / Static Predictor Characterization]</tspan></text>
+<circle cx="1287" cy="5318.00" r="3.2" fill="#6E56A5"/>
+<text class="leaf" x="1296" y="5321.50">2016 A 2 clock cycle naive bayes classifier for dynamic branch prediction in pipelined risc mi... <tspan fill="#64748b">[Dynamic / Static Predictor Characterization]</tspan></text>
+<circle cx="1287" cy="5336.00" r="3.2" fill="#4F8A5B"/>
+<text class="leaf" x="1296" y="5339.50">2014 When merging and branch predictors collide <tspan fill="#64748b">[Modern Industrial / Security-Aware Predic...]</tspan></text>
+<circle cx="1287" cy="5354.00" r="3.2" fill="#B5537A"/>
+<text class="leaf" x="1296" y="5357.50">1999 Branch prediction instruction window size and cache size performance trade offs and simul... <tspan fill="#64748b">[BTB / Fetch / Target]</tspan></text>
+<circle cx="1287" cy="5372.00" r="3.2" fill="#D18B25"/>
+<text class="leaf" x="1296" y="5375.50">2005 Simulation differences between academia and industry a branch prediction case study <tspan fill="#64748b">[Early Correlation / Two-Level Foundations]</tspan></text>
+<circle cx="1287" cy="5390.00" r="3.2" fill="#D18B25"/>
+<text class="leaf" x="1296" y="5393.50">1999 Contrasting branch characteristics and branch predictor performance of c and c programs <tspan fill="#64748b">[Early Correlation / Two-Level Foundations]</tspan></text>
+<circle cx="1287" cy="5408.00" r="3.2" fill="#2D8B8B"/>
+<text class="leaf" x="1296" y="5411.50">2007 Improving branch prediction and predicated execution in out of order processors <tspan fill="#64748b">[Perceptron / Neural]</tspan></text>
+<circle cx="1287" cy="5426.00" r="3.2" fill="#D18B25"/>
+<text class="leaf" x="1296" y="5429.50">1994 The effects of predicated execution on branch prediction <tspan fill="#64748b">[Early Correlation / Two-Level Foundations]</tspan></text>
+<circle cx="1287" cy="5444.00" r="3.2" fill="#D18B25"/>
+<text class="leaf" x="1296" y="5447.50">1994 Characterizing the impact of predicated execution on branch prediction <tspan fill="#64748b">[Early Correlation / Two-Level Foundations]</tspan></text>
+<circle cx="1287" cy="5462.00" r="3.2" fill="#D18B25"/>
+<text class="leaf" x="1296" y="5465.50">2000 Using profiling to reduce branch misprediction costs on a dynamically scheduled processor <tspan fill="#64748b">[Early Correlation / Two-Level Foundations]</tspan></text>
+<circle cx="1287" cy="5480.00" r="3.2" fill="#B5537A"/>
+<text class="leaf" x="1296" y="5483.50">1999 Reducing branch misprediction penalties via dynamic control independence detection <tspan fill="#64748b">[BTB / Fetch / Target]</tspan></text>
+<circle cx="1287" cy="5498.00" r="3.2" fill="#4F8A5B"/>
+<text class="leaf" x="1296" y="5501.50">2010 The effects on branch prediction when utilizing control independence <tspan fill="#64748b">[Modern Industrial / Security-Aware Predic...]</tspan></text>
+<circle cx="1287" cy="5516.00" r="3.2" fill="#B5537A"/>
+<text class="leaf" x="1296" y="5519.50">2014 Optimal pipeline performance via transactional slice with no branch prediction overhead <tspan fill="#64748b">[BTB / Fetch / Target]</tspan></text>
+<circle cx="1287" cy="5534.00" r="3.2" fill="#B5537A"/>
+<text class="leaf" x="1296" y="5537.50">1993 Branch history table indexing to prevent pipeline bubbles in wide issue superscalar proce... <tspan fill="#64748b">[BTB / Fetch / Target]</tspan></text>
+<circle cx="1287" cy="5552.00" r="3.2" fill="#B5537A"/>
+<text class="leaf" x="1296" y="5555.50">1998 A comparison of the effect of branch prediction on multithreaded and scalar architectures <tspan fill="#64748b">[BTB / Fetch / Target]</tspan></text>
+<circle cx="1287" cy="5570.00" r="3.2" fill="#D18B25"/>
+<text class="leaf" x="1296" y="5573.50">1993 Speculative execution and branch prediction on parallel machines <tspan fill="#64748b">[Early Correlation / Two-Level Foundations]</tspan></text>
+<circle cx="1287" cy="5588.00" r="3.2" fill="#647A2E"/>
+<text class="leaf" x="1296" y="5591.50">2008 Accurate branch prediction for short threads <tspan fill="#64748b">[Long Global-History / GEHL-TAGE Evolution]</tspan></text>
+<circle cx="1287" cy="5606.00" r="3.2" fill="#B5537A"/>
+<text class="leaf" x="1296" y="5609.50">2002 Difficult path branch prediction using subordinate microthreads <tspan fill="#64748b">[BTB / Fetch / Target]</tspan></text>
+<circle cx="1287" cy="5624.00" r="3.2" fill="#647A2E"/>
+<text class="leaf" x="1296" y="5627.50">2020 Shared pattern history tables in multicomponent branch predictors with a dealiasing cache <tspan fill="#64748b">[Long Global-History / GEHL-TAGE Evolution]</tspan></text>
+<circle cx="1287" cy="5642.00" r="3.2" fill="#D18B25"/>
+<text class="leaf" x="1296" y="5645.50">2003 Aliasing and anti aliasing in branch history table prediction <tspan fill="#64748b">[Early Correlation / Two-Level Foundations]</tspan></text>
+<circle cx="1287" cy="5660.00" r="3.2" fill="#D18B25"/>
+<text class="leaf" x="1296" y="5663.50">1996 Correlation and aliasing in dynamic branch predictors <tspan fill="#64748b">[Early Correlation / Two-Level Foundations]</tspan></text>
+<circle cx="1287" cy="5678.00" r="3.2" fill="#D18B25"/>
+<text class="leaf" x="1296" y="5681.50">1997 Trading conflict and capacity aliasing in conditional branch predictors <tspan fill="#64748b">[Early Correlation / Two-Level Foundations]</tspan></text>
+<circle cx="1287" cy="5696.00" r="3.2" fill="#647A2E"/>
+<text class="leaf" x="1296" y="5699.50">2006 Using indexing functions to reduce conflict aliasing in branch prediction tables <tspan fill="#64748b">[Long Global-History / GEHL-TAGE Evolution]</tspan></text>
+<circle cx="1287" cy="5714.00" r="3.2" fill="#647A2E"/>
+<text class="leaf" x="1296" y="5717.50">2004 Exploring design space of scalable per address branch predictors <tspan fill="#64748b">[Long Global-History / GEHL-TAGE Evolution]</tspan></text>
+<circle cx="1287" cy="5732.00" r="3.2" fill="#D18B25"/>
+<text class="leaf" x="1296" y="5735.50">1997 Design optimization for high speed per address two level branch predictors <tspan fill="#64748b">[Early Correlation / Two-Level Foundations]</tspan></text>
+<circle cx="1287" cy="5750.00" r="3.2" fill="#647A2E"/>
+<text class="leaf" x="1296" y="5753.50">2002 Design tradeoffs for the alpha ev8 conditional branch predictor <tspan fill="#64748b">[Long Global-History / GEHL-TAGE Evolution]</tspan></text>
+<circle cx="1287" cy="5768.00" r="3.2" fill="#D18B25"/>
+<text class="leaf" x="1296" y="5771.50">2001 Understanding branches and designing branch predictors for high performance microprocessors <tspan fill="#64748b">[Early Correlation / Two-Level Foundations]</tspan></text>
+<circle cx="1287" cy="5786.00" r="3.2" fill="#D18B25"/>
+<text class="leaf" x="1296" y="5789.50">2000 The impact of delay on the design of branch predictors <tspan fill="#64748b">[Early Correlation / Two-Level Foundations]</tspan></text>
+<circle cx="1287" cy="5804.00" r="3.2" fill="#647A2E"/>
+<text class="leaf" x="1296" y="5807.50">2009 Spotlight a low complexity highly accurate profile based branch predictor <tspan fill="#64748b">[Long Global-History / GEHL-TAGE Evolution]</tspan></text>
+<circle cx="1287" cy="5822.00" r="3.2" fill="#D18B25"/>
+<text class="leaf" x="1296" y="5825.50">1995 Alternative implementations of hybrid branch predictors <tspan fill="#64748b">[Early Correlation / Two-Level Foundations]</tspan></text>
+<circle cx="1287" cy="5840.00" r="3.2" fill="#D18B25"/>
+<text class="leaf" x="1296" y="5843.50">1996 Using hybrid branch predictors to improve branch prediction accuracy in the presence of c... <tspan fill="#64748b">[Early Correlation / Two-Level Foundations]</tspan></text>
+<circle cx="1287" cy="5858.00" r="3.2" fill="#2D8B8B"/>
+<text class="leaf" x="1296" y="5861.50">2004 Prophet critic hybrid branch prediction <tspan fill="#64748b">[Perceptron / Neural]</tspan></text>
+<circle cx="1287" cy="5876.00" r="3.2" fill="#2D8B8B"/>
+<text class="leaf" x="1296" y="5879.50">2005 Better branch prediction through prophet critic hybrids <tspan fill="#64748b">[Perceptron / Neural]</tspan></text>
+<circle cx="1287" cy="5894.00" r="3.2" fill="#647A2E"/>
+<text class="leaf" x="1296" y="5897.50">2005 Improving branch prediction accuracy with parallel conservative correctors <tspan fill="#64748b">[Long Global-History / GEHL-TAGE Evolution]</tspan></text>
+<circle cx="1287" cy="5912.00" r="3.2" fill="#D18B25"/>
+<text class="leaf" x="1296" y="5915.50">2008 Address branch correlation a novel locality for long latency hard to predict branches <tspan fill="#64748b">[Early Correlation / Two-Level Foundations]</tspan></text>
+<circle cx="1287" cy="5930.00" r="3.2" fill="#D18B25"/>
+<text class="leaf" x="1296" y="5933.50">2003 Improving branch prediction by dynamic dataflow based identification of correlated branch... <tspan fill="#64748b">[Early Correlation / Two-Level Foundations]</tspan></text>
+<circle cx="1287" cy="5948.00" r="3.2" fill="#D18B25"/>
+<text class="leaf" x="1296" y="5951.50">1994 Improving semi static branch prediction by code replication <tspan fill="#64748b">[Early Correlation / Two-Level Foundations]</tspan></text>
+<circle cx="1287" cy="5966.00" r="3.2" fill="#D18B25"/>
+<text class="leaf" x="1296" y="5969.50">1995 Performance issues in correlated branch prediction schemes <tspan fill="#64748b">[Early Correlation / Two-Level Foundations]</tspan></text>
+<circle cx="1287" cy="5984.00" r="3.2" fill="#D18B25"/>
+<text class="leaf" x="1296" y="5987.50">1995 A comparative analysis of schemes for correlated branch prediction <tspan fill="#64748b">[Early Correlation / Two-Level Foundations]</tspan></text>
+<circle cx="1287" cy="6002.00" r="3.2" fill="#D18B25"/>
+<text class="leaf" x="1296" y="6005.50">1999 Static correlated branch prediction <tspan fill="#64748b">[Early Correlation / Two-Level Foundations]</tspan></text>
+<circle cx="1287" cy="6020.00" r="3.2" fill="#D18B25"/>
+<text class="leaf" x="1296" y="6023.50">1994 Improving the accuracy of static branch prediction using branch correlation <tspan fill="#64748b">[Early Correlation / Two-Level Foundations]</tspan></text>
+<circle cx="1287" cy="6038.00" r="3.2" fill="#D18B25"/>
+<text class="leaf" x="1296" y="6041.50">1992 Improving the accuracy of dynamic branch prediction using branch correlation <tspan fill="#64748b">[Early Correlation / Two-Level Foundations]</tspan></text>
+<circle cx="1287" cy="6056.00" r="3.2" fill="#D18B25"/>
+<text class="leaf" x="1296" y="6059.50">1999 Extending correlation in branch prediction schemes <tspan fill="#64748b">[Early Correlation / Two-Level Foundations]</tspan></text>
+<circle cx="1287" cy="6074.00" r="3.2" fill="#D18B25"/>
+<text class="leaf" x="1296" y="6077.50">1997 Interprocedural conditional branch elimination <tspan fill="#64748b">[Early Correlation / Two-Level Foundations]</tspan></text>
+<circle cx="1287" cy="6092.00" r="3.2" fill="#D18B25"/>
+<text class="leaf" x="1296" y="6095.50">1995 Corpus based static branch prediction <tspan fill="#64748b">[Early Correlation / Two-Level Foundations]</tspan></text>
+<circle cx="1287" cy="6110.00" r="3.2" fill="#D18B25"/>
+<text class="leaf" x="1296" y="6113.50">1997 Evidence based static branch prediction using machine learning <tspan fill="#64748b">[Early Correlation / Two-Level Foundations]</tspan></text>
+<circle cx="1287" cy="6128.00" r="3.2" fill="#2D8B8B"/>
+<text class="leaf" x="1296" y="6131.50">2007 Rule selection in fuzzy systems using heuristics and branch prediction <tspan fill="#64748b">[Perceptron / Neural]</tspan></text>
+<circle cx="1287" cy="6146.00" r="3.2" fill="#D18B25"/>
+<text class="leaf" x="1296" y="6149.50">1995 Optimal 2 bit branch predictors <tspan fill="#64748b">[Early Correlation / Two-Level Foundations]</tspan></text>
+<circle cx="1287" cy="6164.00" r="3.2" fill="#D18B25"/>
+<text class="leaf" x="1296" y="6167.50">1996 Analysis of branch prediction via data compression <tspan fill="#64748b">[Early Correlation / Two-Level Foundations]</tspan></text>
+<circle cx="1287" cy="6182.00" r="3.2" fill="#D18B25"/>
+<text class="leaf" x="1296" y="6185.50">1998 Branch prediction based on universal data compression algorithms <tspan fill="#64748b">[Early Correlation / Two-Level Foundations]</tspan></text>
+<circle cx="1287" cy="6200.00" r="3.2" fill="#647A2E"/>
+<text class="leaf" x="1296" y="6203.50">2007 Introducing entropies for representing program behavior and branch predictor performance <tspan fill="#64748b">[Long Global-History / GEHL-TAGE Evolution]</tspan></text>
+<circle cx="1287" cy="6218.00" r="3.2" fill="#D18B25"/>
+<text class="leaf" x="1296" y="6221.50">1999 Tuning branch predictors to support java method invocation <tspan fill="#64748b">[Early Correlation / Two-Level Foundations]</tspan></text>
+<circle cx="1287" cy="6236.00" r="3.2" fill="#D18B25"/>
+<text class="leaf" x="1296" y="6239.50">1998 Accurate indirect branch prediction <tspan fill="#64748b">[Early Correlation / Two-Level Foundations]</tspan></text>
+<circle cx="1287" cy="6254.00" r="3.2" fill="#D18B25"/>
+<text class="leaf" x="1296" y="6257.50">1998 Variable length path branch prediction <tspan fill="#64748b">[Early Correlation / Two-Level Foundations]</tspan></text>
+<circle cx="1287" cy="6272.00" r="3.2" fill="#D18B25"/>
+<text class="leaf" x="1296" y="6275.50">1995 The role of adaptivity in two level adaptive branch prediction <tspan fill="#64748b">[Early Correlation / Two-Level Foundations]</tspan></text>
+<circle cx="1287" cy="6290.00" r="3.2" fill="#D18B25"/>
+<text class="leaf" x="1296" y="6293.50">1991 Two level adaptive training branch prediction <tspan fill="#64748b">[Early Correlation / Two-Level Foundations]</tspan></text>
+<circle cx="1287" cy="6308.00" r="3.2" fill="#D18B25"/>
+<text class="leaf" x="1296" y="6311.50">1992 Alternative implementations of two level adaptive branch prediction <tspan fill="#64748b">[Early Correlation / Two-Level Foundations]</tspan></text>
+<circle cx="1287" cy="6326.00" r="3.2" fill="#D18B25"/>
+<text class="leaf" x="1296" y="6329.50">1998 Alternative implementations of two level adaptive branch prediction <tspan fill="#64748b">[Early Correlation / Two-Level Foundations]</tspan></text>
+<circle cx="1287" cy="6344.00" r="3.2" fill="#D18B25"/>
+<text class="leaf" x="1296" y="6347.50">1993 A comparison of dynamic branch predictors that use two levels of branch history <tspan fill="#64748b">[Early Correlation / Two-Level Foundations]</tspan></text>
+<circle cx="1287" cy="6362.00" r="3.2" fill="#D18B25"/>
+<text class="leaf" x="1296" y="6365.50">1998 Implementation and analysis of path history in dynamic branch prediction schemes <tspan fill="#64748b">[Early Correlation / Two-Level Foundations]</tspan></text>
+<circle cx="1287" cy="6380.00" r="3.2" fill="#D18B25"/>
+<text class="leaf" x="1296" y="6383.50">1997 Implementation and analysis of path history in dynamic branch prediction schemes <tspan fill="#64748b">[Early Correlation / Two-Level Foundations]</tspan></text>
+<circle cx="1287" cy="6398.00" r="3.2" fill="#D18B25"/>
+<text class="leaf" x="1296" y="6401.50">1991 Branch history table prediction of moving target branches due to subroutine returns <tspan fill="#64748b">[Early Correlation / Two-Level Foundations]</tspan></text>
+<circle cx="1287" cy="6416.00" r="3.2" fill="#D18B25"/>
+<text class="leaf" x="1296" y="6419.50">1997 Improving the accuracy of history based branch prediction <tspan fill="#64748b">[Early Correlation / Two-Level Foundations]</tspan></text>
+<circle cx="1287" cy="6434.00" r="3.2" fill="#D18B25"/>
+<text class="leaf" x="1296" y="6437.50">1997 Elastic history buffer a low cost method to improve branch prediction accuracy <tspan fill="#64748b">[Early Correlation / Two-Level Foundations]</tspan></text>
+<circle cx="1287" cy="6452.00" r="3.2" fill="#D18B25"/>
+<text class="leaf" x="1296" y="6455.50">1994 The effect of speculatively updating branch history on branch prediction accuracy revisited <tspan fill="#64748b">[Early Correlation / Two-Level Foundations]</tspan></text>
+<circle cx="1287" cy="6470.00" r="3.2" fill="#D18B25"/>
+<text class="leaf" x="1296" y="6473.50">1994 The impact of unresolved branches on branch prediction scheme performance <tspan fill="#64748b">[Early Correlation / Two-Level Foundations]</tspan></text>
+<circle cx="1287" cy="6488.00" r="3.2" fill="#D18B25"/>
+<text class="leaf" x="1296" y="6491.50">1998 A study of branch prediction strategies <tspan fill="#64748b">[Early Correlation / Two-Level Foundations]</tspan></text>
+<circle cx="1287" cy="6506.00" r="3.2" fill="#D18B25"/>
+<text class="leaf" x="1296" y="6509.50">1999 Walk time address adjustment for improving the accuracy of dynamic branch prediction <tspan fill="#64748b">[Early Correlation / Two-Level Foundations]</tspan></text>
+<circle cx="1287" cy="6524.00" r="3.2" fill="#D18B25"/>
+<text class="leaf" x="1296" y="6527.50">2005 Code placement for improving dynamic branch prediction accuracy <tspan fill="#64748b">[Early Correlation / Two-Level Foundations]</tspan></text>
+<circle cx="1287" cy="6542.00" r="3.2" fill="#B5537A"/>
+<text class="leaf" x="1296" y="6545.50">2014 Author retrospective for increasing the instruction fetch rate via multiple branch predic... <tspan fill="#64748b">[BTB / Fetch / Target]</tspan></text>
+<circle cx="1287" cy="6560.00" r="3.2" fill="#D18B25"/>
+<text class="leaf" x="1296" y="6563.50">1998 Retrospective alternative implementations of two level adaptive training branch prediction <tspan fill="#64748b">[Early Correlation / Two-Level Foundations]</tspan></text>
+<circle cx="1287" cy="6578.00" r="3.2" fill="#6E56A5"/>
+<text class="leaf" x="1296" y="6581.50">2005 The ieee siberian state university of telecommunications and informatics student branch h... <tspan fill="#64748b">[Dynamic / Static Predictor Characterization]</tspan></text>
+</svg>

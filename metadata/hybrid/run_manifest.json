@@ -1,0 +1,93 @@
+{
+  "generated_at": "2026-05-07T09:00:09+00:00",
+  "mode": "execute",
+  "paper_count": 365,
+  "output_dir": "metadata/hybrid",
+  "source_of_truth": [
+    "raw/",
+    "metadata/text/"
+  ],
+  "embedding": {
+    "provider": "openai",
+    "model": "text-embedding-3-large",
+    "dimensions": null,
+    "cached_chunks": 5847,
+    "missing_chunks": 0,
+    "api_called": false
+  },
+  "embedding_cost_estimate": {
+    "model": "text-embedding-3-large",
+    "chunk_count": 5847,
+    "estimated_input_tokens": 3012920,
+    "price_per_million_input_tokens_usd": 0.13,
+    "estimated_cost_usd": 0.39168,
+    "token_estimate_method": "word_count * 1.33"
+  },
+  "numeric_stack": {
+    "available": true,
+    "kmeans": "sklearn.cluster.KMeans",
+    "silhouette": "sklearn.metrics.silhouette_score(metric='cosine')",
+    "dendrogram": "scipy.cluster.hierarchy.linkage",
+    "fallback_error": null
+  },
+  "architecture_focus": {
+    "core_vector_source": "architecture_focus_residual",
+    "fallback_count": 1,
+    "mean_selected_chunks": 8.312
+  },
+  "citation": {
+    "skipped": true,
+    "offline": false,
+    "coverage": 313,
+    "influential_coverage": 51
+  },
+  "text_quality_summary": {
+    "word_count": {
+      "min": 1221.0,
+      "p10": 2893.2,
+      "median": 5815.0,
+      "p90": 12686.2,
+      "max": 22969.0,
+      "total": 2458122.0
+    },
+    "clean_word_count": {
+      "min": 1192.0,
+      "p10": 2785.7999999999997,
+      "median": 5699.0,
+      "p90": 12444.000000000004,
+      "max": 22888.0,
+      "total": 2403692.0
+    },
+    "quality_flag_counts": {
+      "doi_missing": 178,
+      "high_noise": 3,
+      "low_signal": 6,
+      "ocr_used": 3,
+      "short_text": 8
+    }
+  },
+  "scope_counts": {
+    "application_adjacent": 5,
+    "core_architecture": 263,
+    "power_embedded": 11,
+    "security": 49,
+    "simulator_fpga": 8,
+    "software_static_wcet": 21,
+    "testing_verification": 8
+  },
+  "cluster_count": 25,
+  "files": {
+    "run_manifest": "metadata/hybrid/run_manifest.json",
+    "text_quality_report": "metadata/hybrid/text_quality_report.json",
+    "chunks": "metadata/hybrid/chunks.jsonl",
+    "embedding_cache_manifest": "metadata/hybrid/embedding_cache_manifest.jsonl",
+    "architecture_focus_report": "metadata/hybrid/architecture_focus_report.json",
+    "citation_metadata": "metadata/hybrid/citation_metadata.jsonl",
+    "paper_cluster_map": "metadata/hybrid/paper_cluster_map.json",
+    "paper_rankings": "metadata/hybrid/paper_rankings.jsonl",
+    "dendrogram": "metadata/hybrid/dendrogram.json",
+    "cluster_report": "metadata/hybrid/cluster_report.md",
+    "paper_embeddings": "metadata/hybrid/paper_embeddings.json",
+    "silhouette_search": "metadata/hybrid/silhouette_search.csv"
+  }
+}

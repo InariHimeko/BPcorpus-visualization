@@ -1,0 +1,2621 @@
+{
+  "method": "PCA to 50D, then UMAP to 2D",
+  "source": "metadata/hybrid/paper_embeddings.json",
+  "source_embedding": 3072,
+  "pca_components": 50,
+  "pca_explained_variance": [
+    0.09451844543218613,
+    0.05569874495267868,
+    0.03847816586494446,
+    0.03329591453075409,
+    0.02693132497370243,
+    0.025200732052326202,
+    0.020998267456889153,
+    0.020360814407467842,
+    0.018467137590050697,
+    0.01754118874669075,
+    0.015999220311641693,
+    0.01397660281509161,
+    0.01324677374213934,
+    0.012436668388545513,
+    0.011915598064661026,
+    0.011421578004956245,
+    0.010633978061378002,
+    0.010512418113648891,
+    0.009873982518911362,
+    0.009591453708708286,
+    0.009494450874626637,
+    0.009117566980421543,
+    0.008928433991968632,
+    0.008784042671322823,
+    0.008283683098852634,
+    0.008236161433160305,
+    0.007900967262685299,
+    0.007530699484050274,
+    0.007462088018655777,
+    0.007259853184223175,
+    0.007128517609089613,
+    0.006668886635452509,
+    0.006543600000441074,
+    0.006312080658972263,
+    0.006246899254620075,
+    0.005968322511762381,
+    0.005810935981571674,
+    0.005683748051524162,
+    0.005471300333738327,
+    0.0054222154431045055,
+    0.0052645448595285416,
+    0.0052428157068789005,
+    0.005028795916587114,
+    0.004842634312808514,
+    0.004728453233838081,
+    0.004692858550697565,
+    0.004509396385401487,
+    0.004438495263457298,
+    0.0043078758753836155,
+    0.004165489226579666
+  ],
+  "umap": {
+    "n_neighbors": 24,
+    "min_dist": 0.08,
+    "metric": "cosine",
+    "random_state": 42
+  },
+  "points": [
+    {
+      "paper_id": "1991__branch-history-table-prediction-of-moving-target-branches-due-to-subroutine-returns__10-1145-115952-115957-9d67c9d5",
+      "x": 0.8588979826394724,
+      "y": 0.8338367670413241,
+      "cluster_id": "core_architecture:1",
+      "cluster_label": "Early Correlation / Two-Level Foundations"
+    },
+    {
+      "paper_id": "1991__strategies-for-branch-target-buffers__10-1145-123465-123473-9ad53f50",
+      "x": 0.7526756118060165,
+      "y": 0.7197001069509884,
+      "cluster_id": "core_architecture:4",
+      "cluster_label": "BTB / Fetch / Target"
+    },
+    {
+      "paper_id": "1991__two-level-adaptive-training-branch-prediction__10-1145-123465-123475-230d1b9a",
+      "x": 0.9159316026039499,
+      "y": 0.8236684473445751,
+      "cluster_id": "core_architecture:1",
+      "cluster_label": "Early Correlation / Two-Level Foundations"
+    },
+    {
+      "paper_id": "1992__alternative-implementations-of-two-level-adaptive-branch-prediction__10-1145-146628-139709-aa39a6d0",
+      "x": 0.9134492419625629,
+      "y": 0.8212867036592439,
+      "cluster_id": "core_architecture:1",
+      "cluster_label": "Early Correlation / Two-Level Foundations"
+    },
+    {
+      "paper_id": "1992__improving-the-accuracy-of-dynamic-branch-prediction-using-branch-correlation__10-1145-143365-143490-2334de14",
+      "x": 0.8922952358085052,
+      "y": 0.9355193263833409,
+      "cluster_id": "core_architecture:1",
+      "cluster_label": "Early Correlation / Two-Level Foundations"
+    },
+    {
+      "paper_id": "1992__predicting-conditional-branch-directions-from-previous-runs-of-a-program__10-1145-143365-143493-88363ab5",
+      "x": 0.8429474516962661,
+      "y": 0.910568191438154,
+      "cluster_id": "software_static_wcet:3",
+      "cluster_label": "Static Prediction and Compiler Control-Flow Techniques"
+    },
+    {
+      "paper_id": "1993__a-comparison-of-dynamic-branch-predictors-that-use-two-levels-of-branch-history__10-1145-165123-165161-866b202c",
+      "x": 0.9121141245550675,
+      "y": 0.8146777156264606,
+      "cluster_id": "core_architecture:1",
+      "cluster_label": "Early Correlation / Two-Level Foundations"
+    },
+    {
+      "paper_id": "1993__branch-history-table-indexing-to-prevent-pipeline-bubbles-in-wide-issue-superscalar-processors__10-1109-micro-1993-282752-1e87a50a",
+      "x": 0.6895483249905872,
+      "y": 0.49153215437981196,
+      "cluster_id": "core_architecture:4",
+      "cluster_label": "BTB / Fetch / Target"
+    },
+    {
+      "paper_id": "1993__branch-prediction-for-free__10-1145-173262-155119-5156d20b",
+      "x": 0.839143169733437,
+      "y": 0.9068311748089077,
+      "cluster_id": "software_static_wcet:3",
+      "cluster_label": "Static Prediction and Compiler Control-Flow Techniques"
+    },
+    {
+      "paper_id": "1993__branch-target-buffer-design-and-optimization__10-1109-12-214687-b7b9b366",
+      "x": 0.7611445061255,
+      "y": 0.7125108797373239,
+      "cluster_id": "core_architecture:4",
+      "cluster_label": "BTB / Fetch / Target"
+    },
+    {
+      "paper_id": "1993__experiments-with-low-level-speculative-computation-based-on-multiple-branch-prediction__10-1109-92-238440-19fa0b10",
+      "x": 0.8122872300252363,
+      "y": 0.8766230303765729,
+      "cluster_id": "software_static_wcet:3",
+      "cluster_label": "Static Prediction and Compiler Control-Flow Techniques"
+    },
+    {
+      "paper_id": "1993__increasing-the-instruction-fetch-rate-via-multiple-branch-prediction-and-a-branch-address-cache__10-1145-165939-165956-38590cba",
+      "x": 0.8042374134695383,
+      "y": 0.7747514150816647,
+      "cluster_id": "core_architecture:4",
+      "cluster_label": "BTB / Fetch / Target"
+    },
+    {
+      "paper_id": "1993__speculative-execution-and-branch-prediction-on-parallel-machines__10-1145-165939-165958-d89fdbd4",
+      "x": 0.8111554955935106,
+      "y": 0.8688578148185172,
+      "cluster_id": "core_architecture:1",
+      "cluster_label": "Early Correlation / Two-Level Foundations"
+    },
+    {
+      "paper_id": "1994__characterizing-the-impact-of-predicated-execution-on-branch-prediction__10-1145-192724-192755-3ef56388",
+      "x": 0.8188923472423467,
+      "y": 0.8964052544208664,
+      "cluster_id": "core_architecture:1",
+      "cluster_label": "Early Correlation / Two-Level Foundations"
+    },
+    {
+      "paper_id": "1994__fast-and-accurate-instruction-fetch-and-branch-prediction__10-1145-192007-192011-4ab16ae1",
+      "x": 0.8033142316143044,
+      "y": 0.7761593983980556,
+      "cluster_id": "core_architecture:4",
+      "cluster_label": "BTB / Fetch / Target"
+    },
+    {
+      "paper_id": "1994__guarded-execution-and-branch-prediction-in-dynamic-ilp-processors__10-1145-192007-192022-b7264fcb",
+      "x": 0.8064794556984184,
+      "y": 0.897168598383553,
+      "cluster_id": "software_static_wcet:3",
+      "cluster_label": "Static Prediction and Compiler Control-Flow Techniques"
+    },
+    {
+      "paper_id": "1994__improving-semi-static-branch-prediction-by-code-replication__10-1145-773473-178252-3c068d62",
+      "x": 0.8559783826107112,
+      "y": 0.935692866783044,
+      "cluster_id": "core_architecture:1",
+      "cluster_label": "Early Correlation / Two-Level Foundations"
+    },
+    {
+      "paper_id": "1994__improving-the-accuracy-of-static-branch-prediction-using-branch-correlation__10-1145-195473-195549-f66e2429",
+      "x": 0.8927534256830156,
+      "y": 0.9335896591587182,
+      "cluster_id": "core_architecture:1",
+      "cluster_label": "Early Correlation / Two-Level Foundations"
+    },
+    {
+      "paper_id": "1994__minimizing-branch-misprediction-penalties-for-superpipelined-processors__10-1145-192724-192743-741951cd",
+      "x": 0.8193859080691649,
+      "y": 0.8851065310305216,
+      "cluster_id": "software_static_wcet:3",
+      "cluster_label": "Static Prediction and Compiler Control-Flow Techniques"
+    },
+    {
+      "paper_id": "1994__the-effect-of-speculatively-updating-branch-history-on-branch-prediction-accuracy-revisited__10-1145-192724-192756-72dd7973",
+      "x": 0.8562365905625582,
+      "y": 0.859786317207093,
+      "cluster_id": "core_architecture:1",
+      "cluster_label": "Early Correlation / Two-Level Foundations"
+    },
+    {
+      "paper_id": "1994__the-effects-of-predicated-execution-on-branch-prediction__10-1145-192724-192753-4a496699",
+      "x": 0.8166788058384992,
+      "y": 0.8879247293524607,
+      "cluster_id": "core_architecture:1",
+      "cluster_label": "Early Correlation / Two-Level Foundations"
+    },
+    {
+      "paper_id": "1994__the-impact-of-unresolved-branches-on-branch-prediction-scheme-performance__10-1145-192007-192013-0719309a",
+      "x": 0.8437639765260795,
+      "y": 0.8839965313520778,
+      "cluster_id": "core_architecture:1",
+      "cluster_label": "Early Correlation / Two-Level Foundations"
+    },
+    {
+      "paper_id": "1995__a-comparative-analysis-of-schemes-for-correlated-branch-prediction__10-1145-225830-224438-39cc416f",
+      "x": 0.9006623706190416,
+      "y": 0.9042025637944215,
+      "cluster_id": "core_architecture:1",
+      "cluster_label": "Early Correlation / Two-Level Foundations"
+    },
+    {
+      "paper_id": "1995__accurate-static-branch-prediction-by-value-range-propagation__10-1145-223428-207117-cf8f2279",
+      "x": 0.8435644027297887,
+      "y": 0.9261803448857854,
+      "cluster_id": "software_static_wcet:3",
+      "cluster_label": "Static Prediction and Compiler Control-Flow Techniques"
+    },
+    {
+      "paper_id": "1995__alternative-implementations-of-hybrid-branch-predictors__10-1109-micro-1995-476833-fa41484c",
+      "x": 0.9095293241941123,
+      "y": 0.780043068886206,
+      "cluster_id": "core_architecture:1",
+      "cluster_label": "Early Correlation / Two-Level Foundations"
+    },
+    {
+      "paper_id": "1995__corpus-based-static-branch-prediction__10-1145-223428-207118-d83caf79",
+      "x": 0.8645599198090828,
+      "y": 0.9216215352921152,
+      "cluster_id": "core_architecture:1",
+      "cluster_label": "Early Correlation / Two-Level Foundations"
+    },
+    {
+      "paper_id": "1995__evaluating-the-performance-of-dynamic-branch-prediction-schemes-with-bpsim__10-1145-1275165-1275174-f65f5468",
+      "x": 0.884431048731361,
+      "y": 0.8699719590625387,
+      "cluster_id": "core_architecture:1",
+      "cluster_label": "Early Correlation / Two-Level Foundations"
+    },
+    {
+      "paper_id": "1995__optimal-2-bit-branch-predictors__10-1109-12-381956-67887724",
+      "x": 0.9079931365269592,
+      "y": 0.7786507073939157,
+      "cluster_id": "core_architecture:1",
+      "cluster_label": "Early Correlation / Two-Level Foundations"
+    },
+    {
+      "paper_id": "1995__partial-resolution-in-branch-target-buffers__10-1109-micro-1995-476826-06db1fd2",
+      "x": 0.7540661663791484,
+      "y": 0.7141114259467104,
+      "cluster_id": "core_architecture:4",
+      "cluster_label": "BTB / Fetch / Target"
+    },
+    {
+      "paper_id": "1995__performance-issues-in-correlated-branch-prediction-schemes__10-1109-micro-1995-476808-100b3ac1",
+      "x": 0.896597023819756,
+      "y": 0.9156748275844694,
+      "cluster_id": "core_architecture:1",
+      "cluster_label": "Early Correlation / Two-Level Foundations"
+    },
+    {
+      "paper_id": "1995__the-performance-of-counter-and-correlation-based-schemes-for-branch-target-buffers__10-1109-12-477244-70fc779d",
+      "x": 0.8986969700498458,
+      "y": 0.9247464314668056,
+      "cluster_id": "core_architecture:1",
+      "cluster_label": "Early Correlation / Two-Level Foundations"
+    },
+    {
+      "paper_id": "1995__the-role-of-adaptivity-in-two-level-adaptive-branch-prediction__10-1109-micro-1995-476835-de6e7af9",
+      "x": 0.9160311854389088,
+      "y": 0.8239755702809756,
+      "cluster_id": "core_architecture:1",
+      "cluster_label": "Early Correlation / Two-Level Foundations"
+    },
+    {
+      "paper_id": "1996__an-analysis-of-dynamic-branch-prediction-schemes-on-system-workloads__10-1145-232974-232977-5a40ff70",
+      "x": 0.8856728412416136,
+      "y": 0.878232290800764,
+      "cluster_id": "core_architecture:2",
+      "cluster_label": "Dynamic / Static Predictor Characterization"
+    },
+    {
+      "paper_id": "1996__analysis-of-branch-prediction-via-data-compression__10-1145-248208-237171-a6b0ac0c",
+      "x": 0.8515148405137144,
+      "y": 0.7849116581890828,
+      "cluster_id": "core_architecture:1",
+      "cluster_label": "Early Correlation / Two-Level Foundations"
+    },
+    {
+      "paper_id": "1996__correlation-and-aliasing-in-dynamic-branch-predictors__10-1145-232973-232978-7b250177",
+      "x": 0.9156616950294164,
+      "y": 0.8747504306318281,
+      "cluster_id": "core_architecture:1",
+      "cluster_label": "Early Correlation / Two-Level Foundations"
+    },
+    {
+      "paper_id": "1996__multiple-block-ahead-branch-predictors__10-1145-237090-237169-bdf42c9f",
+      "x": 0.816874842539559,
+      "y": 0.7851395561604014,
+      "cluster_id": "core_architecture:4",
+      "cluster_label": "BTB / Fetch / Target"
+    },
+    {
+      "paper_id": "1996__using-hybrid-branch-predictors-to-improve-branch-prediction-accuracy-in-the-presence-of-context__10-1145-232973-232975-8ba983da",
+      "x": 0.9002868943560819,
+      "y": 0.7879924519351899,
+      "cluster_id": "core_architecture:1",
+      "cluster_label": "Early Correlation / Two-Level Foundations"
+    },
+    {
+      "paper_id": "1997__design-optimization-for-high-speed-per-address-two-level-branch-predictors__10-1109-iccd-1997-628854-a768e25f",
+      "x": 0.9117536129257763,
+      "y": 0.7313229566236935,
+      "cluster_id": "core_architecture:1",
+      "cluster_label": "Early Correlation / Two-Level Foundations"
+    },
+    {
+      "paper_id": "1997__elastic-history-buffer-a-low-cost-method-to-improve-branch-prediction-accuracy__10-1109-iccd-1997-628853-597d82b4",
+      "x": 0.9069043914065,
+      "y": 0.8307410953675023,
+      "cluster_id": "core_architecture:1",
+      "cluster_label": "Early Correlation / Two-Level Foundations"
+    },
+    {
+      "paper_id": "1997__evidence-based-static-branch-prediction-using-machine-learning__10-1145-239912-239923-10af1df0",
+      "x": 0.8622676100152882,
+      "y": 0.9098679723973435,
+      "cluster_id": "core_architecture:1",
+      "cluster_label": "Early Correlation / Two-Level Foundations"
+    },
+    {
+      "paper_id": "1997__implementation-and-analysis-of-path-history-in-dynamic-branch-prediction-schemes__10-1145-263580-263813-333dd11b",
+      "x": 0.8946607362651521,
+      "y": 0.8347073383544704,
+      "cluster_id": "core_architecture:1",
+      "cluster_label": "Early Correlation / Two-Level Foundations"
+    },
+    {
+      "paper_id": "1997__improving-the-accuracy-of-history-based-branch-prediction__10-1109-12-588060-3dee66b3",
+      "x": 0.8684447387094743,
+      "y": 0.8480992799033894,
+      "cluster_id": "core_architecture:1",
+      "cluster_label": "Early Correlation / Two-Level Foundations"
+    },
+    {
+      "paper_id": "1997__instruction-prefetching-using-branch-prediction-information__10-1109-iccd-1997-628926-102efe5a",
+      "x": 0.7974880235796491,
+      "y": 0.777329334871008,
+      "cluster_id": "core_architecture:4",
+      "cluster_label": "BTB / Fetch / Target"
+    },
+    {
+      "paper_id": "1997__interprocedural-conditional-branch-elimination__10-1145-258916-258929-20a9246d",
+      "x": 0.8082465068504419,
+      "y": 0.9166421054277624,
+      "cluster_id": "core_architecture:1",
+      "cluster_label": "Early Correlation / Two-Level Foundations"
+    },
+    {
+      "paper_id": "1997__pa-8000-a-case-study-of-static-and-dynamic-branch-prediction__10-1109-iccd-1997-628855-a69c58f0",
+      "x": 0.8619151248713285,
+      "y": 0.8966660432395261,
+      "cluster_id": "core_architecture:1",
+      "cluster_label": "Early Correlation / Two-Level Foundations"
+    },
+    {
+      "paper_id": "1997__partial-resolution-in-branch-target-buffers__10-1109-12-628399-64c9cc30",
+      "x": 0.7545565302160464,
+      "y": 0.705491207764153,
+      "cluster_id": "core_architecture:4",
+      "cluster_label": "BTB / Fetch / Target"
+    },
+    {
+      "paper_id": "1997__trading-conflict-and-capacity-aliasing-in-conditional-branch-predictors__10-1145-264107-264211-6109020f",
+      "x": 0.9276417005339469,
+      "y": 0.6923590454602272,
+      "cluster_id": "core_architecture:1",
+      "cluster_label": "Early Correlation / Two-Level Foundations"
+    },
+    {
+      "paper_id": "1998__a-comparison-of-the-effect-of-branch-prediction-on-multithreaded-and-scalar-architectures__10-1145-1216475-1216476-c30d29fd",
+      "x": 0.8248488156109817,
+      "y": 0.8339510082719922,
+      "cluster_id": "core_architecture:4",
+      "cluster_label": "BTB / Fetch / Target"
+    },
+    {
+      "paper_id": "1998__a-study-of-branch-prediction-strategies__10-1145-285930-285980-99054734",
+      "x": 0.8522362718986695,
+      "y": 0.8773487544363233,
+      "cluster_id": "core_architecture:1",
+      "cluster_label": "Early Correlation / Two-Level Foundations"
+    },
+    {
+      "paper_id": "1998__accurate-indirect-branch-prediction__10-1145-279361-279380-b14a7646",
+      "x": 0.8608548125548398,
+      "y": 0.8053875124776274,
+      "cluster_id": "core_architecture:1",
+      "cluster_label": "Early Correlation / Two-Level Foundations"
+    },
+    {
+      "paper_id": "1998__alternative-implementations-of-two-level-adaptive-branch-prediction__10-1145-285930-286004-253f673c",
+      "x": 0.9137077219986585,
+      "y": 0.8099168850286045,
+      "cluster_id": "core_architecture:1",
+      "cluster_label": "Early Correlation / Two-Level Foundations"
+    },
+    {
+      "paper_id": "1998__branch-prediction-based-on-universal-data-compression-algorithms__10-1145-279361-279370-25c5a6fe",
+      "x": 0.8497567681418919,
+      "y": 0.8279317175312799,
+      "cluster_id": "core_architecture:1",
+      "cluster_label": "Early Correlation / Two-Level Foundations"
+    },
+    {
+      "paper_id": "1998__implementation-and-analysis-of-path-history-in-dynamic-branch-prediction-schemes__10-1109-12-707596-8616e50b",
+      "x": 0.8891651786135126,
+      "y": 0.8310041158753193,
+      "cluster_id": "core_architecture:1",
+      "cluster_label": "Early Correlation / Two-Level Foundations"
+    },
+    {
+      "paper_id": "1998__retrospective-a-study-of-branch-prediction-strategies__10-1145-285930-285940-a1270d8a",
+      "x": 0.8558061532813971,
+      "y": 0.8571687583674807,
+      "cluster_id": "simulator_fpga:1",
+      "cluster_label": "RISC-V / FPGA Predictor Validation"
+    },
+    {
+      "paper_id": "1998__retrospective-alternative-implementations-of-two-level-adaptive-training-branch-prediction__10-1145-285930-285964-8f8afdd2",
+      "x": 0.9154222608907174,
+      "y": 0.8229568573161539,
+      "cluster_id": "core_architecture:1",
+      "cluster_label": "Early Correlation / Two-Level Foundations"
+    },
+    {
+      "paper_id": "1998__variable-length-path-branch-prediction__10-1145-291069-291042-dcc0fae6",
+      "x": 0.8689362589044285,
+      "y": 0.8256128862260005,
+      "cluster_id": "core_architecture:1",
+      "cluster_label": "Early Correlation / Two-Level Foundations"
+    },
+    {
+      "paper_id": "1999__branch-prediction-instruction-window-size-and-cache-size-performance-trade-offs-and-simulation-t__10-1109-12-811115-8ab4a648",
+      "x": 0.8318353949445195,
+      "y": 0.8531635139557171,
+      "cluster_id": "core_architecture:4",
+      "cluster_label": "BTB / Fetch / Target"
+    },
+    {
+      "paper_id": "1999__contrasting-branch-characteristics-and-branch-predictor-performance-of-c-and-c-programs__10-1109-pccc-1999-749449-d24c61b6",
+      "x": 0.8463342203797387,
+      "y": 0.8604596497071046,
+      "cluster_id": "core_architecture:1",
+      "cluster_label": "Early Correlation / Two-Level Foundations"
+    },
+    {
+      "paper_id": "1999__extending-correlation-in-branch-prediction-schemes__10-1109-eurmic-1999-794506-655c872b",
+      "x": 0.8979442489763108,
+      "y": 0.9261375177081489,
+      "cluster_id": "core_architecture:1",
+      "cluster_label": "Early Correlation / Two-Level Foundations"
+    },
+    {
+      "paper_id": "1999__reducing-branch-misprediction-penalties-via-dynamic-control-independence-detection__10-1145-305138-305175-8034ca0d",
+      "x": 0.7969932383737126,
+      "y": 0.9049498608493586,
+      "cluster_id": "core_architecture:4",
+      "cluster_label": "BTB / Fetch / Target"
+    },
+    {
+      "paper_id": "1999__static-correlated-branch-prediction__10-1145-330249-330255-09716f30",
+      "x": 0.8828520077950659,
+      "y": 0.9337254733845728,
+      "cluster_id": "core_architecture:1",
+      "cluster_label": "Early Correlation / Two-Level Foundations"
+    },
+    {
+      "paper_id": "1999__tuning-branch-predictors-to-support-java-method-invocation__missing-ea21841d",
+      "x": 0.7698107295462238,
+      "y": 0.8376292570867646,
+      "cluster_id": "core_architecture:1",
+      "cluster_label": "Early Correlation / Two-Level Foundations"
+    },
+    {
+      "paper_id": "1999__walk-time-address-adjustment-for-improving-the-accuracy-of-dynamic-branch-prediction__10-1109-12-769430-76e8b8e4",
+      "x": 0.8487937259442497,
+      "y": 0.958925282264423,
+      "cluster_id": "core_architecture:1",
+      "cluster_label": "Early Correlation / Two-Level Foundations"
+    },
+    {
+      "paper_id": "2000__compiler-controlled-value-prediction-using-branch-predictor-based-confidence__10-1145-360128-360164-86019f23",
+      "x": 0.822388901920098,
+      "y": 0.9303275672363139,
+      "cluster_id": "software_static_wcet:3",
+      "cluster_label": "Static Prediction and Compiler Control-Flow Techniques"
+    },
+    {
+      "paper_id": "2000__completion-time-multiple-branch-prediction-for-enhancing-trace-cache-performance__10-1145-342001-339654-b22db17c",
+      "x": 0.8183955214045463,
+      "y": 0.7828843279961031,
+      "cluster_id": "core_architecture:4",
+      "cluster_label": "BTB / Fetch / Target"
+    },
+    {
+      "paper_id": "2000__formal-verification-of-superscale-microprocessors-with-multicycle-functional-units-exception-and__10-1145-337292-337331-ed44733d",
+      "x": 0.6878150122853802,
+      "y": 0.4885798953020705,
+      "cluster_id": "testing_verification:0",
+      "cluster_label": "Functional BPU / BTB Fault Testing"
+    },
+    {
+      "paper_id": "2000__offline-program-re-mapping-to-improve-branch-prediction-efficiency-in-embedded-systems__10-1145-368434-368588-f5856893",
+      "x": 0.8421031742731035,
+      "y": 0.9401786682599989,
+      "cluster_id": "power_embedded:0",
+      "cluster_label": "Embedded BTB / Branch-Address Power Reduction"
+    },
+    {
+      "paper_id": "2000__the-impact-of-delay-on-the-design-of-branch-predictors__10-1145-360128-360137-e13ad905",
+      "x": 0.9077342483644909,
+      "y": 0.7389028888462426,
+      "cluster_id": "core_architecture:1",
+      "cluster_label": "Early Correlation / Two-Level Foundations"
+    },
+    {
+      "paper_id": "2000__using-profiling-to-reduce-branch-misprediction-costs-on-a-dynamically-scheduled-processor__10-1145-335231-335251-8122b972",
+      "x": 0.8120311987473775,
+      "y": 0.9195109949748442,
+      "cluster_id": "core_architecture:1",
+      "cluster_label": "Early Correlation / Two-Level Foundations"
+    },
+    {
+      "paper_id": "2001__understanding-branches-and-designing-branch-predictors-for-high-performance-microprocessors__10-1109-5-964441-03cc97b1",
+      "x": 0.8965762093747442,
+      "y": 0.7581297942385774,
+      "cluster_id": "core_architecture:1",
+      "cluster_label": "Early Correlation / Two-Level Foundations"
+    },
+    {
+      "paper_id": "2002__design-tradeoffs-for-the-alpha-ev8-conditional-branch-predictor__10-1145-545214-545249-48c7ec39",
+      "x": 0.9201040145550287,
+      "y": 0.7212633520701754,
+      "cluster_id": "core_architecture:5",
+      "cluster_label": "Long Global-History / GEHL-TAGE Evolution"
+    },
+    {
+      "paper_id": "2002__difficult-path-branch-prediction-using-subordinate-microthreads__10-1145-545214-545250-c44d266f",
+      "x": 0.8320434033525143,
+      "y": 0.792130109903616,
+      "cluster_id": "core_architecture:4",
+      "cluster_label": "BTB / Fetch / Target"
+    },
+    {
+      "paper_id": "2002__dynamic-branch-prediction-with-perceptrons__10-1109-hpca-2001-903263-2a26339b",
+      "x": 0.9495393129392142,
+      "y": 0.3352724411498472,
+      "cluster_id": "core_architecture:3",
+      "cluster_label": "Perceptron / Neural"
+    },
+    {
+      "paper_id": "2002__neural-methods-for-dynamic-branch-prediction__10-1145-571637-571639-7120c2eb",
+      "x": 0.9562748945534908,
+      "y": 0.3622295192669236,
+      "cluster_id": "core_architecture:3",
+      "cluster_label": "Perceptron / Neural"
+    },
+    {
+      "paper_id": "2002__predicting-conditional-branch-outcomes-on-a-sobel-edge-detecting-filter__10-1109-icassp-2002-5745328-89aeca3e",
+      "x": 0.8001458105402703,
+      "y": 0.908002705345544,
+      "cluster_id": "application_adjacent:1",
+      "cluster_label": "Sobel Edge-Detection Branch Behavior"
+    },
+    {
+      "paper_id": "2003__aliasing-and-anti-aliasing-in-branch-history-table-prediction__10-1145-966809-966810-cc126734",
+      "x": 0.9260447020372494,
+      "y": 0.6749473003845664,
+      "cluster_id": "core_architecture:1",
+      "cluster_label": "Early Correlation / Two-Level Foundations"
+    },
+    {
+      "paper_id": "2003__an-alternative-to-branch-prediction__10-1145-882105-882109-fc93e25b",
+      "x": 0.8121564935438216,
+      "y": 0.8004548418146642,
+      "cluster_id": "core_architecture:4",
+      "cluster_label": "BTB / Fetch / Target"
+    },
+    {
+      "paper_id": "2003__branch-prediction-on-demand-an-energy-efficient-solution-microprocessor-architecture__10-1109-lpe-2003-1231933-31d10b15",
+      "x": 0.8046339082406962,
+      "y": 0.5937447930321282,
+      "cluster_id": "core_architecture:6",
+      "cluster_label": "Energy-Aware Predictor and Fetch Design"
+    },
+    {
+      "paper_id": "2003__branch-prediction-on-demand__10-1145-871506-871603-ba88ad00",
+      "x": 0.7978920006676415,
+      "y": 0.5968671918403807,
+      "cluster_id": "core_architecture:6",
+      "cluster_label": "Energy-Aware Predictor and Fetch Design"
+    },
+    {
+      "paper_id": "2003__branch-prediction-techniques-for-low-power-vliw-processors__10-1145-764808-764866-5d031437",
+      "x": 0.8125209503947163,
+      "y": 0.5982085432947913,
+      "cluster_id": "core_architecture:6",
+      "cluster_label": "Energy-Aware Predictor and Fetch Design"
+    },
+    {
+      "paper_id": "2003__branch-predictor-design-and-performance-estimation-for-a-high-performance-embedded-microprocesso__10-1145-1119772-1119880-5f404066",
+      "x": 0.8119513420204363,
+      "y": 0.4743946413932105,
+      "cluster_id": "core_architecture:7",
+      "cluster_label": "TAGE and Soft-Processor Implementations"
+    },
+    {
+      "paper_id": "2003__customizing-the-branch-predictor-to-reduce-complexity-and-energy-consumption__10-1109-mm-2003-1240209-e045de26",
+      "x": 0.8015253457013369,
+      "y": 0.6000442138975296,
+      "cluster_id": "core_architecture:6",
+      "cluster_label": "Energy-Aware Predictor and Fetch Design"
+    },
+    {
+      "paper_id": "2003__improving-branch-prediction-by-dynamic-dataflow-based-identification-of-correlated-branches-from__10-1145-859618-859655-f74eaaa1",
+      "x": 0.8913478384551531,
+      "y": 0.9442289715385561,
+      "cluster_id": "core_architecture:1",
+      "cluster_label": "Early Correlation / Two-Level Foundations"
+    },
+    {
+      "paper_id": "2003__low-power-branch-target-buffer-for-application-specific-embedded-processors__10-1109-dsd-2003-1231918-e0c9da46",
+      "x": 0.7817339374638754,
+      "y": 0.6506477655378362,
+      "cluster_id": "power_embedded:0",
+      "cluster_label": "Embedded BTB / Branch-Address Power Reduction"
+    },
+    {
+      "paper_id": "2003__optimizing-indirect-branch-prediction-accuracy-in-virtual-machine-interpreters__10-1145-780822-781162-77e29db1",
+      "x": 0.7416497377399892,
+      "y": 0.8450994645924164,
+      "cluster_id": "software_static_wcet:4",
+      "cluster_label": "Interpreter Indirect-Branch Prediction"
+    },
+    {
+      "paper_id": "2004__exploring-design-space-of-scalable-per-address-branch-predictors__10-1109-tencon-2004-1414555-f7eef2a7",
+      "x": 0.9104180873919081,
+      "y": 0.6922482580342073,
+      "cluster_id": "core_architecture:5",
+      "cluster_label": "Long Global-History / GEHL-TAGE Evolution"
+    },
+    {
+      "paper_id": "2004__fast-path-based-neural-branch-prediction__10-1109-micro-2003-1253199-e02b6990",
+      "x": 0.9600000000000001,
+      "y": 0.3875371931227068,
+      "cluster_id": "core_architecture:3",
+      "cluster_label": "Perceptron / Neural"
+    },
+    {
+      "paper_id": "2004__loop-based-leakage-control-for-branch-predictors__10-1145-1023833-1023855-26c4906c",
+      "x": 0.8175434895803009,
+      "y": 0.5535976615316783,
+      "cluster_id": "power_embedded:1",
+      "cluster_label": "Loop-Based Leakage Energy Control"
+    },
+    {
+      "paper_id": "2004__power-aware-branch-prediction-characterization-and-design__10-1109-tc-2004-1261827-da58e1d9",
+      "x": 0.7988763334577306,
+      "y": 0.5841461385604915,
+      "cluster_id": "core_architecture:6",
+      "cluster_label": "Energy-Aware Predictor and Fetch Design"
+    },
+    {
+      "paper_id": "2004__power-aware-branch-prediction-techniques__10-1145-988952-989058-fa80d55e",
+      "x": 0.8110745505295754,
+      "y": 0.5809899987375998,
+      "cluster_id": "core_architecture:6",
+      "cluster_label": "Energy-Aware Predictor and Fetch Design"
+    },
+    {
+      "paper_id": "2004__prophet-critic-hybrid-branch-prediction__10-1145-1028176-1006722-66ace577",
+      "x": 0.8983130591751819,
+      "y": 0.7584168319725627,
+      "cluster_id": "core_architecture:3",
+      "cluster_label": "Perceptron / Neural"
+    },
+    {
+      "paper_id": "2004__repairing-return-address-stack-for-buffer-overflow-protection__10-1145-977091-977139-257e135e",
+      "x": 0.18381016356662527,
+      "y": 0.1344481802745102,
+      "cluster_id": "security:1",
+      "cluster_label": "Return Stack Buffer Attacks and Defenses"
+    },
+    {
+      "paper_id": "2005__a-reliable-return-address-stack__10-1145-1055626-1055637-c95f5b90",
+      "x": 0.19877336879300878,
+      "y": 0.13958305791575568,
+      "cluster_id": "security:1",
+      "cluster_label": "Return Stack Buffer Attacks and Defenses"
+    },
+    {
+      "paper_id": "2005__a-simple-divide-and-conquer-approach-for-neural-class-branch-prediction__10-1109-pact-2005-6-8a053060",
+      "x": 0.9551125506438065,
+      "y": 0.39137081001118773,
+      "cluster_id": "core_architecture:3",
+      "cluster_label": "Perceptron / Neural"
+    },
+    {
+      "paper_id": "2005__analysis-of-the-o-geometric-history-length-branch-predictor__10-1145-1080695-1070003-67d00e5a",
+      "x": 0.8963102470218143,
+      "y": 0.5459385043440474,
+      "cluster_id": "core_architecture:5",
+      "cluster_label": "Long Global-History / GEHL-TAGE Evolution"
+    },
+    {
+      "paper_id": "2005__better-branch-prediction-through-prophet-critic-hybrids__10-1109-mm-2005-5-722a1140",
+      "x": 0.9051812818606128,
+      "y": 0.7447489048645323,
+      "cluster_id": "core_architecture:3",
+      "cluster_label": "Perceptron / Neural"
+    },
+    {
+      "paper_id": "2005__code-placement-for-improving-dynamic-branch-prediction-accuracy__10-1145-1064978-1065025-d8c092fb",
+      "x": 0.8310160132300967,
+      "y": 0.9561996459070532,
+      "cluster_id": "core_architecture:1",
+      "cluster_label": "Early Correlation / Two-Level Foundations"
+    },
+    {
+      "paper_id": "2005__energy-aware-fetch-mechanism-trace-cache-and-btb-customization__10-1109-lpe-2005-195483-be45fb60",
+      "x": 0.7904649849568094,
+      "y": 0.6755062853829977,
+      "cluster_id": "core_architecture:6",
+      "cluster_label": "Energy-Aware Predictor and Fetch Design"
+    },
+    {
+      "paper_id": "2005__fast-branch-misprediction-recovery-in-out-of-order-superscalar-processors__10-1145-1088149-1088156-e228a040",
+      "x": 0.7129534881958505,
+      "y": 0.5539715226009714,
+      "cluster_id": "core_architecture:4",
+      "cluster_label": "BTB / Fetch / Target"
+    },
+    {
+      "paper_id": "2005__improved-latency-and-accuracy-for-neural-branch-prediction__10-1145-1062247-1062250-0f5df6ff",
+      "x": 0.9564088960458876,
+      "y": 0.39188643647742133,
+      "cluster_id": "core_architecture:3",
+      "cluster_label": "Perceptron / Neural"
+    },
+    {
+      "paper_id": "2005__improving-branch-prediction-accuracy-with-parallel-conservative-correctors__10-1145-1062261-1062316-3d10c4b4",
+      "x": 0.8737989485940065,
+      "y": 0.9600000000000001,
+      "cluster_id": "core_architecture:5",
+      "cluster_label": "Long Global-History / GEHL-TAGE Evolution"
+    },
+    {
+      "paper_id": "2005__merging-path-and-gshare-indexing-in-perceptron-branch-prediction__10-1145-1089008-1089011-70ee056a",
+      "x": 0.9550673846585519,
+      "y": 0.3688074230578742,
+      "cluster_id": "core_architecture:3",
+      "cluster_label": "Perceptron / Neural"
+    },
+    {
+      "paper_id": "2005__piecewise-linear-branch-prediction__10-1145-1080695-1070002-821132ab",
+      "x": 0.9571569916871978,
+      "y": 0.37895252256029677,
+      "cluster_id": "core_architecture:3",
+      "cluster_label": "Perceptron / Neural"
+    },
+    {
+      "paper_id": "2005__simulation-differences-between-academia-and-industry-a-branch-prediction-case-study__10-1109-ispass-2005-1430556-269d61ad",
+      "x": 0.8703927258867646,
+      "y": 0.8565811864936544,
+      "cluster_id": "core_architecture:1",
+      "cluster_label": "Early Correlation / Two-Level Foundations"
+    },
+    {
+      "paper_id": "2005__the-ieee-siberian-state-university-of-telecommunications-and-informatics-student-branch-history__10-1109-sibedm-2005-195654-38d1ecb0",
+      "x": 0.7021860941659186,
+      "y": 0.48995079007008635,
+      "cluster_id": "core_architecture:2",
+      "cluster_label": "Dynamic / Static Predictor Characterization"
+    },
+    {
+      "paper_id": "2005__unveiling-the-intel-branch-predictors__10-1109-norchp-2005-1597026-d0987f98",
+      "x": 0.8502021700567218,
+      "y": 0.7222036902372133,
+      "cluster_id": "core_architecture:2",
+      "cluster_label": "Dynamic / Static Predictor Characterization"
+    },
+    {
+      "paper_id": "2006__area-aware-optimizations-for-resource-constrained-branch-predictors-exploited-in-embedded-proces__10-1109-icsamos-2006-300808-38d6f9c6",
+      "x": 0.8353822852082471,
+      "y": 0.5988904837386951,
+      "cluster_id": "core_architecture:5",
+      "cluster_label": "Long Global-History / GEHL-TAGE Evolution"
+    },
+    {
+      "paper_id": "2006__branch-predictor-guided-instruction-decoding__10-1145-1152154-1152186-64df2397",
+      "x": 0.7883164716883586,
+      "y": 0.7547508574481551,
+      "cluster_id": "core_architecture:4",
+      "cluster_label": "BTB / Fetch / Target"
+    },
+    {
+      "paper_id": "2006__controlling-the-power-and-area-of-neural-branch-predictors-for-practical-implementation-in-high__10-1109-sbac-pad-2006-14-8906595a",
+      "x": 0.95023299173082,
+      "y": 0.4323521150373384,
+      "cluster_id": "core_architecture:3",
+      "cluster_label": "Perceptron / Neural"
+    },
+    {
+      "paper_id": "2006__evaluating-branch-prediction-using-two-level-perceptron-table__10-1109-pdp-2006-34-d4e2483a",
+      "x": 0.9538842263038557,
+      "y": 0.3383527832445771,
+      "cluster_id": "core_architecture:3",
+      "cluster_label": "Perceptron / Neural"
+    },
+    {
+      "paper_id": "2006__extending-the-ppm-branch-predictor__10-1109-pdp-2006-36-5e359ba9",
+      "x": 0.8496935085541107,
+      "y": 0.7098851911729244,
+      "cluster_id": "core_architecture:2",
+      "cluster_label": "Dynamic / Static Predictor Characterization"
+    },
+    {
+      "paper_id": "2006__power-efficient-branch-prediction-through-early-identification-of-branch-addresses__10-1145-1176760-1176782-9ede60e6",
+      "x": 0.8049536072327093,
+      "y": 0.6106498383981844,
+      "cluster_id": "power_embedded:0",
+      "cluster_label": "Embedded BTB / Branch-Address Power Reduction"
+    },
+    {
+      "paper_id": "2006__using-indexing-functions-to-reduce-conflict-aliasing-in-branch-prediction-tables__10-1109-tc-2006-133-ffe88f91",
+      "x": 0.92745341823397,
+      "y": 0.6592465169961194,
+      "cluster_id": "core_architecture:5",
+      "cluster_label": "Long Global-History / GEHL-TAGE Evolution"
+    },
+    {
+      "paper_id": "2007__a-branch-target-instruction-prefetching-technique-for-improved-performance__10-1109-adcom-2007-101-b76db7da",
+      "x": 0.766467222258266,
+      "y": 0.7235327674012592,
+      "cluster_id": "core_architecture:4",
+      "cluster_label": "BTB / Fetch / Target"
+    },
+    {
+      "paper_id": "2007__a-neural-net-branch-predictor-to-reduce-power__10-1109-vlsid-2007-14-64b9c829",
+      "x": 0.9590802191978728,
+      "y": 0.4427357396023045,
+      "cluster_id": "core_architecture:3",
+      "cluster_label": "Perceptron / Neural"
+    },
+    {
+      "paper_id": "2007__a-study-of-dynamic-branch-predictors-counter-versus-perceptron__10-1109-itng-2007-22-db505cb4",
+      "x": 0.9457791086246456,
+      "y": 0.3286660833221419,
+      "cluster_id": "core_architecture:3",
+      "cluster_label": "Perceptron / Neural"
+    },
+    {
+      "paper_id": "2007__augmenting-branch-predictor-to-secure-program-execution__10-1109-dsn-2007-19-16cd2d91",
+      "x": 0.11428236688897356,
+      "y": 0.07619372072613587,
+      "cluster_id": "security:0",
+      "cluster_label": "Branch Predictor Side Channels and Mitigations"
+    },
+    {
+      "paper_id": "2007__branch-misprediction-prediction-complementary-branch-predictors__10-1109-l-ca-2007-13-94c644c0",
+      "x": 0.856598462613092,
+      "y": 0.6770361614357386,
+      "cluster_id": "core_architecture:5",
+      "cluster_label": "Long Global-History / GEHL-TAGE Evolution"
+    },
+    {
+      "paper_id": "2007__branch-prediction-and-power-reduction-techniques-in-the-clustered-loop-buffer-vliw-architecture__10-1109-pacrim-2007-4313192-c17028db",
+      "x": 0.8191493308150755,
+      "y": 0.5705713047715915,
+      "cluster_id": "core_architecture:6",
+      "cluster_label": "Energy-Aware Predictor and Fetch Design"
+    },
+    {
+      "paper_id": "2007__combining-local-and-global-history-hashing-in-perceptron-branch-prediction__10-1109-icis-2007-81-0d0bae5b",
+      "x": 0.9460366363658713,
+      "y": 0.3481100204850178,
+      "cluster_id": "core_architecture:3",
+      "cluster_label": "Perceptron / Neural"
+    },
+    {
+      "paper_id": "2007__computational-and-storage-power-optimizations-for-the-o-gehl-branch-predictor__10-1145-1242531-1242549-d7eca2ff",
+      "x": 0.8774748067915334,
+      "y": 0.5419017506068019,
+      "cluster_id": "core_architecture:5",
+      "cluster_label": "Long Global-History / GEHL-TAGE Evolution"
+    },
+    {
+      "paper_id": "2007__countermeasures-against-branch-target-buffer-attacks__10-1109-fdtc-2007-4318987-e0e003a5",
+      "x": 0.10157443398805455,
+      "y": 0.06399186727190453,
+      "cluster_id": "security:0",
+      "cluster_label": "Branch Predictor Side Channels and Mitigations"
+    },
+    {
+      "paper_id": "2007__hardware-efficient-piecewise-linear-branch-predictor__10-1109-vlsid-2007-89-84ab76b6",
+      "x": 0.9361628350291465,
+      "y": 0.4339877837832234,
+      "cluster_id": "core_architecture:5",
+      "cluster_label": "Long Global-History / GEHL-TAGE Evolution"
+    },
+    {
+      "paper_id": "2007__improving-branch-prediction-and-predicated-execution-in-out-of-order-processors__10-1109-hpca-2007-346186-e85abb50",
+      "x": 0.8280297525604478,
+      "y": 0.9143207236205888,
+      "cluster_id": "core_architecture:3",
+      "cluster_label": "Perceptron / Neural"
+    },
+    {
+      "paper_id": "2007__introducing-entropies-for-representing-program-behavior-and-branch-predictor-performance__10-1145-1281700-1281717-18aa2a6f",
+      "x": 0.8443730371163951,
+      "y": 0.7054888698040834,
+      "cluster_id": "core_architecture:5",
+      "cluster_label": "Long Global-History / GEHL-TAGE Evolution"
+    },
+    {
+      "paper_id": "2007__on-the-power-of-simple-branch-prediction-analysis__10-1145-1229285-1266999-fe83c6a6",
+      "x": 0.08994143793198227,
+      "y": 0.0820976942431935,
+      "cluster_id": "security:0",
+      "cluster_label": "Branch Predictor Side Channels and Mitigations"
+    },
+    {
+      "paper_id": "2007__optimizing-indirect-branch-prediction-accuracy-in-virtual-machine-interpreters__10-1145-1286821-1286828-d7a7dcf8",
+      "x": 0.7383394927514132,
+      "y": 0.8431312210266473,
+      "cluster_id": "software_static_wcet:4",
+      "cluster_label": "Interpreter Indirect-Branch Prediction"
+    },
+    {
+      "paper_id": "2007__os-aware-branch-prediction-improving-microprocessor-control-flow-prediction-for-operating-system__10-1109-tc-2007-250619-1255360d",
+      "x": 0.861620185545931,
+      "y": 0.7600080794771276,
+      "cluster_id": "core_architecture:5",
+      "cluster_label": "Long Global-History / GEHL-TAGE Evolution"
+    },
+    {
+      "paper_id": "2007__reducing-branch-predictor-leakage-energy-by-exploiting-loops__10-1145-1234675-1234678-45eaa60f",
+      "x": 0.8253623746300662,
+      "y": 0.5530444151625086,
+      "cluster_id": "power_embedded:1",
+      "cluster_label": "Loop-Based Leakage Energy Control"
+    },
+    {
+      "paper_id": "2007__reducing-misprediction-penalty-in-the-branch-target-buffer__10-1109-mwscas-2007-4488750-9a329422",
+      "x": 0.7685707736046488,
+      "y": 0.6910185441731146,
+      "cluster_id": "core_architecture:4",
+      "cluster_label": "BTB / Fetch / Target"
+    },
+    {
+      "paper_id": "2007__rule-selection-in-fuzzy-systems-using-heuristics-and-branch-prediction__10-1109-foci-2007-371534-532e2fe4",
+      "x": 0.8311477020063811,
+      "y": 0.5055463652554067,
+      "cluster_id": "core_architecture:3",
+      "cluster_label": "Perceptron / Neural"
+    },
+    {
+      "paper_id": "2007__towards-an-energy-efficient-branch-prediction-scheme-using-profiling-adaptive-bias-measurement-a__10-1109-dtis-2007-4449485-bd822185",
+      "x": 0.8083377911158208,
+      "y": 0.5940999504208654,
+      "cluster_id": "core_architecture:6",
+      "cluster_label": "Energy-Aware Predictor and Fetch Design"
+    },
+    {
+      "paper_id": "2008__accurate-branch-prediction-for-short-threads__10-1145-1353534-1346298-ecf7f337",
+      "x": 0.8633460159343036,
+      "y": 0.762066812724677,
+      "cluster_id": "core_architecture:5",
+      "cluster_label": "Long Global-History / GEHL-TAGE Evolution"
+    },
+    {
+      "paper_id": "2008__address-branch-correlation-a-novel-locality-for-long-latency-hard-to-predict-branches__10-1109-hpca-2008-4658629-2046ff52",
+      "x": 0.9021916201378574,
+      "y": 0.9398720766781596,
+      "cluster_id": "core_architecture:1",
+      "cluster_label": "Early Correlation / Two-Level Foundations"
+    },
+    {
+      "paper_id": "2008__an-experimental-study-of-sorting-and-branch-prediction__10-1145-1227161-1370599-ff807a0c",
+      "x": 0.6599078750830163,
+      "y": 0.7582810708821642,
+      "cluster_id": "application_adjacent:0",
+      "cluster_label": "Sorting and Microservice Control-Flow Behavior"
+    },
+    {
+      "paper_id": "2008__branch-prediction-for-network-processors__10-1109-icm-2008-5393519-395a70d7",
+      "x": 0.8783544551670038,
+      "y": 0.3767967108344076,
+      "cluster_id": "core_architecture:7",
+      "cluster_label": "TAGE and Soft-Processor Implementations"
+    },
+    {
+      "paper_id": "2008__branch-predictor-on-line-evolutionary-system__10-1145-1389095-1389404-e1807084",
+      "x": 0.8364428696089843,
+      "y": 0.51483917204159,
+      "cluster_id": "core_architecture:3",
+      "cluster_label": "Perceptron / Neural"
+    },
+    {
+      "paper_id": "2008__global-local-hashed-perceptron-branch-prediction__10-1109-itng-2008-258-23143451",
+      "x": 0.9512894948678294,
+      "y": 0.3403037577871058,
+      "cluster_id": "core_architecture:3",
+      "cluster_label": "Perceptron / Neural"
+    },
+    {
+      "paper_id": "2008__low-power-area-branch-prediction-using-complementary-branch-predictors__10-1109-ipdps-2008-4536323-b48e092c",
+      "x": 0.8321291098907986,
+      "y": 0.6026864807242398,
+      "cluster_id": "core_architecture:6",
+      "cluster_label": "Energy-Aware Predictor and Fetch Design"
+    },
+    {
+      "paper_id": "2008__low-power-high-performance-analog-neural-branch-prediction__10-1109-micro-2008-4771812-a71f90d2",
+      "x": 0.9554468061431153,
+      "y": 0.4228058521254406,
+      "cluster_id": "core_architecture:3",
+      "cluster_label": "Perceptron / Neural"
+    },
+    {
+      "paper_id": "2008__mechanism-for-return-stack-and-branch-history-corrections-under-misprediction-in-deep-pipeline-d__10-1109-apcsac-2008-4625446-acd02e48",
+      "x": 0.20782462543592167,
+      "y": 0.14090424446456695,
+      "cluster_id": "core_architecture:4",
+      "cluster_label": "BTB / Fetch / Target"
+    },
+    {
+      "paper_id": "2008__speculative-return-address-stack-management-revisited__10-1145-1455650-1455654-e47eba15",
+      "x": 0.20577651125517532,
+      "y": 0.13373741384565888,
+      "cluster_id": "core_architecture:4",
+      "cluster_label": "BTB / Fetch / Target"
+    },
+    {
+      "paper_id": "2009__a-computation-saving-partial-sum-global-update-scheme-for-perceptron-branch-predictor__10-1109-csie-2009-3-4234ab41",
+      "x": 0.9460396292926051,
+      "y": 0.3519565758570652,
+      "cluster_id": "core_architecture:5",
+      "cluster_label": "Long Global-History / GEHL-TAGE Evolution"
+    },
+    {
+      "paper_id": "2009__branch-target-buffers-wcet-analysis-framework-and-timing-predictability__10-1109-rtcsa-2009-8-2606a385",
+      "x": 0.6384459375806942,
+      "y": 0.6570268364519684,
+      "cluster_id": "software_static_wcet:2",
+      "cluster_label": "WCET and Timing Predictability"
+    },
+    {
+      "paper_id": "2009__creating-artificial-global-history-to-improve-branch-prediction-accuracy__10-1145-1542275-1542315-974000c2",
+      "x": 0.8938499252045577,
+      "y": 0.5264868891077614,
+      "cluster_id": "core_architecture:5",
+      "cluster_label": "Long Global-History / GEHL-TAGE Evolution"
+    },
+    {
+      "paper_id": "2009__dynamic-analysis-of-branch-mispredictions-in-ada__10-1145-1653616-1647439-4d5d352a",
+      "x": 0.6678581768248175,
+      "y": 0.6832796838012967,
+      "cluster_id": "software_static_wcet:3",
+      "cluster_label": "Static Prediction and Compiler Control-Flow Techniques"
+    },
+    {
+      "paper_id": "2009__experiment-flows-and-microbenchmarks-for-reverse-engineering-of-branch-predictor-structures__10-1109-ispass-2009-4919652-76fec56e",
+      "x": 0.8262446078058976,
+      "y": 0.7039633508587448,
+      "cluster_id": "core_architecture:0",
+      "cluster_label": "Modern Industrial / Security-Aware Predictor Structures"
+    },
+    {
+      "paper_id": "2009__field-based-branch-prediction-for-packet-processing-engines__10-1109-icpads-2009-120-82315c38",
+      "x": 0.8763334133689853,
+      "y": 0.3815842154312382,
+      "cluster_id": "core_architecture:7",
+      "cluster_label": "TAGE and Soft-Processor Implementations"
+    },
+    {
+      "paper_id": "2009__filtering-global-history-power-and-performance-efficient-branch-predictor__10-1109-asap-2009-26-7cafd2cb",
+      "x": 0.8820331702491401,
+      "y": 0.5252358679287628,
+      "cluster_id": "core_architecture:5",
+      "cluster_label": "Long Global-History / GEHL-TAGE Evolution"
+    },
+    {
+      "paper_id": "2009__generalizing-neural-branch-prediction__10-1145-1498690-1498692-4372cba3",
+      "x": 0.9537129492694113,
+      "y": 0.3920049816800354,
+      "cluster_id": "core_architecture:3",
+      "cluster_label": "Perceptron / Neural"
+    },
+    {
+      "paper_id": "2009__power-aware-branch-target-prediction-using-a-new-btb-architecture__10-1109-vlsisoc-2009-6041330-5732e2f5",
+      "x": 0.7902240543547436,
+      "y": 0.6372175664605074,
+      "cluster_id": "core_architecture:6",
+      "cluster_label": "Energy-Aware Predictor and Fetch Design"
+    },
+    {
+      "paper_id": "2009__spotlight-a-low-complexity-highly-accurate-profile-based-branch-predictor__10-1109-pccc-2009-5403813-8e466585",
+      "x": 0.9235061559985428,
+      "y": 0.4804527210168937,
+      "cluster_id": "core_architecture:5",
+      "cluster_label": "Long Global-History / GEHL-TAGE Evolution"
+    },
+    {
+      "paper_id": "2009__the-new-kind-structure-design-and-research-of-loop-and-b-cache-based-on-gas-branch-prediction__10-1109-csie-2009-245-6193aa7c",
+      "x": 0.7950989878355051,
+      "y": 0.47403512689707117,
+      "cluster_id": "core_architecture:7",
+      "cluster_label": "TAGE and Soft-Processor Implementations"
+    },
+    {
+      "paper_id": "2009__virtual-program-counter-vpc-prediction-very-low-cost-indirect-branch-prediction-using-conditiona__10-1109-tc-2008-227-bf89b153",
+      "x": 0.7383970385699755,
+      "y": 0.8380886662404183,
+      "cluster_id": "core_architecture:4",
+      "cluster_label": "BTB / Fetch / Target"
+    },
+    {
+      "paper_id": "2010__an-analysis-of-hard-to-predict-branches__10-1109-ispass-2010-5452016-e91a47e7",
+      "x": 0.6645566385321943,
+      "y": 0.6737995745322741,
+      "cluster_id": "core_architecture:2",
+      "cluster_label": "Dynamic / Static Predictor Characterization"
+    },
+    {
+      "paper_id": "2010__cost-effective-branch-prediction-by-combining-hedging-and-filtering__10-1109-compsym-2010-5685433-282815b0",
+      "x": 0.8507706900940077,
+      "y": 0.5468156113182969,
+      "cluster_id": "core_architecture:6",
+      "cluster_label": "Energy-Aware Predictor and Fetch Design"
+    },
+    {
+      "paper_id": "2010__design-of-a-branch-prediction-unit-of-a-microprocessor-based-on-superscalar-architecture-using-v__10-1109-iccet-2010-5485221-06e65710",
+      "x": 0.7662005116736528,
+      "y": 0.43410425670304864,
+      "cluster_id": "core_architecture:7",
+      "cluster_label": "TAGE and Soft-Processor Implementations"
+    },
+    {
+      "paper_id": "2010__design-of-a-register-update-unit-and-a-branch-prediction-unit-of-a-microprocessor-based-on-super__10-1109-icetc-2010-5529339-5bf113b9",
+      "x": 0.7192306758724303,
+      "y": 0.42879028600693503,
+      "cluster_id": "core_architecture:7",
+      "cluster_label": "TAGE and Soft-Processor Implementations"
+    },
+    {
+      "paper_id": "2010__evaluating-and-improving-variable-length-history-branch-predictors__10-1109-compsym-2010-5685430-ac84d0c8",
+      "x": 0.8908836627271751,
+      "y": 0.5277853071136233,
+      "cluster_id": "core_architecture:5",
+      "cluster_label": "Long Global-History / GEHL-TAGE Evolution"
+    },
+    {
+      "paper_id": "2010__low-power-branch-prediction-for-embedded-application-processors__10-1145-1840845-1840860-0974f54e",
+      "x": 0.8194867152832422,
+      "y": 0.6060708373311869,
+      "cluster_id": "power_embedded:0",
+      "cluster_label": "Embedded BTB / Branch-Address Power Reduction"
+    },
+    {
+      "paper_id": "2010__low-power-branch-predictor-for-embedded-processors__10-1109-cit-2010-59-410a5318",
+      "x": 0.8215804035756159,
+      "y": 0.5940156244519955,
+      "cluster_id": "power_embedded:0",
+      "cluster_label": "Embedded BTB / Branch-Address Power Reduction"
+    },
+    {
+      "paper_id": "2010__real-time-unobtrusive-program-execution-trace-compression-using-branch-predictor-events__10-1145-1878921-1878938-71d254cb",
+      "x": 0.8093679020807236,
+      "y": 0.7140053675762856,
+      "cluster_id": "software_static_wcet:0",
+      "cluster_label": "Program Trace Compression and Debugging"
+    },
+    {
+      "paper_id": "2010__the-effects-on-branch-prediction-when-utilizing-control-independence__10-1109-ipdpsw-2010-5470794-44380dc8",
+      "x": 0.7979494104440796,
+      "y": 0.8651617124904868,
+      "cluster_id": "core_architecture:0",
+      "cluster_label": "Modern Industrial / Security-Aware Predictor Structures"
+    },
+    {
+      "paper_id": "2010__the-research-and-design-of-branch-prediction-based-on-multicore-heterogeneous__10-1109-iccsit-2010-5564921-997b9360",
+      "x": 0.7829009068057845,
+      "y": 0.4327643399059534,
+      "cluster_id": "core_architecture:7",
+      "cluster_label": "TAGE and Soft-Processor Implementations"
+    },
+    {
+      "paper_id": "2010__value-based-btb-indexing-for-indirect-jump-prediction__10-1109-hpca-2010-5416659-2fd7195e",
+      "x": 0.7295287245736624,
+      "y": 0.8171602041366041,
+      "cluster_id": "core_architecture:4",
+      "cluster_label": "BTB / Fetch / Target"
+    },
+    {
+      "paper_id": "2011__a-new-case-for-the-tage-branch-predictor__10-1145-2155620-2155635-cd5cc9e9",
+      "x": 0.8711745599748913,
+      "y": 0.441590086032801,
+      "cluster_id": "core_architecture:5",
+      "cluster_label": "Long Global-History / GEHL-TAGE Evolution"
+    },
+    {
+      "paper_id": "2011__a-study-of-perceptron-based-branch-prediction-on-simplescalar-platform__10-1109-csae-2011-5952918-b4e95c7a",
+      "x": 0.9358587808814236,
+      "y": 0.3178264237049861,
+      "cluster_id": "core_architecture:3",
+      "cluster_label": "Perceptron / Neural"
+    },
+    {
+      "paper_id": "2011__an-optimized-scaled-neural-branch-predictor__10-1109-iccd-2011-6081385-764ea713",
+      "x": 0.9592641481498734,
+      "y": 0.4099850635944054,
+      "cluster_id": "core_architecture:3",
+      "cluster_label": "Perceptron / Neural"
+    },
+    {
+      "paper_id": "2011__error-resilient-design-of-branch-predictors-for-effective-yield-improvement__10-1109-latw-2011-5985910-9a098fe7",
+      "x": 0.742293897198364,
+      "y": 0.577205904094227,
+      "cluster_id": "core_architecture:6",
+      "cluster_label": "Energy-Aware Predictor and Fetch Design"
+    },
+    {
+      "paper_id": "2011__exploring-impact-of-faults-on-branch-predictors-power-for-diagnosis-of-faulty-module__10-1109-ats-2011-41-a2b8b11d",
+      "x": 0.7571054834772589,
+      "y": 0.5839876886303278,
+      "cluster_id": "core_architecture:6",
+      "cluster_label": "Energy-Aware Predictor and Fetch Design"
+    },
+    {
+      "paper_id": "2011__impact-of-inaccurate-design-of-branch-predictors-on-processors-power-consumption__10-1109-dasc-2011-73-3fc6641b",
+      "x": 0.77331830363604,
+      "y": 0.5812371317440356,
+      "cluster_id": "power_embedded:0",
+      "cluster_label": "Embedded BTB / Branch-Address Power Reduction"
+    },
+    {
+      "paper_id": "2011__improving-branch-prediction-related-wcet-abstract-interpretation__10-1109-rtcsa-2011-74-662fa648",
+      "x": 0.6332570868982008,
+      "y": 0.6582476766918882,
+      "cluster_id": "core_architecture:2",
+      "cluster_label": "Dynamic / Static Predictor Characterization"
+    },
+    {
+      "paper_id": "2011__on-the-functional-test-of-branch-prediction-units-based-on-branch-history-table__10-1109-vlsisoc-2011-6081650-32ebe19b",
+      "x": 0.7136802932447137,
+      "y": 0.6199045470623262,
+      "cluster_id": "testing_verification:0",
+      "cluster_label": "Functional BPU / BTB Fault Testing"
+    },
+    {
+      "paper_id": "2011__storage-free-confidence-estimation-for-the-tage-branch-predictor__10-1109-hpca-2011-5749750-3e74ab33",
+      "x": 0.8817117027095118,
+      "y": 0.44295837716346675,
+      "cluster_id": "core_architecture:5",
+      "cluster_label": "Long Global-History / GEHL-TAGE Evolution"
+    },
+    {
+      "paper_id": "2011__tap-prediction-reusing-conditional-branch-predictor-for-indirect-branches-with-target-address-po__10-1109-iccd-2011-6081386-195bf53f",
+      "x": 0.7416633419524152,
+      "y": 0.8146326567596668,
+      "cluster_id": "core_architecture:4",
+      "cluster_label": "BTB / Fetch / Target"
+    },
+    {
+      "paper_id": "2011__the-study-of-hierarchical-branch-prediction-architecture__10-1109-cse-2011-18-d6631848",
+      "x": 0.7828353345018908,
+      "y": 0.45396868129796697,
+      "cluster_id": "core_architecture:7",
+      "cluster_label": "TAGE and Soft-Processor Implementations"
+    },
+    {
+      "paper_id": "2011__wcet-driven-branch-prediction-aware-code-positioning__10-1145-2038698-2038724-367bcc0a",
+      "x": 0.6346583887991492,
+      "y": 0.6602878656652501,
+      "cluster_id": "software_static_wcet:2",
+      "cluster_label": "WCET and Timing Predictability"
+    },
+    {
+      "paper_id": "2012__a-sbst-strategy-to-test-microprocessors-branch-target-buffer__10-1109-ddecs-2012-6219079-6fdadb0d",
+      "x": 0.7199280958224532,
+      "y": 0.6486137934128409,
+      "cluster_id": "testing_verification:0",
+      "cluster_label": "Functional BPU / BTB Fault Testing"
+    },
+    {
+      "paper_id": "2012__b-fetch-branch-prediction-directed-prefetching-for-in-order-processors__10-1109-l-ca-2011-33-3130c7c9",
+      "x": 0.7887521465913038,
+      "y": 0.7494112223267333,
+      "cluster_id": "core_architecture:4",
+      "cluster_label": "BTB / Fetch / Target"
+    },
+    {
+      "paper_id": "2012__compiler-techniques-to-improve-dynamic-branch-prediction-for-indirect-jump-and-call-instructions__10-1145-2086696-2086703-e68c7b74",
+      "x": 0.7282263933181138,
+      "y": 0.8423973141066536,
+      "cluster_id": "core_architecture:4",
+      "cluster_label": "BTB / Fetch / Target"
+    },
+    {
+      "paper_id": "2012__energy-efficient-branch-prediction-with-compiler-guided-history-stack__10-1109-date-2012-6176513-3791097f",
+      "x": 0.8814366255342565,
+      "y": 0.5193090328817075,
+      "cluster_id": "core_architecture:5",
+      "cluster_label": "Long Global-History / GEHL-TAGE Evolution"
+    },
+    {
+      "paper_id": "2012__evaluation-of-branch-predictors-targeting-easeful-diagnosis-of-design-inaccuracies__10-1109-icdcsyst-2012-6188711-d6c76f0a",
+      "x": 0.7487393689826546,
+      "y": 0.5856264392326681,
+      "cluster_id": "core_architecture:6",
+      "cluster_label": "Energy-Aware Predictor and Fetch Design"
+    },
+    {
+      "paper_id": "2012__improve-indirect-branch-prediction-with-private-cache-in-dynamic-binary-translation__10-1109-hpcc-2012-45-b9eb9f54",
+      "x": 0.7183800044694274,
+      "y": 0.8124768450337777,
+      "cluster_id": "core_architecture:4",
+      "cluster_label": "BTB / Fetch / Target"
+    },
+    {
+      "paper_id": "2012__novel-o-gehl-based-hyperblock-predictor-for-edge-architectures__10-1109-nas-2012-26-bf94c169",
+      "x": 0.8854806137200332,
+      "y": 0.529944360102336,
+      "cluster_id": "core_architecture:5",
+      "cluster_label": "Long Global-History / GEHL-TAGE Evolution"
+    },
+    {
+      "paper_id": "2012__record-branch-prediction-an-optimized-scheme-for-two-level-branch-predictors__10-1109-hpcc-2012-223-d635ed9b",
+      "x": 0.8860679075704669,
+      "y": 0.4906197123272396,
+      "cluster_id": "core_architecture:5",
+      "cluster_label": "Long Global-History / GEHL-TAGE Evolution"
+    },
+    {
+      "paper_id": "2012__self-aligning-return-address-stack__10-1109-nas-2012-49-990520a5",
+      "x": 0.20416216738763449,
+      "y": 0.13959177213056012,
+      "cluster_id": "core_architecture:4",
+      "cluster_label": "BTB / Fetch / Target"
+    },
+    {
+      "paper_id": "2013__a-cam-based-separated-btb-for-a-superscalar-processor__10-1109-candar-2013-68-eb3abb43",
+      "x": 0.7441533889738229,
+      "y": 0.683441746942477,
+      "cluster_id": "core_architecture:4",
+      "cluster_label": "BTB / Fetch / Target"
+    },
+    {
+      "paper_id": "2013__a-practical-low-power-memristor-based-analog-neural-branch-predictor__10-1109-islped-2013-6629290-355d0090",
+      "x": 0.9548859044647879,
+      "y": 0.41863259340141096,
+      "cluster_id": "core_architecture:3",
+      "cluster_label": "Perceptron / Neural"
+    },
+    {
+      "paper_id": "2013__an-embedded-forth-core-with-floating-point-and-branch-prediction__10-1109-mwscas-2013-6674834-c5d61260",
+      "x": 0.7083289402447909,
+      "y": 0.41422266935580204,
+      "cluster_id": "power_embedded:2",
+      "cluster_label": "Embedded Forth Core Outlier"
+    },
+    {
+      "paper_id": "2013__an-energy-efficient-branch-prediction-technique-via-global-history-noise-reduction__10-1109-islped-2013-6629296-ac33fad3",
+      "x": 0.8801498030808736,
+      "y": 0.5163918432050083,
+      "cluster_id": "core_architecture:5",
+      "cluster_label": "Long Global-History / GEHL-TAGE Evolution"
+    },
+    {
+      "paper_id": "2013__branch-prediction-directed-dynamic-instruction-cache-locking-for-embedded-systems__10-1109-rtcsa-2013-6732221-da1e303c",
+      "x": 0.7097548657702305,
+      "y": 0.7512697943110611,
+      "cluster_id": "core_architecture:4",
+      "cluster_label": "BTB / Fetch / Target"
+    },
+    {
+      "paper_id": "2013__dynamic-branch-prediction-for-high-level-synthesis__10-1109-fpl-2013-6645540-9844ca45",
+      "x": 0.7351795743101454,
+      "y": 0.46049514996738883,
+      "cluster_id": "core_architecture:2",
+      "cluster_label": "Dynamic / Static Predictor Characterization"
+    },
+    {
+      "paper_id": "2013__dynamic-branch-prediction-modeller-for-risc-architecture__10-1109-icmira-2013-84-476a189f",
+      "x": 0.7399102351181285,
+      "y": 0.4394731694607951,
+      "cluster_id": "core_architecture:2",
+      "cluster_label": "Dynamic / Static Predictor Characterization"
+    },
+    {
+      "paper_id": "2013__dynamic-btb-resizing-for-variable-stages-superscalar-architecture__10-1109-candar-2013-63-46262cdc",
+      "x": 0.7437207069976114,
+      "y": 0.6765136273602088,
+      "cluster_id": "core_architecture:6",
+      "cluster_label": "Energy-Aware Predictor and Fetch Design"
+    },
+    {
+      "paper_id": "2013__extended-scaled-neural-predictor-for-improved-branch-prediction__10-1109-ijcnn-2013-6707059-69cb9045",
+      "x": 0.9501162675882043,
+      "y": 0.40295832460556996,
+      "cluster_id": "core_architecture:3",
+      "cluster_label": "Perceptron / Neural"
+    },
+    {
+      "paper_id": "2013__low-cost-high-performance-branch-predictors-for-soft-processors__10-1109-fpl-2013-6645536-b543f02f",
+      "x": 0.8206381758229856,
+      "y": 0.43023663312264787,
+      "cluster_id": "core_architecture:7",
+      "cluster_label": "TAGE and Soft-Processor Implementations"
+    },
+    {
+      "paper_id": "2013__memristors-for-neural-branch-prediction__10-1145-2482767-2482801-3fa08aa3",
+      "x": 0.9560002255046082,
+      "y": 0.4061117545201993,
+      "cluster_id": "core_architecture:3",
+      "cluster_label": "Perceptron / Neural"
+    },
+    {
+      "paper_id": "2013__on-the-functional-test-of-the-btb-logic-in-pipelined-and-superscalar-processors__10-1109-latw-2013-6562677-92ce012d",
+      "x": 0.7114628066192628,
+      "y": 0.6189993845672429,
+      "cluster_id": "testing_verification:0",
+      "cluster_label": "Functional BPU / BTB Fault Testing"
+    },
+    {
+      "paper_id": "2013__pseudo-dual-path-processing-to-reduce-the-branch-misprediction-penalty-in-embedded-processors__10-1109-asicon-2013-6811990-f31e4b43",
+      "x": 0.7074906486750957,
+      "y": 0.5371516002356269,
+      "cluster_id": "power_embedded:2",
+      "cluster_label": "Embedded Forth Core Outlier"
+    },
+    {
+      "paper_id": "2013__store-load-branch-slb-predictor-a-compiler-assisted-branch-prediction-for-data-dependent-branche__10-1109-hpca-2013-6522307-9025a50d",
+      "x": 0.7662562209235375,
+      "y": 0.48075532743952354,
+      "cluster_id": "core_architecture:5",
+      "cluster_label": "Long Global-History / GEHL-TAGE Evolution"
+    },
+    {
+      "paper_id": "2013__two-level-bulk-preload-branch-prediction__10-1109-hpca-2013-6522308-9cf05f17",
+      "x": 0.7786432644638563,
+      "y": 0.7329625573933317,
+      "cluster_id": "core_architecture:4",
+      "cluster_label": "BTB / Fetch / Target"
+    },
+    {
+      "paper_id": "2014__advanced-branch-predictors-for-soft-processors__10-1109-reconfig-2014-7032495-6187de30",
+      "x": 0.8414371120327226,
+      "y": 0.41750766265979605,
+      "cluster_id": "core_architecture:7",
+      "cluster_label": "TAGE and Soft-Processor Implementations"
+    },
+    {
+      "paper_id": "2014__author-retrospective-for-increasing-the-instruction-fetch-rate-via-multiple-branch-prediction-an__10-1145-2591635-2591649-ec4aceab",
+      "x": 0.8050168668204905,
+      "y": 0.7673237159409128,
+      "cluster_id": "core_architecture:4",
+      "cluster_label": "BTB / Fetch / Target"
+    },
+    {
+      "paper_id": "2014__automatic-source-code-analysis-of-branch-mispredictions__10-1109-iiswc-2014-6983045-74d0290f",
+      "x": 0.6639653994601569,
+      "y": 0.6661101301346521,
+      "cluster_id": "core_architecture:2",
+      "cluster_label": "Dynamic / Static Predictor Characterization"
+    },
+    {
+      "paper_id": "2014__b-fetch-branch-prediction-directed-prefetching-for-chip-multiprocessors__10-1109-micro-2014-29-040648c7",
+      "x": 0.7865568348321073,
+      "y": 0.7541990457363006,
+      "cluster_id": "core_architecture:4",
+      "cluster_label": "BTB / Fetch / Target"
+    },
+    {
+      "paper_id": "2014__bias-free-branch-predictor__10-1109-micro-2014-32-96f5b5cc",
+      "x": 0.8905232871400083,
+      "y": 0.44009070973187575,
+      "cluster_id": "core_architecture:3",
+      "cluster_label": "Perceptron / Neural"
+    },
+    {
+      "paper_id": "2014__branch-prediction-directed-dynamic-instruction-cache-locking-for-embedded-systems__10-1145-2660492-49c41ec3",
+      "x": 0.7063736748138525,
+      "y": 0.7510955100149723,
+      "cluster_id": "power_embedded:2",
+      "cluster_label": "Embedded Forth Core Outlier"
+    },
+    {
+      "paper_id": "2014__increasing-the-instruction-fetch-rate-via-multiple-branch-prediction-and-a-branch-address-cache__10-1145-2591635-2667167-837111a2",
+      "x": 0.7907827793590827,
+      "y": 0.7696835146828643,
+      "cluster_id": "core_architecture:4",
+      "cluster_label": "BTB / Fetch / Target"
+    },
+    {
+      "paper_id": "2014__jts-based-static-branch-prediction__10-1109-icce-2014-6776101-6190ff6a",
+      "x": 0.734104773507423,
+      "y": 0.46374948411319894,
+      "cluster_id": "core_architecture:2",
+      "cluster_label": "Dynamic / Static Predictor Characterization"
+    },
+    {
+      "paper_id": "2014__leveraging-dynamic-slicing-to-enhance-indirect-branch-prediction__10-1109-iccd-2014-6974696-2e27b9bf",
+      "x": 0.721112070429895,
+      "y": 0.8171134449352143,
+      "cluster_id": "core_architecture:4",
+      "cluster_label": "BTB / Fetch / Target"
+    },
+    {
+      "paper_id": "2014__on-the-in-field-test-of-branch-prediction-units-using-the-correlated-predictor-mechanism__10-1109-ddecs-2014-6868811-e3a0a4ab",
+      "x": 0.713541666320092,
+      "y": 0.6201559309052519,
+      "cluster_id": "testing_verification:0",
+      "cluster_label": "Functional BPU / BTB Fault Testing"
+    },
+    {
+      "paper_id": "2014__optimal-pipeline-performance-via-transactional-slice-with-no-branch-prediction-overhead__10-1109-uksim-2014-35-a081beca",
+      "x": 0.6866049175900805,
+      "y": 0.4590775491334394,
+      "cluster_id": "core_architecture:4",
+      "cluster_label": "BTB / Fetch / Target"
+    },
+    {
+      "paper_id": "2014__the-micro-architectural-support-countermeasures-against-the-branch-prediction-analysis-attack__10-1109-trustcom-2014-38-31cf2255",
+      "x": 0.08268859015073504,
+      "y": 0.07255685114782043,
+      "cluster_id": "security:0",
+      "cluster_label": "Branch Predictor Side Channels and Mitigations"
+    },
+    {
+      "paper_id": "2014__using-branch-predictors-and-variable-encoding-for-on-the-fly-program-tracing__10-1109-tc-2012-267-4c51aafb",
+      "x": 0.8027751646969209,
+      "y": 0.726697036948938,
+      "cluster_id": "software_static_wcet:0",
+      "cluster_label": "Program Trace Compression and Debugging"
+    },
+    {
+      "paper_id": "2014__when-merging-and-branch-predictors-collide__10-1109-ia335182-2014-10612367-90e3dd29",
+      "x": 0.6545867234346793,
+      "y": 0.7502076165431294,
+      "cluster_id": "core_architecture:0",
+      "cluster_label": "Modern Industrial / Security-Aware Predictor Structures"
+    },
+    {
+      "paper_id": "2015__an-energy-efficient-branch-prediction-with-grouped-global-history__10-1109-icpp-2015-23-779f8347",
+      "x": 0.8896171105503071,
+      "y": 0.5010922856457584,
+      "cluster_id": "core_architecture:5",
+      "cluster_label": "Long Global-History / GEHL-TAGE Evolution"
+    },
+    {
+      "paper_id": "2015__bpgen-functional-verification-of-branch-misprediction-recovery-logic-via-adl__10-1109-iccps-2015-7454082-414ecbd9",
+      "x": 0.7046461438989267,
+      "y": 0.6149908457571995,
+      "cluster_id": "testing_verification:0",
+      "cluster_label": "Functional BPU / BTB Fault Testing"
+    },
+    {
+      "paper_id": "2015__branch-prediction-and-the-performance-of-interpreters-x2014-don-t-trust-folklore__10-1109-cgo-2015-7054191-6aa483aa",
+      "x": 0.7323193566686241,
+      "y": 0.8323952021166625,
+      "cluster_id": "software_static_wcet:4",
+      "cluster_label": "Interpreter Indirect-Branch Prediction"
+    },
+    {
+      "paper_id": "2015__covert-channels-through-branch-predictors__10-1145-2768566-2768571-31c44349",
+      "x": 0.08833675305526398,
+      "y": 0.11752844295483558,
+      "cluster_id": "security:0",
+      "cluster_label": "Branch Predictor Side Channels and Mitigations"
+    },
+    {
+      "paper_id": "2015__enhancing-branch-prediction-using-software-evolution__10-1109-nas-2015-7255211-fda3f3ba",
+      "x": 0.8055464788102378,
+      "y": 0.5158201056971071,
+      "cluster_id": "core_architecture:6",
+      "cluster_label": "Energy-Aware Predictor and Fetch Design"
+    },
+    {
+      "paper_id": "2015__on-demand-dynamic-branch-prediction__10-1109-lca-2014-2330820-f1deb74d",
+      "x": 0.7512918593390978,
+      "y": 0.49564133174375535,
+      "cluster_id": "core_architecture:6",
+      "cluster_label": "Energy-Aware Predictor and Fetch Design"
+    },
+    {
+      "paper_id": "2015__on-the-functional-test-of-branch-prediction-units__10-1109-tvlsi-2014-2356612-215869b7",
+      "x": 0.7103929713540758,
+      "y": 0.6157698115439869,
+      "cluster_id": "testing_verification:0",
+      "cluster_label": "Functional BPU / BTB Fault Testing"
+    },
+    {
+      "paper_id": "2015__performance-improvement-using-two-level-branch-predictor-on-the-mobile-processor__10-1109-icce-tw-2015-7217014-c9ceb9e9",
+      "x": 0.7991965766182405,
+      "y": 0.4194004538778682,
+      "cluster_id": "core_architecture:7",
+      "cluster_label": "TAGE and Soft-Processor Implementations"
+    },
+    {
+      "paper_id": "2015__persistence-based-branch-misprediction-bounds-for-wcet-analysis__10-1145-2695664-2695728-f19dde2e",
+      "x": 0.6351493648256065,
+      "y": 0.6553564171177778,
+      "cluster_id": "software_static_wcet:2",
+      "cluster_label": "WCET and Timing Predictability"
+    },
+    {
+      "paper_id": "2016__a-2-clock-cycle-naive-bayes-classifier-for-dynamic-branch-prediction-in-pipelined-risc-microproc__10-1109-apccas-2016-7803958-28196353",
+      "x": 0.8563228412693397,
+      "y": 0.3201257277301398,
+      "cluster_id": "core_architecture:2",
+      "cluster_label": "Dynamic / Static Predictor Characterization"
+    },
+    {
+      "paper_id": "2016__an-efficient-wcet-aware-hybrid-global-branch-prediction-approach__10-1109-rtcsa-2016-46-c2982616",
+      "x": 0.63343298936487,
+      "y": 0.6426092743289313,
+      "cluster_id": "core_architecture:2",
+      "cluster_label": "Dynamic / Static Predictor Characterization"
+    },
+    {
+      "paper_id": "2016__badgr-a-practical-ghr-implementation-for-tage-branch-predictors__10-1109-iccd-2016-7753338-2062fa5f",
+      "x": 0.8806066325341414,
+      "y": 0.46226131939351595,
+      "cluster_id": "core_architecture:5",
+      "cluster_label": "Long Global-History / GEHL-TAGE Evolution"
+    },
+    {
+      "paper_id": "2016__common-bonds-mips-hps-two-level-branch-prediction-and-compressed-code-risc-processor__10-1109-mm-2016-66-337a2aae",
+      "x": 0.6889387882528366,
+      "y": 0.4031033312653341,
+      "cluster_id": "software_static_wcet:1",
+      "cluster_label": "Historical MIPS / Branch Prediction Retrospective"
+    },
+    {
+      "paper_id": "2016__efficient-worst-case-execution-time-analysis-of-dynamic-branch-prediction__10-1109-ecrts-2016-23-5d2413ab",
+      "x": 0.6318703415045483,
+      "y": 0.6551630571929403,
+      "cluster_id": "core_architecture:2",
+      "cluster_label": "Dynamic / Static Predictor Characterization"
+    },
+    {
+      "paper_id": "2016__jump-over-aslr-attacking-branch-predictors-to-bypass-aslr__10-1109-micro-2016-7783743-88224e5e",
+      "x": 0.12661904083278483,
+      "y": 0.1165447861071921,
+      "cluster_id": "security:0",
+      "cluster_label": "Branch Predictor Side Channels and Mitigations"
+    },
+    {
+      "paper_id": "2016__practical-multidimensional-branch-prediction__10-1109-mm-2016-33-3517cea0",
+      "x": 0.7784464795311131,
+      "y": 0.28573885162179447,
+      "cluster_id": "core_architecture:0",
+      "cluster_label": "Modern Industrial / Security-Aware Predictor Structures"
+    },
+    {
+      "paper_id": "2016__recovery-of-performance-degradation-in-defective-branch-target-buffers__10-1109-iolts-2016-7604679-63f6c869",
+      "x": 0.7294636284172036,
+      "y": 0.6679821453893795,
+      "cluster_id": "core_architecture:4",
+      "cluster_label": "BTB / Fetch / Target"
+    },
+    {
+      "paper_id": "2016__understanding-and-mitigating-covert-channels-through-branch-predictors__10-1145-2870636-759c72b7",
+      "x": 0.10214244386737445,
+      "y": 0.10462536088612731,
+      "cluster_id": "security:0",
+      "cluster_label": "Branch Predictor Side Channels and Mitigations"
+    },
+    {
+      "paper_id": "2017__a-branch-history-directed-heuristic-search-for-effective-binary-level-dynamic-symbolic-execution__10-1109-access-2017-2706943-7ade6390",
+      "x": 0.6836584492417778,
+      "y": 0.7193600931672468,
+      "cluster_id": "software_static_wcet:5",
+      "cluster_label": "Branch-History-Guided Symbolic Execution"
+    },
+    {
+      "paper_id": "2017__a-high-performance-branch-predictor-design-considering-memory-capacity-limitations__10-1109-cirsyssim-2017-8023180-611139e0",
+      "x": 0.8191335499286612,
+      "y": 0.4229351306901919,
+      "cluster_id": "core_architecture:7",
+      "cluster_label": "TAGE and Soft-Processor Implementations"
+    },
+    {
+      "paper_id": "2017__a-probabilistic-monte-carlo-framework-for-branch-prediction__10-1109-cluster-2017-29-9887099b",
+      "x": 0.7951558534434462,
+      "y": 0.31685704701117606,
+      "cluster_id": "core_architecture:2",
+      "cluster_label": "Dynamic / Static Predictor Characterization"
+    },
+    {
+      "paper_id": "2017__an-empirical-study-on-performance-of-branch-predictors-with-varying-storage-budgets__10-1109-ised-2017-8303913-5cf63b01",
+      "x": 0.8109502080280011,
+      "y": 0.4158878814152923,
+      "cluster_id": "core_architecture:5",
+      "cluster_label": "Long Global-History / GEHL-TAGE Evolution"
+    },
+    {
+      "paper_id": "2017__bpsim-an-integrated-missrate-area-and-power-simulator-for-branch-predictor__10-1109-mocast-2017-7937661-c96c8ebc",
+      "x": 0.8017346465095122,
+      "y": 0.4224729053573636,
+      "cluster_id": "core_architecture:7",
+      "cluster_label": "TAGE and Soft-Processor Implementations"
+    },
+    {
+      "paper_id": "2017__branch-prediction-migration-for-multi-core-architectures__10-1109-nas-2017-8026848-7e87413f",
+      "x": 0.8015959515638283,
+      "y": 0.38969571475685827,
+      "cluster_id": "core_architecture:2",
+      "cluster_label": "Dynamic / Static Predictor Characterization"
+    },
+    {
+      "paper_id": "2017__design-implementation-and-performance-comparison-of-different-branch-predictors-on-pipelined-cpu__10-1109-iccece-2017-8526196-b2027536",
+      "x": 0.7652165870099366,
+      "y": 0.40182669879648336,
+      "cluster_id": "core_architecture:7",
+      "cluster_label": "TAGE and Soft-Processor Implementations"
+    },
+    {
+      "paper_id": "2017__design-space-exploration-of-tage-branch-predictor-with-ultra-small-ram__10-1145-3060403-3060423-6d62ae31",
+      "x": 0.8237184416004987,
+      "y": 0.40946284833161234,
+      "cluster_id": "core_architecture:7",
+      "cluster_label": "TAGE and Soft-Processor Implementations"
+    },
+    {
+      "paper_id": "2017__dual-decode-architecture-for-dynamic-branch-prediction__10-1109-i2ct-2017-8226306-6197a605",
+      "x": 0.7229768678481999,
+      "y": 0.45055610976381766,
+      "cluster_id": "core_architecture:2",
+      "cluster_label": "Dynamic / Static Predictor Characterization"
+    },
+    {
+      "paper_id": "2017__effective-optimization-of-branch-predictors-through-lightweight-simulation__10-1109-iccd-2017-114-b109a13e",
+      "x": 0.8143341198268643,
+      "y": 0.38761099827126394,
+      "cluster_id": "core_architecture:7",
+      "cluster_label": "TAGE and Soft-Processor Implementations"
+    },
+    {
+      "paper_id": "2017__inferring-fine-grained-control-flow-inside-sgx-enclaves-with-branch-shadowing__missing-ea21841d",
+      "x": 0.11610301863795586,
+      "y": 0.10881551668520464,
+      "cluster_id": "security:0",
+      "cluster_label": "Branch Predictor Side Channels and Mitigations"
+    },
+    {
+      "paper_id": "2017__performance-of-branch-predictors-of-a-cpu__10-1109-icoei-2017-8300981-e5b9a77c",
+      "x": 0.7706283427130312,
+      "y": 0.4087042865599769,
+      "cluster_id": "core_architecture:7",
+      "cluster_label": "TAGE and Soft-Processor Implementations"
+    },
+    {
+      "paper_id": "2017__probabilistic-monte-carlo-simulations-for-static-branch-prediction__10-1109-pccc-2017-8280494-f1500e36",
+      "x": 0.788423604861214,
+      "y": 0.34253265733289434,
+      "cluster_id": "core_architecture:2",
+      "cluster_label": "Dynamic / Static Predictor Characterization"
+    },
+    {
+      "paper_id": "2017__simplebp-a-lightweight-branch-prediction-simulator-for-effective-design-exploration__10-1109-nas-2017-8026877-a3af25f7",
+      "x": 0.8116751765081869,
+      "y": 0.38915644301264923,
+      "cluster_id": "core_architecture:7",
+      "cluster_label": "TAGE and Soft-Processor Implementations"
+    },
+    {
+      "paper_id": "2018__a-study-on-deep-belief-net-for-branch-prediction__10-1109-access-2017-2772334-6fec7500",
+      "x": 0.8469601501934627,
+      "y": 0.29052069729254776,
+      "cluster_id": "core_architecture:3",
+      "cluster_label": "Perceptron / Neural"
+    },
+    {
+      "paper_id": "2018__an-alternative-tage-like-conditional-branch-predictor__10-1145-3226098-6adc4e35",
+      "x": 0.8794208893790842,
+      "y": 0.4490373390214069,
+      "cluster_id": "core_architecture:0",
+      "cluster_label": "Modern Industrial / Security-Aware Predictor Structures"
+    },
+    {
+      "paper_id": "2018__analysis-and-characterization-of-ultra-low-power-branch-predictors__10-1109-iccd-2018-00030-1fa25239",
+      "x": 0.7805258834004395,
+      "y": 0.552587184562556,
+      "cluster_id": "core_architecture:6",
+      "cluster_label": "Energy-Aware Predictor and Fetch Design"
+    },
+    {
+      "paper_id": "2018__branchscope__10-1145-3173162-3173204-b5320a62",
+      "x": 0.08919973627051236,
+      "y": 0.10257944656736795,
+      "cluster_id": "security:0",
+      "cluster_label": "Branch Predictor Side Channels and Mitigations"
+    },
+    {
+      "paper_id": "2018__decoupled-branch-predictor-for-embedded-dsp__10-1109-les-2017-2755062-41dd3727",
+      "x": 0.7505179156941781,
+      "y": 0.4580221195684355,
+      "cluster_id": "core_architecture:2",
+      "cluster_label": "Dynamic / Static Predictor Characterization"
+    },
+    {
+      "paper_id": "2018__detecting-code-reuse-attacks-with-branch-prediction__10-1109-mc-2018-2141035-8d55af9c",
+      "x": 0.114983664039538,
+      "y": 0.11697817217120873,
+      "cluster_id": "security:0",
+      "cluster_label": "Branch Predictor Side Channels and Mitigations"
+    },
+    {
+      "paper_id": "2018__exploring-predictive-replacement-policies-for-instruction-cache-and-branch-target-buffer__10-1109-isca-2018-00050-49b23361",
+      "x": 0.7366714802658516,
+      "y": 0.7156561799271661,
+      "cluster_id": "core_architecture:4",
+      "cluster_label": "BTB / Fetch / Target"
+    },
+    {
+      "paper_id": "2018__improving-branch-prediction-accuracy-on-multi-core-architectures-for-big-data__10-1109-bdcloud-2018-00065-b7705158",
+      "x": 0.7987762744753368,
+      "y": 0.3755271453812214,
+      "cluster_id": "core_architecture:2",
+      "cluster_label": "Dynamic / Static Predictor Characterization"
+    },
+    {
+      "paper_id": "2018__perdice-towards-discovering-software-inefficiencies-leading-to-cache-misses-and-branch-mispredic__10-1109-compsac-2018-00044-3fcc8e7a",
+      "x": 0.6845695913690145,
+      "y": 0.731299311345718,
+      "cluster_id": "software_static_wcet:5",
+      "cluster_label": "Branch-History-Guided Symbolic Execution"
+    },
+    {
+      "paper_id": "2018__ret2spec__10-1145-3243734-3243761-dd80b890",
+      "x": 0.14922519463173342,
+      "y": 0.1279322058576729,
+      "cluster_id": "security:1",
+      "cluster_label": "Return Stack Buffer Attacks and Defenses"
+    },
+    {
+      "paper_id": "2018__spectre-returns-speculation-attacks-using-the-return-stack-buffer__missing-ea21841d",
+      "x": 0.1539882334652905,
+      "y": 0.1376573492826143,
+      "cluster_id": "security:1",
+      "cluster_label": "Return Stack Buffer Attacks and Defenses"
+    },
+    {
+      "paper_id": "2018__stuck-at-0-1-trojans-on-return-address-stack__10-1109-ised-2018-8704090-1c44d833",
+      "x": 0.18196767705669908,
+      "y": 0.13738521604407194,
+      "cluster_id": "testing_verification:1",
+      "cluster_label": "Return-Stack Hardware Trojan Outlier"
+    },
+    {
+      "paper_id": "2019__a-branch-predictor-design-to-improve-prediction-rate-by-reducing-index-aliasing-in-application-p__10-1109-icts-2019-8850959-1138c5e4",
+      "x": 0.8525240009914811,
+      "y": 0.4735991504795684,
+      "cluster_id": "core_architecture:7",
+      "cluster_label": "TAGE and Soft-Processor Implementations"
+    },
+    {
+      "paper_id": "2019__a-time-predictable-branch-predictor__10-1145-3297280-3297337-25b1ce78",
+      "x": 0.6286289338308484,
+      "y": 0.6479471559803012,
+      "cluster_id": "core_architecture:2",
+      "cluster_label": "Dynamic / Static Predictor Characterization"
+    },
+    {
+      "paper_id": "2019__an-efficient-implementation-of-a-tage-branch-predictor-for-soft-processors-on-fpga__10-1109-mcsoc-2019-00023-94f96076",
+      "x": 0.8289844961885101,
+      "y": 0.41335039770805987,
+      "cluster_id": "core_architecture:7",
+      "cluster_label": "TAGE and Soft-Processor Implementations"
+    },
+    {
+      "paper_id": "2019__assessing-the-effects-of-low-voltage-in-branch-prediction-units__10-1109-ispass-2019-00020-3614d479",
+      "x": 0.7755913634692517,
+      "y": 0.5599971364609624,
+      "cluster_id": "core_architecture:6",
+      "cluster_label": "Energy-Aware Predictor and Fetch Design"
+    },
+    {
+      "paper_id": "2019__bit-level-perceptron-prediction-for-indirect-branches__10-1145-3307650-3322217-b3bab239",
+      "x": 0.9440717799651726,
+      "y": 0.33569704657973926,
+      "cluster_id": "core_architecture:3",
+      "cluster_label": "Perceptron / Neural"
+    },
+    {
+      "paper_id": "2019__branch-prediction-is-not-a-solved-problem-measurements-opportunities-and-future-directions__10-1109-iiswc47752-2019-9042108-cc87ab77",
+      "x": 0.7673025889222895,
+      "y": 0.26638686536574224,
+      "cluster_id": "core_architecture:0",
+      "cluster_label": "Modern Industrial / Security-Aware Predictor Structures"
+    },
+    {
+      "paper_id": "2019__brb-mitigating-branch-predictor-side-channels__10-1109-hpca-2019-00058-ba896ae0",
+      "x": 0.06511259389632962,
+      "y": 0.06208571248661705,
+      "cluster_id": "core_architecture:0",
+      "cluster_label": "Modern Industrial / Security-Aware Predictor Structures"
+    },
+    {
+      "paper_id": "2019__comparing-branch-predictors-for-distributed-controlled-coarse-grained-reconfigurable-arrays__10-1109-iccsn-2019-8905283-73e1edcb",
+      "x": 0.8236482438643802,
+      "y": 0.36940168999917217,
+      "cluster_id": "core_architecture:7",
+      "cluster_label": "TAGE and Soft-Processor Implementations"
+    },
+    {
+      "paper_id": "2019__dynamic-branch-prediction-for-embedded-system-applications__10-1109-icces45898-2019-9002301-c11a1fb5",
+      "x": 0.7423789235260271,
+      "y": 0.42928864344992806,
+      "cluster_id": "core_architecture:2",
+      "cluster_label": "Dynamic / Static Predictor Characterization"
+    },
+    {
+      "paper_id": "2019__enhancing-branch-predictors-using-genetic-algorithm__10-1109-icmsao-2019-8880435-7a4be69a",
+      "x": 0.830021953428123,
+      "y": 0.33200500911410247,
+      "cluster_id": "core_architecture:3",
+      "cluster_label": "Perceptron / Neural"
+    },
+    {
+      "paper_id": "2019__evaluating-software-diversity-in-branch-prediction-analyses-for-static-wcet-estimation__10-1109-rtcsa-2019-8864568-0c04c9a1",
+      "x": 0.6375349314955817,
+      "y": 0.6659617759411521,
+      "cluster_id": "software_static_wcet:2",
+      "cluster_label": "WCET and Timing Predictability"
+    },
+    {
+      "paper_id": "2019__exploring-deep-learning-based-branch-prediction-for-computer-devices__10-1109-icce-asia46551-2019-8942202-faa3d6e9",
+      "x": 0.8357936765920118,
+      "y": 0.28923091379830623,
+      "cluster_id": "core_architecture:2",
+      "cluster_label": "Dynamic / Static Predictor Characterization"
+    },
+    {
+      "paper_id": "2019__high-efficiency-low-noise-meltdown-attack-by-using-a-return-stack-buffer__10-1145-3321705-3331009-8c7e2bfd",
+      "x": 0.16480075946994588,
+      "y": 0.13595688184798532,
+      "cluster_id": "security:1",
+      "cluster_label": "Return Stack Buffer Attacks and Defenses"
+    },
+    {
+      "paper_id": "2019__implemented-static-branch-prediction-schemes-for-the-parallelism-processors__10-1109-comitcon-2019-8862216-1706ac63",
+      "x": 0.7429169021064164,
+      "y": 0.41511630145690637,
+      "cluster_id": "core_architecture:2",
+      "cluster_label": "Dynamic / Static Predictor Characterization"
+    },
+    {
+      "paper_id": "2019__jumpswitches-restoring-the-performance-of-indirect-branches-in-the-era-of-spectre__missing-ea21841d",
+      "x": 0.1371820655815459,
+      "y": 0.1393946927237938,
+      "cluster_id": "security:0",
+      "cluster_label": "Branch Predictor Side Channels and Mitigations"
+    },
+    {
+      "paper_id": "2019__pipelined-mips-simulation-a-plug-in-to-mars-simulator-for-supporting-pipeline-simulation-and-bra__10-1109-tale48000-2019-9225934-7e278015",
+      "x": 0.6901390879151896,
+      "y": 0.4080301038926674,
+      "cluster_id": "simulator_fpga:0",
+      "cluster_label": "Pipeline Simulator and FPGA Implementation"
+    },
+    {
+      "paper_id": "2019__reduced-hardware-hybrid-branch-predictor-design-simulation-analysis__10-1109-icscc-2019-8843638-40db018d",
+      "x": 0.786037698085928,
+      "y": 0.4018332875930428,
+      "cluster_id": "core_architecture:7",
+      "cluster_label": "TAGE and Soft-Processor Implementations"
+    },
+    {
+      "paper_id": "2019__reinforcing-meltdown-attack-by-using-a-return-stack-buffer__10-1109-access-2019-2961158-22f7e100",
+      "x": 0.1641590147592766,
+      "y": 0.14260072673998658,
+      "cluster_id": "security:1",
+      "cluster_label": "Return Stack Buffer Attacks and Defenses"
+    },
+    {
+      "paper_id": "2019__towards-the-adoption-of-local-branch-predictors-in-modern-out-of-order-superscalar-processors__10-1145-3352460-3358315-dec99736",
+      "x": 0.7711594511661454,
+      "y": 0.2618660476232012,
+      "cluster_id": "core_architecture:0",
+      "cluster_label": "Modern Industrial / Security-Aware Predictor Structures"
+    },
+    {
+      "paper_id": "2020__a-dynamic-branch-predictor-based-on-parallel-structure-of-srnn__10-1109-access-2020-2992643-32b611a9",
+      "x": 0.8434929806145519,
+      "y": 0.28125076532022625,
+      "cluster_id": "core_architecture:7",
+      "cluster_label": "TAGE and Soft-Processor Implementations"
+    },
+    {
+      "paper_id": "2020__a-reconfigurable-branch-predictor-for-spatial-computing-architectures__10-1145-3408127-3408168-fe919933",
+      "x": 0.8230365984737036,
+      "y": 0.3623989682365051,
+      "cluster_id": "core_architecture:7",
+      "cluster_label": "TAGE and Soft-Processor Implementations"
+    },
+    {
+      "paper_id": "2020__branch-prediction-attack-on-blinded-scalar-multiplication__10-1109-tc-2019-2958611-5e5b699a",
+      "x": 0.08064258462291471,
+      "y": 0.08936912200748295,
+      "cluster_id": "security:0",
+      "cluster_label": "Branch Predictor Side Channels and Mitigations"
+    },
+    {
+      "paper_id": "2020__branchnet-a-convolutional-neural-network-to-predict-hard-to-predict-branches__10-1109-micro50266-2020-00022-90c790d0",
+      "x": 0.8329593749751621,
+      "y": 0.27811075210826836,
+      "cluster_id": "core_architecture:3",
+      "cluster_label": "Perceptron / Neural"
+    },
+    {
+      "paper_id": "2020__energy-efficient-on-demand-dynamic-branch-prediction-models__10-1109-tc-2019-2956710-26963784",
+      "x": 0.7745531579979554,
+      "y": 0.535938836585038,
+      "cluster_id": "core_architecture:6",
+      "cluster_label": "Energy-Aware Predictor and Fetch Design"
+    },
+    {
+      "paper_id": "2020__exploring-branch-predictors-for-constructing-transient-execution-trojans__10-1145-3373376-3378526-c69a5d7a",
+      "x": 0.09344217590505444,
+      "y": 0.11609860768211344,
+      "cluster_id": "security:0",
+      "cluster_label": "Branch Predictor Side Channels and Mitigations"
+    },
+    {
+      "paper_id": "2020__exploring-convolution-neural-network-for-branch-prediction__10-1109-access-2020-3017196-48ddb215",
+      "x": 0.8446551884821119,
+      "y": 0.288371846311411,
+      "cluster_id": "core_architecture:3",
+      "cluster_label": "Perceptron / Neural"
+    },
+    {
+      "paper_id": "2020__securing-branch-predictors-with-two-level-encryption__10-1145-3404189-3975ceb3",
+      "x": 0.0654557601547775,
+      "y": 0.053569214714414906,
+      "cluster_id": "core_architecture:0",
+      "cluster_label": "Modern Industrial / Security-Aware Predictor Structures"
+    },
+    {
+      "paper_id": "2020__shared-pattern-history-tables-in-multicomponent-branch-predictors-with-a-dealiasing-cache__10-1109-les-2019-2957512-9795ecad",
+      "x": 0.9239006781588992,
+      "y": 0.6427598602115887,
+      "cluster_id": "core_architecture:5",
+      "cluster_label": "Long Global-History / GEHL-TAGE Evolution"
+    },
+    {
+      "paper_id": "2020__the-case-for-domain-specialized-branch-predictors-for-graph-processing__10-1109-lca-2020-3005895-7ef05243",
+      "x": 0.8239000578363869,
+      "y": 0.3151405858042535,
+      "cluster_id": "core_architecture:0",
+      "cluster_label": "Modern Industrial / Security-Aware Predictor Structures"
+    },
+    {
+      "paper_id": "2020__the-ibm-z15-high-frequency-mainframe-branch-predictor-industrial-product__10-1109-isca45697-2020-00014-c9eae94e",
+      "x": 0.7667939954407406,
+      "y": 0.2703263015150954,
+      "cluster_id": "core_architecture:0",
+      "cluster_label": "Modern Industrial / Security-Aware Predictor Structures"
+    },
+    {
+      "paper_id": "2021__a-lightweight-isolation-mechanism-for-secure-branch-predictors__10-1109-dac18074-2021-9586178-c7644bfe",
+      "x": 0.06155794923151911,
+      "y": 0.04,
+      "cluster_id": "security:0",
+      "cluster_label": "Branch Predictor Side Channels and Mitigations"
+    },
+    {
+      "paper_id": "2021__a-low-power-branch-prediction-for-deep-leaning-on-risc-v-processor__10-1109-cseps53726-2021-00025-82ce0979",
+      "x": 0.7166887968016793,
+      "y": 0.33917532010538665,
+      "cluster_id": "core_architecture:0",
+      "cluster_label": "Modern Industrial / Security-Aware Predictor Structures"
+    },
+    {
+      "paper_id": "2021__branch-runahead-an-alternative-to-branch-prediction-for-impossible-to-predict-branches__10-1145-3466752-3480053-f505e741",
+      "x": 0.7543726692851079,
+      "y": 0.27656060487901596,
+      "cluster_id": "core_architecture:0",
+      "cluster_label": "Modern Industrial / Security-Aware Predictor Structures"
+    },
+    {
+      "paper_id": "2021__cobra-a-framework-for-evaluating-compositions-of-hardware-branch-predictors__10-1109-ispass51385-2021-00053-3eaea202",
+      "x": 0.8069692073457573,
+      "y": 0.31913031466282876,
+      "cluster_id": "core_architecture:0",
+      "cluster_label": "Modern Industrial / Security-Aware Predictor Structures"
+    },
+    {
+      "paper_id": "2021__cpu-branch-prediction-using-perceptron__10-1109-upcon52273-2021-9667663-7d731d48",
+      "x": 0.9275882359791124,
+      "y": 0.317097856898333,
+      "cluster_id": "core_architecture:3",
+      "cluster_label": "Perceptron / Neural"
+    },
+    {
+      "paper_id": "2021__design-of-a-high-performance-branch-predictor-based-on-global-history-considering-hardware-cost__10-1109-icet51757-2021-9451111-3427fe69",
+      "x": 0.855425371375591,
+      "y": 0.47052574256186275,
+      "cluster_id": "core_architecture:7",
+      "cluster_label": "TAGE and Soft-Processor Implementations"
+    },
+    {
+      "paper_id": "2021__leaking-secrets-through-modern-branch-predictor-in-the-speculative-world__10-1109-tc-2021-3122830-d23eeff3",
+      "x": 0.08020602544616179,
+      "y": 0.09638498151167688,
+      "cluster_id": "security:0",
+      "cluster_label": "Branch Predictor Side Channels and Mitigations"
+    },
+    {
+      "paper_id": "2021__pdede-partitioned-deduplicated-delta-branch-target-buffer__10-1145-3466752-3480046-5feeb7f9",
+      "x": 0.7358706683013903,
+      "y": 0.695708704614325,
+      "cluster_id": "core_architecture:0",
+      "cluster_label": "Modern Industrial / Security-Aware Predictor Structures"
+    },
+    {
+      "paper_id": "2021__sempe-secure-multi-path-execution-architecture-for-removing-conditional-branch-side-channels__10-1109-dac18074-2021-9586183-41ed6cce",
+      "x": 0.07681388309878082,
+      "y": 0.04455463846036435,
+      "cluster_id": "security:0",
+      "cluster_label": "Branch Predictor Side Channels and Mitigations"
+    },
+    {
+      "paper_id": "2022__an-optimized-risc-v-processor-with-five-stage-pipelining-using-tournament-branch-predictor-for-e__10-1109-discover55800-2022-9974891-f5e9594d",
+      "x": 0.7026397266292662,
+      "y": 0.37861691901941347,
+      "cluster_id": "core_architecture:7",
+      "cluster_label": "TAGE and Soft-Processor Implementations"
+    },
+    {
+      "paper_id": "2022__analysis-and-optimization-of-the-branch-prediction-unit-of-swerv-eh1__10-1109-asid56930-2022-9996038-ae1d4108",
+      "x": 0.7244152412280095,
+      "y": 0.3431939546520937,
+      "cluster_id": "core_architecture:7",
+      "cluster_label": "TAGE and Soft-Processor Implementations"
+    },
+    {
+      "paper_id": "2022__branch-history-injection-on-the-effectiveness-of-hardware-mitigations-against-cross-privilege-sp__missing-ea21841d",
+      "x": 0.1137976488002323,
+      "y": 0.15671512451810435,
+      "cluster_id": "security:0",
+      "cluster_label": "Branch Predictor Side Channels and Mitigations"
+    },
+    {
+      "paper_id": "2022__exploration-of-performance-of-dynamic-branch-predictors-used-in-mitigating-cost-of-branching__10-1109-icicict54557-2022-9917915-3576c4ee",
+      "x": 0.7730182627309828,
+      "y": 0.38387812620759526,
+      "cluster_id": "core_architecture:2",
+      "cluster_label": "Dynamic / Static Predictor Characterization"
+    },
+    {
+      "paper_id": "2022__hybp-hybrid-isolation-randomization-secure-branch-predictor__10-1109-hpca53966-2022-00033-c5953521",
+      "x": 0.05184787459134221,
+      "y": 0.040927492670519726,
+      "cluster_id": "security:0",
+      "cluster_label": "Branch Predictor Side Channels and Mitigations"
+    },
+    {
+      "paper_id": "2022__improving-mergesort-performance-by-optimizing-branch-prediction__10-1109-csde56538-2022-10089293-671ded8a",
+      "x": 0.6513711637645888,
+      "y": 0.7489237045167896,
+      "cluster_id": "application_adjacent:0",
+      "cluster_label": "Sorting and Microservice Control-Flow Behavior"
+    },
+    {
+      "paper_id": "2022__improving-quicksort-performance-by-optimizing-branch-prediction__10-1109-csde56538-2022-10089318-7435c2b9",
+      "x": 0.6487118803406008,
+      "y": 0.7416980795156797,
+      "cluster_id": "application_adjacent:0",
+      "cluster_label": "Sorting and Microservice Control-Flow Behavior"
+    },
+    {
+      "paper_id": "2022__lightweight-and-secure-branch-predictors-against-spectre-attacks__10-1109-asp-dac52403-2022-9712481-68e0c5e2",
+      "x": 0.06038461992030075,
+      "y": 0.041793228657158586,
+      "cluster_id": "security:0",
+      "cluster_label": "Branch Predictor Side Channels and Mitigations"
+    },
+    {
+      "paper_id": "2022__research-on-security-technology-of-processor-branch-prediction__10-1109-ccpqt56151-2022-00010-07a331f0",
+      "x": 0.05514312093571844,
+      "y": 0.0926760071194003,
+      "cluster_id": "security:0",
+      "cluster_label": "Branch Predictor Side Channels and Mitigations"
+    },
+    {
+      "paper_id": "2022__retbleed-arbitrary-speculative-code-execution-with-return-instructions__missing-ea21841d",
+      "x": 0.13403551327898672,
+      "y": 0.1339746636572554,
+      "cluster_id": "security:1",
+      "cluster_label": "Return Stack Buffer Attacks and Defenses"
+    },
+    {
+      "paper_id": "2022__stbpu-a-reasonably-secure-branch-prediction-unit__10-1109-dsn53405-2022-00023-213c7efe",
+      "x": 0.049809317369825155,
+      "y": 0.05879076956846371,
+      "cluster_id": "security:0",
+      "cluster_label": "Branch Predictor Side Channels and Mitigations"
+    },
+    {
+      "paper_id": "2022__whisper-profile-guided-branch-misprediction-elimination-for-data-center-applications__10-1109-micro56248-2022-00017-3ff3fdb6",
+      "x": 0.7665237477608965,
+      "y": 0.2588725022960509,
+      "cluster_id": "core_architecture:0",
+      "cluster_label": "Modern Industrial / Security-Aware Predictor Structures"
+    },
+    {
+      "paper_id": "2023__all-your-pc-are-belong-to-us-exploiting-non-control-transfer-instruction-btb-updates-for-dynamic__10-1145-3579371-3589100-760f92e0",
+      "x": 0.1198550604250688,
+      "y": 0.14746578253503112,
+      "cluster_id": "security:0",
+      "cluster_label": "Branch Predictor Side Channels and Mitigations"
+    },
+    {
+      "paper_id": "2023__an-attention-based-cnn-algorithm-to-predict-hard-to-predict-branches__10-1109-iccbd-ai62252-2023-00028-8bad9205",
+      "x": 0.8328762532372389,
+      "y": 0.2750463772181039,
+      "cluster_id": "core_architecture:2",
+      "cluster_label": "Dynamic / Static Predictor Characterization"
+    },
+    {
+      "paper_id": "2023__beknight-guarding-against-information-leakage-in-speculatively-updated-branch-predictors__10-1109-iccad57390-2023-10323658-df8ff33d",
+      "x": 0.059972514315383724,
+      "y": 0.06518439959757401,
+      "cluster_id": "security:0",
+      "cluster_label": "Branch Predictor Side Channels and Mitigations"
+    },
+    {
+      "paper_id": "2023__branch-prediction-in-cpu-pipelining__10-1109-uemcon59035-2023-10316163-9ec6484b",
+      "x": 0.7328797821995165,
+      "y": 0.37933414140618393,
+      "cluster_id": "core_architecture:2",
+      "cluster_label": "Dynamic / Static Predictor Characterization"
+    },
+    {
+      "paper_id": "2023__branch-target-buffer-organizations__10-1145-3613424-3623774-875ba52c",
+      "x": 0.7417259213295753,
+      "y": 0.7054298894477851,
+      "cluster_id": "core_architecture:4",
+      "cluster_label": "BTB / Fetch / Target"
+    },
+    {
+      "paper_id": "2023__bunnyhop-exploiting-the-instruction-prefetcher__missing-ea21841d",
+      "x": 0.12802177117603797,
+      "y": 0.13321482663467296,
+      "cluster_id": "core_architecture:0",
+      "cluster_label": "Modern Industrial / Security-Aware Predictor Structures"
+    },
+    {
+      "paper_id": "2023__by-software-branch-prediction-in-loops__10-1109-lca-2023-3304613-7880472e",
+      "x": 0.7530776162832072,
+      "y": 0.3089089657808673,
+      "cluster_id": "software_static_wcet:1",
+      "cluster_label": "Historical MIPS / Branch Prediction Retrospective"
+    },
+    {
+      "paper_id": "2023__design-and-implementation-of-perceptron-based-branch-predictor__10-1109-iccbd-ai62252-2023-00054-bcfa5c94",
+      "x": 0.9124240285141336,
+      "y": 0.3191308725851181,
+      "cluster_id": "core_architecture:3",
+      "cluster_label": "Perceptron / Neural"
+    },
+    {
+      "paper_id": "2023__enhancing-microarchitecture-performance-through-synergistic-dynamic-branch-prediction-and-cache__10-1109-mosicom59118-2023-10458850-cb40e8d5",
+      "x": 0.7379558539609977,
+      "y": 0.38051884953593906,
+      "cluster_id": "core_architecture:2",
+      "cluster_label": "Dynamic / Static Predictor Characterization"
+    },
+    {
+      "paper_id": "2023__half-half-demystifying-intels-directional-branch-predictors-for-fast-secure-partitioned-executio__10-1109-sp46215-2023-10179415-317cc12e",
+      "x": 0.05992442342445753,
+      "y": 0.050327646361938774,
+      "cluster_id": "security:0",
+      "cluster_label": "Branch Predictor Side Channels and Mitigations"
+    },
+    {
+      "paper_id": "2023__inception-exposing-new-attack-surfaces-with-training-in-transient-execution__missing-ea21841d",
+      "x": 0.11914835560006501,
+      "y": 0.1425679952990138,
+      "cluster_id": "security:0",
+      "cluster_label": "Branch Predictor Side Channels and Mitigations"
+    },
+    {
+      "paper_id": "2023__mbplib-modular-branch-prediction-library__10-1109-ispass57527-2023-00016-0cec50bd",
+      "x": 0.7789619431399374,
+      "y": 0.2763645616136441,
+      "cluster_id": "core_architecture:0",
+      "cluster_label": "Modern Industrial / Security-Aware Predictor Structures"
+    },
+    {
+      "paper_id": "2023__mispredtable-a-side-branch-predictor-to-tage-in-multithreading-processors__10-1109-iscas46773-2023-10181591-e1d170ed",
+      "x": 0.8150754133619613,
+      "y": 0.384558791400552,
+      "cluster_id": "core_architecture:7",
+      "cluster_label": "TAGE and Soft-Processor Implementations"
+    },
+    {
+      "paper_id": "2023__superbp-design-space-exploration-of-perceptron-based-branch-predictors-for-superconducting-cpus__10-1145-3613424-3614267-c7c521eb",
+      "x": 0.9167474472231418,
+      "y": 0.34322307288204995,
+      "cluster_id": "core_architecture:3",
+      "cluster_label": "Perceptron / Neural"
+    },
+    {
+      "paper_id": "2023__you-cannot-always-win-the-race-analyzing-mitigations-for-branch-target-prediction-attacks__10-1109-eurosp57164-2023-00046-41c92f92",
+      "x": 0.10735020440514009,
+      "y": 0.1559134964592799,
+      "cluster_id": "security:0",
+      "cluster_label": "Branch Predictor Side Channels and Mitigations"
+    },
+    {
+      "paper_id": "2024__against-the-current-introducing-reversibility-to-superscalar-processors-via-reversible-branch-pr__10-1109-igsc64514-2024-00033-3123b33b",
+      "x": 0.7332460075980266,
+      "y": 0.5235054586646075,
+      "cluster_id": "core_architecture:0",
+      "cluster_label": "Modern Industrial / Security-Aware Predictor Structures"
+    },
+    {
+      "paper_id": "2024__autoguard-a-secure-implementation-of-the-conditional-branch-instruction__10-1109-asianhost63913-2024-10838481-e77b75ce",
+      "x": 0.10047701618217371,
+      "y": 0.05319360017506978,
+      "cluster_id": "security:0",
+      "cluster_label": "Branch Predictor Side Channels and Mitigations"
+    },
+    {
+      "paper_id": "2024__avm-btb-adaptive-and-virtualized-multi-level-branch-target-buffer__10-1109-isca59077-2024-00012-c2f7f400",
+      "x": 0.738643955025509,
+      "y": 0.6930892328982922,
+      "cluster_id": "core_architecture:4",
+      "cluster_label": "BTB / Fetch / Target"
+    },
+    {
+      "paper_id": "2024__branch-predictor-design-for-energy-harvesting-powered-nonvolatile-processors__10-1109-tc-2023-3339977-d533aa18",
+      "x": 0.7692549974686185,
+      "y": 0.5512894573176238,
+      "cluster_id": "core_architecture:6",
+      "cluster_label": "Energy-Aware Predictor and Fetch Design"
+    },
+    {
+      "paper_id": "2024__cma-bp-a-clustered-multi-task-learning-and-branch-attention-based-branch-predictor__10-1109-smc54092-2024-10831163-d23428ac",
+      "x": 0.8332483284470922,
+      "y": 0.2809975217363362,
+      "cluster_id": "core_architecture:2",
+      "cluster_label": "Dynamic / Static Predictor Characterization"
+    },
+    {
+      "paper_id": "2024__energy-efficiency-analysis-of-branch-prediction-for-a-processor-tightly-coupled-with-power-suppl__10-1109-icrera62673-2024-10815124-145912f7",
+      "x": 0.7790727494501477,
+      "y": 0.5448489086807554,
+      "cluster_id": "core_architecture:6",
+      "cluster_label": "Energy-Aware Predictor and Fetch Design"
+    },
+    {
+      "paper_id": "2024__indirector-high-precision-branch-target-injection-attacks-exploiting-the-indirect-branch-predict__missing-ea21841d",
+      "x": 0.11149860492128688,
+      "y": 0.13951082026315423,
+      "cluster_id": "security:0",
+      "cluster_label": "Branch Predictor Side Channels and Mitigations"
+    },
+    {
+      "paper_id": "2024__llm-based-end-to-end-branch-predictor-optimization-generator__10-1109-asap61560-2024-00050-e07822e0",
+      "x": 0.7515819691690839,
+      "y": 0.30963572598201217,
+      "cluster_id": "core_architecture:7",
+      "cluster_label": "TAGE and Soft-Processor Implementations"
+    },
+    {
+      "paper_id": "2024__modeling-derivation-and-automated-analysis-of-branch-predictor-security-vulnerabilities__10-1109-hpca57654-2024-00038-0486a1f4",
+      "x": 0.0574544426163784,
+      "y": 0.10053945685196651,
+      "cluster_id": "security:0",
+      "cluster_label": "Branch Predictor Side Channels and Mitigations"
+    },
+    {
+      "paper_id": "2024__optimizing-convolutional-image-processing-on-risc-v-using-branch-prediction-on-fpga__10-1109-tencon61640-2024-10902699-c8e58d8a",
+      "x": 0.7024190663037152,
+      "y": 0.36187712492190494,
+      "cluster_id": "simulator_fpga:1",
+      "cluster_label": "RISC-V / FPGA Predictor Validation"
+    },
+    {
+      "paper_id": "2024__out-of-order-and-recursive-ras-a-return-address-stack-design-on-high-performance-processor__10-1109-asap61560-2024-00031-d25d3b47",
+      "x": 0.20400116153357184,
+      "y": 0.14470964642584572,
+      "cluster_id": "core_architecture:7",
+      "cluster_label": "TAGE and Soft-Processor Implementations"
+    },
+    {
+      "paper_id": "2024__pathfinder-high-resolution-control-flow-attacks-exploiting-the-conditional-branch-predictor__10-1145-3620666-3651382-27077d7b",
+      "x": 0.0926941482848064,
+      "y": 0.12554112361592787,
+      "cluster_id": "security:0",
+      "cluster_label": "Branch Predictor Side Channels and Mitigations"
+    },
+    {
+      "paper_id": "2024__reverse-engineering-branch-prediction-capabilities-in-modern-micro-architectures__10-1109-secdev61143-2024-00025-d0f93c53",
+      "x": 0.07051928203029563,
+      "y": 0.1321243542363549,
+      "cluster_id": "security:0",
+      "cluster_label": "Branch Predictor Side Channels and Mitigations"
+    },
+    {
+      "paper_id": "2024__spectre-returns-speculation-attacks-using-the-return-stack-buffer__10-1109-mdat-2024-3352537-9a0f0025",
+      "x": 0.15142234295960752,
+      "y": 0.1400800338368895,
+      "cluster_id": "security:1",
+      "cluster_label": "Return Stack Buffer Attacks and Defenses"
+    },
+    {
+      "paper_id": "2024__the-last-level-branch-predictor__10-1109-micro61859-2024-00042-e19c5847",
+      "x": 0.7699437787437509,
+      "y": 0.27394883780412127,
+      "cluster_id": "core_architecture:0",
+      "cluster_label": "Modern Industrial / Security-Aware Predictor Structures"
+    },
+    {
+      "paper_id": "2025__a-low-cost-secure-branch-predictor-to-mitigate-the-speculative-attacks-by-disrupting-setup-phase__10-1109-tvlsi-2025-3569219-729d272d",
+      "x": 0.049200868969068716,
+      "y": 0.06541191233683571,
+      "cluster_id": "security:0",
+      "cluster_label": "Branch Predictor Side Channels and Mitigations"
+    },
+    {
+      "paper_id": "2025__a-survey-of-side-channel-attacks-on-branch-prediction-units__10-1145-3734218-34bd07a3",
+      "x": 0.07292556111368964,
+      "y": 0.09494765413964117,
+      "cluster_id": "security:0",
+      "cluster_label": "Branch Predictor Side Channels and Mitigations"
+    },
+    {
+      "paper_id": "2025__branch-prediction-using-reinforcement-learning__10-1109-icrm66809-2025-11349018-dc326ebc",
+      "x": 0.8157568483623837,
+      "y": 0.27291346687380447,
+      "cluster_id": "core_architecture:2",
+      "cluster_label": "Dynamic / Static Predictor Characterization"
+    },
+    {
+      "paper_id": "2025__branch-privilege-injection-compromising-spectre-v2-hardware-mitigations-by-exploiting-branch-pre__missing-ea21841d",
+      "x": 0.10785614506526603,
+      "y": 0.1434212975889195,
+      "cluster_id": "core_architecture:0",
+      "cluster_label": "Modern Industrial / Security-Aware Predictor Structures"
+    },
+    {
+      "paper_id": "2025__branchgauge-modeling-and-quantifying-side-channel-leakage-in-randomization-based-secure-branch-p__10-1145-3708821-3736198-2cedb235",
+      "x": 0.07076810307556863,
+      "y": 0.09019395697676987,
+      "cluster_id": "security:0",
+      "cluster_label": "Branch Predictor Side Channels and Mitigations"
+    },
+    {
+      "paper_id": "2025__combining-static-and-simple-dynamic-branch-prediction-techniques-for-improved-efficiency-in-low__10-1109-icuis67429-2025-11380281-e76e6db0",
+      "x": 0.7319408194578685,
+      "y": 0.40644618908104785,
+      "cluster_id": "core_architecture:2",
+      "cluster_label": "Dynamic / Static Predictor Characterization"
+    },
+    {
+      "paper_id": "2025__design-of-a-dual-issue-superscalar-risc-v-core-with-dynamic-branch-prediction__10-1109-icstcc66753-2025-11240247-ae8c4a53",
+      "x": 0.7039153256073977,
+      "y": 0.3750566840526938,
+      "cluster_id": "simulator_fpga:1",
+      "cluster_label": "RISC-V / FPGA Predictor Validation"
+    },
+    {
+      "paper_id": "2025__design-of-a-hybrid-branch-prediction-architecture-for-risc-v-processors__10-1109-icccas65806-2025-11102589-2fc3bc4e",
+      "x": 0.7187634391966565,
+      "y": 0.3642269873335613,
+      "cluster_id": "core_architecture:7",
+      "cluster_label": "TAGE and Soft-Processor Implementations"
+    },
+    {
+      "paper_id": "2025__distant-history-branch-prediction-using-advanced-machine-learning-techniques__10-1109-hipcw66559-2025-00066-9fb81ee0",
+      "x": 0.809978867260779,
+      "y": 0.2718980748749905,
+      "cluster_id": "core_architecture:2",
+      "cluster_label": "Dynamic / Static Predictor Characterization"
+    },
+    {
+      "paper_id": "2025__exploiting-inaccurate-branch-history-in-side-channel-attacks__missing-ea21841d",
+      "x": 0.09030365008782665,
+      "y": 0.13536136622346834,
+      "cluster_id": "security:0",
+      "cluster_label": "Branch Predictor Side Channels and Mitigations"
+    },
+    {
+      "paper_id": "2025__fpga-implementation-of-a-pipelined-rv32im-processor-with-dynamic-branch-prediction__10-1109-elexcom67950-2025-11451255-49928411",
+      "x": 0.699407569820016,
+      "y": 0.38268566030124596,
+      "cluster_id": "simulator_fpga:1",
+      "cluster_label": "RISC-V / FPGA Predictor Validation"
+    },
+    {
+      "paper_id": "2025__hsbp-a-hybrid-secure-branch-predictor-design-against-transient-execution-attacks__10-1109-cisce65916-2025-11065647-b74b4459",
+      "x": 0.046784522768479414,
+      "y": 0.08101100774612432,
+      "cluster_id": "security:0",
+      "cluster_label": "Branch Predictor Side Channels and Mitigations"
+    },
+    {
+      "paper_id": "2025__index-randomization-with-dual-sram-puf-for-spectre-mitigation-in-risc-v-branch-predictors__10-1109-isaeece66033-2025-11160208-b6a51e9e",
+      "x": 0.04,
+      "y": 0.07212525840544799,
+      "cluster_id": "security:0",
+      "cluster_label": "Branch Predictor Side Channels and Mitigations"
+    },
+    {
+      "paper_id": "2025__leveraging-control-flow-similarity-to-reduce-branch-predictor-cold-effects-in-microservices__10-1145-3695053-3731059-69eef5e0",
+      "x": 0.7617580561059163,
+      "y": 0.26411072839945887,
+      "cluster_id": "application_adjacent:0",
+      "cluster_label": "Sorting and Microservice Control-Flow Behavior"
+    },
+    {
+      "paper_id": "2025__lunaiss-a-risc-v-simulator-for-branch-predictor-validation-and-interval-based-profiling__10-1109-isocc66390-2025-11329543-34d0cc00",
+      "x": 0.694638341069805,
+      "y": 0.33817318540287583,
+      "cluster_id": "simulator_fpga:1",
+      "cluster_label": "RISC-V / FPGA Predictor Validation"
+    },
+    {
+      "paper_id": "2025__research-and-design-of-a-dynamic-branch-predictor-based-on-the-risc-v-instruction-set__10-1109-isset66828-2025-11184914-48183f25",
+      "x": 0.7125034608487957,
+      "y": 0.35252810082314184,
+      "cluster_id": "core_architecture:7",
+      "cluster_label": "TAGE and Soft-Processor Implementations"
+    },
+    {
+      "paper_id": "2025__systematic-analysis-of-moving-target-defenses-for-branch-prediction-attacks__10-1109-tdsc-2025-3580445-1177fee2",
+      "x": 0.07092441547634429,
+      "y": 0.12224421468589791,
+      "cluster_id": "security:0",
+      "cluster_label": "Branch Predictor Side Channels and Mitigations"
+    },
+    {
+      "paper_id": "2025__unveiling-and-evaluating-vulnerabilities-in-branch-predictors-via-a-three-step-modeling-methodol__10-1145-3711923-d02e147d",
+      "x": 0.05754606698706805,
+      "y": 0.10816152549122249,
+      "cluster_id": "security:0",
+      "cluster_label": "Branch Predictor Side Channels and Mitigations"
+    },
+    {
+      "paper_id": "2026__cibpu-a-conflict-invisible-secure-branch-prediction-unit__10-1109-tifs-2026-3683289-d4363d78",
+      "x": 0.059517045283358556,
+      "y": 0.062095237017127394,
+      "cluster_id": "security:0",
+      "cluster_label": "Branch Predictor Side Channels and Mitigations"
+    },
+    {
+      "paper_id": "2026__enhancing-branch-prediction-accuracy-and-efficiency-in-risc-v-processors-using-novelbp__10-1109-les-2026-3656681-10246ca4",
+      "x": 0.7114109745699193,
+      "y": 0.3508940261409406,
+      "cluster_id": "core_architecture:7",
+      "cluster_label": "TAGE and Soft-Processor Implementations"
+    },
+    {
+      "paper_id": "2026__five-stage-pipeline-simulator-in-c-forwarding-and-branch-prediction__10-1109-iatmsi68868-2026-11465534-d33c7199",
+      "x": 0.6946271856156156,
+      "y": 0.3979918066570554,
+      "cluster_id": "simulator_fpga:0",
+      "cluster_label": "Pipeline Simulator and FPGA Implementation"
+    },
+    {
+      "paper_id": "2026__microarchitectural-espionage-fpga-based-security-analysis-of-branch-prediction-in-risc-v-out-of__10-1109-isdfs69419-2026-11459082-3684cee2",
+      "x": 0.04819946289238495,
+      "y": 0.10797432927929537,
+      "cluster_id": "security:0",
+      "cluster_label": "Branch Predictor Side Channels and Mitigations"
+    },
+    {
+      "paper_id": "2026__ml-guided-branch-predictor-optimization-for-embedded-risc-v-socs__10-1109-les-2026-3673369-794fed6c",
+      "x": 0.7224901771486569,
+      "y": 0.3307232756414637,
+      "cluster_id": "simulator_fpga:1",
+      "cluster_label": "RISC-V / FPGA Predictor Validation"
+    },
+    {
+      "paper_id": "2026__the-last-level-branch-predictor-revisited__10-1109-hpca68181-2026-11408567-35cb62c2",
+      "x": 0.7648729446040536,
+      "y": 0.2775106934022527,
+      "cluster_id": "core_architecture:0",
+      "cluster_label": "Modern Industrial / Security-Aware Predictor Structures"
+    },
+    {
+      "paper_id": "2026__vla-tage-a-power-efficient-branch-predictor-with-vector-loop-awareness__10-1109-lca-2026-3669169-41b95047",
+      "x": 0.7490644416385757,
+      "y": 0.3193635793152159,
+      "cluster_id": "core_architecture:7",
+      "cluster_label": "TAGE and Soft-Processor Implementations"
+    }
+  ]
+}
