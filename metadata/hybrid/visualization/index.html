@@ -24,7 +24,7 @@ body {
   line-height: 1.35;
 }
 main {
-  max-width: 1560px;
+  max-width: 1840px;
   margin: 0 auto;
   padding: 20px;
 }
@@ -329,6 +329,18 @@ function fmt(value, digits = 3) {
   return Number(value).toFixed(digits);
 }
 
+function truncateLabel(value, limit) {
+  const text = String(value ?? "");
+  if (text.length <= limit) return text;
+  if (limit <= 3) return text.slice(0, limit);
+  return text.slice(0, limit - 3).trimEnd() + "...";
+}
+
+function clusterDisplayLabel(cluster, includeSize = false) {
+  const suffix = includeSize ? " (" + cluster.size + ")" : "";
+  return cluster.cluster_id + " - " + cluster.label + suffix;
+}
+
 function radiusForCites(cites) {
   const c = Math.max(0, Number(cites || 0));
   return 4 + Math.min(9, Math.log1p(c) * 1.15);
@@ -416,11 +428,12 @@ function renderTimeline() {
   const minYear = Math.min(...years, 1990);
   const maxYear = Math.max(...years, 2026);
   const svg = document.getElementById("timeline");
-  const width = Math.max(980, svg.parentElement.clientWidth - 2);
+  const width = Math.max(1180, svg.parentElement.clientWidth - 2);
   const rowH = 28;
-  const margin = { left: 245, right: 28, top: 32, bottom: 40 };
+  const margin = { left: Math.min(520, Math.max(360, Math.round(width * 0.30))), right: 28, top: 32, bottom: 40 };
   const height = Math.max(340, margin.top + margin.bottom + activeClusters.length * rowH);
   const plotW = width - margin.left - margin.right;
+  const labelLimit = Math.max(28, Math.floor((margin.left - 24) / 6.2));
   const x = year => margin.left + ((Number(year) - minYear) / Math.max(1, maxYear - minYear)) * plotW;
   const y = clusterId => margin.top + activeClusters.findIndex(c => c.cluster_id === clusterId) * rowH + rowH / 2;
   let html = '<rect width="' + width + '" height="' + height + '" fill="#fff"/>';
@@ -432,8 +445,9 @@ function renderTimeline() {
   }
   activeClusters.forEach(c => {
     const yy = y(c.cluster_id);
+    const label = clusterDisplayLabel(c, true);
     html += '<line class="grid-line" x1="' + margin.left + '" y1="' + yy + '" x2="' + (width - margin.right) + '" y2="' + yy + '"/>';
-    html += '<text class="label-text" x="10" y="' + (yy + 4) + '">' + escapeHtml(c.cluster_id + " - " + c.label + " (" + c.size + ")") + '</text>';
+    html += '<text class="label-text" x="' + (margin.left - 12) + '" y="' + (yy + 4) + '" text-anchor="end"><title>' + escapeHtml(label) + '</title>' + escapeHtml(truncateLabel(label, labelLimit)) + '</text>';
   });
   rows.forEach(p => {
     if (!p.year || !clusterById.has(p.fine_cluster_id)) return;
@@ -522,17 +536,19 @@ function renderScatter() {
 function renderBars() {
   const svg = document.getElementById("bars");
   const active = clusters.slice().sort((a, b) => b.size - a.size || a.cluster_id.localeCompare(b.cluster_id));
-  const width = Math.max(520, svg.parentElement.clientWidth - 2);
+  const width = Math.max(740, svg.parentElement.clientWidth - 2);
   const rowH = 24;
-  const margin = { left: 220, right: 36, top: 12, bottom: 24 };
+  const margin = { left: Math.min(430, Math.max(285, Math.round(width * 0.42))), right: 36, top: 12, bottom: 24 };
   const height = margin.top + margin.bottom + active.length * rowH;
   const maxSize = Math.max(...active.map(c => c.size), 1);
   const plotW = width - margin.left - margin.right;
+  const labelLimit = Math.max(24, Math.floor((margin.left - 24) / 6.2));
   let html = '<rect width="' + width + '" height="' + height + '" fill="#fff"/>';
   active.forEach((c, i) => {
     const y = margin.top + i * rowH;
     const w = (c.size / maxSize) * plotW;
-    html += '<text class="label-text" x="8" y="' + (y + 16) + '">' + escapeHtml(c.cluster_id + " - " + c.label) + '</text>';
+    const label = clusterDisplayLabel(c, false);
+    html += '<text class="label-text" x="' + (margin.left - 12) + '" y="' + (y + 16) + '" text-anchor="end"><title>' + escapeHtml(label) + '</title>' + escapeHtml(truncateLabel(label, labelLimit)) + '</text>';
     html += '<rect x="' + margin.left + '" y="' + (y + 4) + '" width="' + w + '" height="15" rx="3" fill="' + colorByCluster[c.cluster_id] + '"/>';
     html += '<text class="label-text" x="' + (margin.left + w + 6) + '" y="' + (y + 16) + '">' + c.size + '</text>';
   });
